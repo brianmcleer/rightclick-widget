@@ -224,16 +224,16 @@
       },
       "locales": {
         "ar": {
-          "file": "93ce4437bbca",
+          "file": "8117c44f74c2",
           "counts": {
             "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -496,6 +496,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "ماذا هنا؟ يفتش كل طبقة تحولت وتظهر في حديقة الحيوان الحالية حول البقعة التي نقرتها",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "أطفأ الطبقات على قائمة الطبقات أو خارجها في حين أن القائمة مفتوحة وتستكمل نفسها.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "اضغطي على الصف لرؤية تفاصيله العودة إلى القائمة و(زوم) للذهاب إلى تلك المميزة",
               "src": "machine",
@@ -525,6 +535,11 @@
               "t": "على شاشة اللمس، اضغط على الخريطة لحوالي نصف ثانية لفتح القائمة",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "طبقة مفقودة من ما هو هنا؟ امسحها في قائمة الطبقات، اثبتها حتى تظهر، ونقرها من جديد",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "لا شيء يحدث على النقرة اليمنى النقر هبط خارج الخريطة أو قائمة المصفوفين استلمت انقر مرة اخرى على الخريطة نفسها",
@@ -1006,6 +1021,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "ماذا هنا؟ تم تحديث القائمة لمطابقة الطبقات الموجودة",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "\"الخطأ الذي يُحدث عادة\"",
               "src": "machine",
@@ -1059,16 +1079,16 @@
           }
         },
         "bg": {
-          "file": "0dc4cf281ecc",
+          "file": "d883a1083db1",
           "counts": {
             "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -1331,6 +1351,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Какво има тук? Претърси всеки слой, който е включен и показва в текущия мащаб, около мястото, което сте кликнали, и изброява какво намира, един ред на функция.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Включете или изключите слоевете в списъка със слоевете, докато списъкът е отворен и се обновява сам.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Натиснете ред, за да видите детайлите му. Използвайте обратно, за да се върнете към списъка и Zoom, за да отидете на тази функция.",
               "src": "machine",
@@ -1360,6 +1390,11 @@
               "t": "На сензорен екран натиснете и задръжте картата за около половин секунда, за да отворите менюто.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "От какво липсва слой?: изключен е или не се показва в това увеличение. Включете го в списъка със слоеве, увеличете докато не се покаже и кликнете отново с десен бутон.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Нищо не се случва на десния бутон: щракването се приземи извън картата, или менюто на браузъра пое. Кликнете отново на картата.",
@@ -1841,6 +1876,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Какво има тук? Списъкът е актуализиран, за да съответства на слоевете, които са на.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Грешка при създаване на потребителски изскачащ файл:",
               "src": "machine",
@@ -1894,16 +1934,16 @@
           }
         },
         "bs": {
-          "file": "b6ad93f42ad4",
+          "file": "60a350535396",
           "counts": {
             "esri": 45,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 158,
+            "machine": 162,
             "stale": 0,
-            "missing": 10
+            "missing": 6
           },
           "entries": {
             "_widgetLabel": {
@@ -2161,6 +2201,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Šta je ovde? Pretražuje svaki sloj koji je uključen i pokazuje na trenutnom uvećanju, oko mesta na koje ste kliknuli, i navodi šta nađe, jedan red po osobini.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Uključite ili isključite slojeve u listi slojeva dok je lista otvorena i sama ažurira.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknite red da vidite njegove detalje. Koristite Back da se vratite na listu i Zoom da biste otišli na tu osobinu.",
               "src": "machine",
@@ -2190,6 +2240,11 @@
               "t": "Na ekranu za dodir, pritisnite i držite na mapi oko pola sekunde da otvorite meni.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Nedostaje sloj od Šta je ovdje?: isključen je ili se ne prikazuje na ovom uvećanju. Uključi ga u listi slojeva, uvećaj dok se ne prikaže i ponovo klikni desnim dugmetom.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Ništa se ne događa na desnom kliku: klik je sletio izvan mape ili je izbornik preglednik preuzeo. Desni klik ponovo na samu mapu.",
@@ -2646,6 +2701,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Lista je ažurirana kako bi odgovarala slojevima na kojima se nalaze.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Greška tokom čitanja datoteke '%s': %s",
               "src": "machine",
@@ -2699,16 +2759,16 @@
           }
         },
         "ca": {
-          "file": "0d55feb904fa",
+          "file": "eb99e979d936",
           "counts": {
             "esri": 47,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -2971,6 +3031,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Què hi ha aquí? Cerca totes les capes que està activat i mostrant al zoom actual, al voltant del lloc que heu clicat, i llista el que troba, una fila per característica.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Activa o desactiva les capes a la llista de capes mentre la llista està oberta i s' actualitza per si mateix.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Cliqueu una fila per a veure els seus detalls. Useu Retorn per tornar a la llista i Zoom per anar a aquesta característica.",
               "src": "machine",
@@ -3000,6 +3070,11 @@
               "t": "En una pantalla tàctil, premeu i manteniu en el mapa durant aproximadament mig segon per obrir el menú.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Falta una capa del que hi ha aquí?: està apagat, o no mostra en aquest zoom. Canvia- ho a la llista de capes, apropar- te fins que es mostri, i cliqueu amb el botó dret una altra vegada.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "No passa res a sobre del clic dret: el clic ha aterrat fora del mapa, o el menú del navegador s'ha acabat. Clic dret una altra vegada en el mapa mateix.",
@@ -3481,6 +3556,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Què hi ha aquí? La llista s' ha actualitzat per a coincidir amb les capes que estan en.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Error en renderitzar el menú emergent personalitzat:",
               "src": "machine",
@@ -3534,16 +3614,16 @@
           }
         },
         "cs": {
-          "file": "21e35a453261",
+          "file": "fc84a3726c8f",
           "counts": {
             "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -3806,6 +3886,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Co je tady? hledá každou vrstvu, která je zapnutá a zobrazuje na aktuálním zoomu, kolem místa, na které kliknete, a vypíše, co najde, jednu řadu na funkci.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Zapněte nebo vypněte vrstvy v seznamu vrstev, dokud je seznam otevřený a aktualizuje se sám.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknutím na řádek zobrazíte jeho detaily. Použijte Zpět pro návrat do seznamu a Zoom pro přechod na tuto funkci.",
               "src": "machine",
@@ -3835,6 +3925,11 @@
               "t": "Na dotykovém displeji stiskněte a podržte na mapě asi půl sekundy pro otevření nabídky.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Z \"Co je tady\" chybí vrstva?: je vypnutá, nebo se neukazuje na tomto zoomu. Zapněte jej v seznamu vrstev, přibližte ho, dokud se neukáže, a klikněte pravým tlačítkem myši znovu.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Při kliknutí pravým tlačítkem myši se nic neděje: kliknutí přistálo mimo mapu, nebo převzalo menu prohlížeče. Klikněte pravým tlačítkem myši na samotnou mapu.",
@@ -4316,6 +4411,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Co je tady? Seznam byl aktualizován, aby odpovídal vrstvám, které jsou na.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Chyba při vykreslování vlastního vyskakování:",
               "src": "machine",
@@ -4369,16 +4469,16 @@
           }
         },
         "da": {
-          "file": "8bbf5730bddf",
+          "file": "172049c09780",
           "counts": {
             "esri": 46,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -4641,6 +4741,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Hvad er der her? søger hvert lag, der er tændt og viser på den aktuelle zoom, omkring det sted, du klikkede, og viser, hvad det finder, en række per funktion.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Slå lag til eller fra i laglisten, mens listen er åben, og den opdateres af sig selv.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klik på en række for at se dens detaljer. Brug Tilbage til at vende tilbage til listen og Zoom til at gå til denne funktion.",
               "src": "machine",
@@ -4670,6 +4780,11 @@
               "t": "Tryk og hold på kortet i ca. et halvt sekund for at åbne menuen.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Et lag mangler fra Hvad er her?: det er slukket, eller det viser ikke på denne zoom. Slå det til i laglisten, zoom ind indtil det viser, og højreklik igen.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Der sker intet ved højreklik: klikket landede uden for kortet, eller browsermenuen overtog. Højreklik igen på selve kortet.",
@@ -5151,6 +5266,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "The What 's here? listen blev opdateret for at matche de lag, der er på.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Fejl ved rendering af brugerdefineret popup:",
               "src": "machine",
@@ -5209,16 +5329,16 @@
           }
         },
         "de": {
-          "file": "60f3d123227a",
+          "file": "26f7d365e96a",
           "counts": {
             "esri": 44,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 171,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -5481,6 +5601,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Was ist hier? Durchsucht jede eingeschaltete Ebene und zeigt sie im aktuellen Zoom an der Stelle, an der Sie geklickt haben, und listet auf, was sie findet, eine Zeile pro Feature.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Schalten Sie Layers in der Layerliste ein oder aus, während die Liste geöffnet ist und sich von selbst aktualisiert.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klicken Sie auf eine Zeile, um die Details zu sehen. Verwenden Sie Zurück, um zur Liste zurückzukehren, und Zoom, um zu dieser Funktion zu gehen.",
               "src": "machine",
@@ -5510,6 +5640,11 @@
               "t": "Auf einem Touchscreen drücken und halten Sie die Karte etwa eine halbe Sekunde lang, um das Menü zu öffnen.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Eine Schicht fehlt in What's here?: Sie ist ausgeschaltet oder wird bei diesem Zoom nicht angezeigt. Schalten Sie es in der Layerliste ein, zoomen Sie ein, bis es angezeigt wird, und klicken Sie mit der rechten Maustaste erneut.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Beim Rechtsklick passiert nichts: Der Klick landete außerhalb der Karte oder das Browsermenü übernahm. Klicken Sie mit der rechten Maustaste erneut auf die Karte selbst.",
@@ -5996,6 +6131,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Was ist hier? Die Liste wurde aktualisiert, um den Schichten zu entsprechen, die auf sind.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Fehlerrendering benutzerdefiniertes Popup:",
               "src": "machine",
@@ -6059,16 +6199,16 @@
           }
         },
         "el": {
-          "file": "7a3f24e36e4e",
+          "file": "fcf7b95d513a",
           "counts": {
             "esri": 43,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -6331,6 +6471,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Τι είναι εδώ; ψάχνει κάθε στρώμα που είναι ενεργοποιημένο και δείχνει στο τρέχον ζουμ, γύρω από το σημείο που κάνετε κλικ, και απαριθμεί τι βρίσκει, μία σειρά ανά χαρακτηριστικό.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Ενεργοποιήστε ή απενεργοποιήστε τα στρώματα στη λίστα στρώματος ενώ η λίστα είναι ανοιχτή και ενημερώνεται από μόνη της.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Κάντε κλικ σε μια σειρά για να δείτε τις λεπτομέρειες της. Χρησιμοποιήστε Επιστροφή για να επιστρέψετε στη λίστα και Zoom για να μεταβείτε σε αυτή τη λειτουργία.",
               "src": "machine",
@@ -6360,6 +6510,11 @@
               "t": "Σε μια οθόνη αφής, πατήστε και κρατήστε το στο χάρτη για περίπου μισό δευτερόλεπτο για να ανοίξετε το μενού.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Λείπει ένα στρώμα από το Τι είναι εδώ;: είναι απενεργοποιημένο, ή δεν φαίνεται σε αυτό το ζουμ. Ενεργοποιήστε το στη λίστα στρωμάτων, ζουμάρετε μέχρι να εμφανιστεί και κάντε δεξί κλικ ξανά.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Τίποτα δεν συμβαίνει στο δεξί κλικ: το κλικ προσγειώθηκε έξω από το χάρτη, ή το μενού browser ανέλαβε. Κάντε δεξί κλικ ξανά στο χάρτη.",
@@ -6841,6 +6996,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Τι είναι εδώ; Η λίστα ενημερώθηκε για να ταιριάζει με τα στρώματα που βρίσκονται σε.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Σφάλμα αποτύπωσης προσαρμοσμένου αναδυόμενου:",
               "src": "machine",
@@ -6894,16 +7054,16 @@
           }
         },
         "es": {
-          "file": "d58cfe36b72d",
+          "file": "7268d4e9f15d",
           "counts": {
             "esri": 47,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -7166,6 +7326,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "¿Qué hay aquí? busca cada capa que se enciende y se muestra en el zoom actual, alrededor del punto que hizo clic, y lista lo que encuentra, una fila por característica.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Aplique las capas en la lista de capas mientras la lista está abierta y se actualiza por sí misma.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Haga clic en una fila para ver sus detalles. Utilice Volver para volver a la lista y Zoom para ir a esa característica.",
               "src": "machine",
@@ -7195,6 +7365,11 @@
               "t": "En una pantalla táctil, presione y mantenga en el mapa durante aproximadamente medio segundo para abrir el menú.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Falta una capa de ¿Qué hay aquí?: se apaga, o no se muestra en este zoom. Enchufe en la lista de capas, haga zoom hasta que aparezca y haga clic derecho de nuevo.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nada sucede en el clic derecho: el clic aterrizó fuera del mapa, o el menú del navegador se hizo cargo. Haga clic derecho de nuevo en el mapa en sí.",
@@ -7676,6 +7851,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "¿El qué está aquí? lista fue actualizada para que coincida con las capas que están en.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Reproducción de errores popup personalizado:",
               "src": "machine",
@@ -7729,16 +7909,16 @@
           }
         },
         "et": {
-          "file": "47d0ab4b1fe6",
+          "file": "fd04a561b3f7",
           "counts": {
             "esri": 43,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -8001,6 +8181,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Mis siin on? Otsib igat kihti, mis on sisse lülitatud ja näitab parajasti suumis, klõpsatud koha ümber ja loetleb, mida ta leiab, üks rida funktsiooni kohta.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Lülita kihid kihtide loendis sisse või välja, kui nimekiri on avatud ja see uueneb iseenesest.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klõpsake rida, et näha selle üksikasju. Kasutage Tagasi, et naasta loendisse ja Zoom selle funktsiooni juurde minna.",
               "src": "machine",
@@ -8030,6 +8220,11 @@
               "t": "Puutetundlikul ekraanil vajutage ja hoidke kaarti umbes pool sekundit, et avada menüü.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Kihist Mis siin on puudu?: see on välja lülitatud või see ei kuvata selles suumis. Lülitage see kihtide loendis sisse, suurendage, kuni see näitab, ja klõpsake uuesti.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Paremklõpsuga ei juhtu midagi: klõps maandus väljaspool kaarti või brauseri menüü võttis üle. Klõps hiire parema nupuga uuesti kaardil.",
@@ -8511,6 +8706,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Mis siin on? Nimekirja uuendati, et sobitada kihid, mis on.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Viga kohandatud hüpikakna renderdamisel:",
               "src": "machine",
@@ -8564,16 +8764,16 @@
           }
         },
         "fi": {
-          "file": "79f467ebd88b",
+          "file": "59eb0501b553",
           "counts": {
             "esri": 45,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -8836,6 +9036,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Mitä täällä on? Etsi jokainen kerros, joka on päällä ja näyttää nykyisen zoomin ympärillä napsauttamallasi paikalla, ja luettele mitä se löytää, yksi rivi per ominaisuus.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Laita kerrokset päälle tai pois kerroslistasta, kun lista on auki ja se päivittää itsensä.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Napsauta riviä nähdäksesi sen yksityiskohdat. Käytä Takaisin palata listalle ja Zoom mennä että ominaisuus.",
               "src": "machine",
@@ -8865,6 +9075,11 @@
               "t": "Kosketusnäytöllä paina ja pidä kartalla noin puoli sekuntia avataksesi valikosta.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Se on pois päältä, tai se ei näy tässä zoomissa. Laita se päälle kerrosluettelossa, zoomaa, kunnes se näkyy, ja oikea klikkaa uudelleen.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Mitään ei tapahdu oikealla klikkauksella: napsautus laskeutui kartan ulkopuolelle tai selainvalikko otti vallan. Oikealla napsauta itse karttaa.",
@@ -9346,6 +9561,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Mitä täällä on? luettelo päivitettiin vastaamaan kerroksia, jotka ovat.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Virhe muokattaessa omaa ponnahdusikkunaa:",
               "src": "machine",
@@ -9399,16 +9619,16 @@
           }
         },
         "fr": {
-          "file": "85294a0aeace",
+          "file": "42234b6d239f",
           "counts": {
             "esri": 42,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 171,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -9671,6 +9891,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Qu'est-ce qu'il y a ? recherche chaque calque qui est activé et affiche au zoom actuel, autour de l'endroit que vous avez cliqué, et liste ce qu'il trouve, une ligne par fonction.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Activer ou désactiver les calques dans la liste des calques pendant que la liste est ouverte et qu'elle se met à jour par elle-même.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Cliquez sur une ligne pour voir ses détails. Utilisez Revenir à la liste et Zoom pour accéder à cette fonctionnalité.",
               "src": "machine",
@@ -9700,6 +9930,11 @@
               "t": "Sur un écran tactile, appuyez et maintenez la carte pendant environ une demi-seconde pour ouvrir le menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Une couche est manquante dans Qu'est-ce qu'il y a ici?: elle est éteinte, ou elle ne se présente pas à ce zoom. Activez-le dans la liste des calques, zoomez jusqu'à ce qu'il s'affiche et faites un clic droit à nouveau.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Rien ne se passe sur le clic droit : le clic a atterri en dehors de la carte, ou le menu du navigateur a pris le relais. Cliquez à nouveau sur la carte elle-même.",
@@ -10186,6 +10421,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Le quoi ici ? liste a été mise à jour pour correspondre aux calques qui sont sur.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Erreur lors du rendu du popup personnalisé :",
               "src": "machine",
@@ -10249,16 +10489,16 @@
           }
         },
         "he": {
-          "file": "ba2715209d08",
+          "file": "90617e8d8cf1",
           "counts": {
             "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -10521,6 +10761,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "מה פה? חיפושים בכל שכבה שעוברת ומציגה בגן החיות הנוכחי, סביב המקום שלחיצה עליו, ורשימות את מה שהוא מוצא, שורה אחת לכל תכונה.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "הפעל שכבות על או מחוץ לרשימת השכבות בעוד הרשימה פתוחה והוא מעדכן על ידי עצמו.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "לחץ על שורה כדי לראות את פרטיו. השתמש חזרה כדי לחזור לרשימה ו- Zoom כדי להגיע לתכונה זו.",
               "src": "machine",
@@ -10550,6 +10800,11 @@
               "t": "על מסך מגע, לחץ על המפה למשך כחצי שנייה כדי לפתוח את התפריט.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "שכבה נעדרת ממה שנמצא כאן?: היא כבויה, או שלא מופיעה בגן החיות הזה. הפעל אותו ברשימת השכבות, זום עד שהוא מראה, ולחץ נכון שוב.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "שום דבר לא קורה בלחיצה נכונה: הקליק נחת מחוץ למפה, או תפריט הדפדפן השתלט. לחצו שוב על המפה עצמה.",
@@ -11031,6 +11286,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "מה פה? הרשימה מעודכנת כדי להתאים את השכבות שעלו.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "טעות להפוך פופאפ מותאם אישית:",
               "src": "machine",
@@ -11084,16 +11344,16 @@
           }
         },
         "hr": {
-          "file": "516e8c0b9f8e",
+          "file": "6b36d7d32892",
           "counts": {
             "esri": 45,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 163,
+            "machine": 167,
             "stale": 0,
-            "missing": 5
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -11356,6 +11616,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Što je ovdje? pretraživa svaki sloj koji je uključen i prikazuje na trenutnom zumu, oko mjesta na koje ste kliknuli, i navodi ono što nađe, jedan red po osobini.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Uključite ili isključite slojeve u popisu slojeva dok je popis otvoren i on ažurira po sebi.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknite red da biste vidjeli njegove detalje. Koristite Povratak na popis i Zoom ići na tu značajku.",
               "src": "machine",
@@ -11385,6 +11655,11 @@
               "t": "Na zaslonu za dodir pritisnite i držite na karti oko pola sekunde za otvaranje izbornika.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Nedostaje sloj od Što je ovdje?: isključen je, ili se ne prikazuje na ovom uvećanju. Uključite ga u popisu slojeva, zumirajte dok se ne pokaže i ponovno kliknite desnim klikom.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Ništa se ne događa na desnom kliku: klik sletio izvan karte, ili preglednik izbornik preuzeo. Desni kliknite opet na samu kartu.",
@@ -11861,6 +12136,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Popis je ažuriran kako bi odgovarao slojevima koji su na njemu.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Greška pri korištenju korisničkog popup-a:",
               "src": "machine",
@@ -11914,16 +12194,16 @@
           }
         },
         "hu": {
-          "file": "df535ec3cf89",
+          "file": "3fa30b4e08df",
           "counts": {
             "esri": 45,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -12186,6 +12466,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Mi van itt? keresés minden rétegben, hogy be van kapcsolva, és megjeleníti az aktuális zoom, körül a helyszínen kattintott, és felsorolja, mit talál, egy sor egy funkció.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "A réteglistában lévő rétegek be- vagy kikapcsolása, amíg a lista nyitva van, és önmagától frissül.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kattintson egy sor, hogy a részleteket. Használja a Vissza, hogy visszatérjen a listára és Zoom menni, hogy a funkció.",
               "src": "machine",
@@ -12215,6 +12505,11 @@
               "t": "Egy érintőképernyőn nyomja meg és tartsa a térképen körülbelül fél másodpercig, hogy nyissa meg a menüt.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Egy réteg hiányzik a Mi van itt?: ki van kapcsolva, vagy nem látszik a zoom. Kapcsolja be a réteglistában, nagyítsa ki, amíg nem jelenik meg, majd kattintson jobbra.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Semmi nem történik a jobb kattintás: a kattintás landolt a térképen kívül, vagy a böngésző menü átvette. Kattintson a jobb egérgombbal magára a térképre.",
@@ -12696,6 +12991,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Mi van itt? A listát frissítették, hogy megfeleljen a rétegek, amelyek vannak.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Hiba történt az egyéni megjelenítés megjelenítésekor:",
               "src": "machine",
@@ -12749,16 +13049,16 @@
           }
         },
         "id": {
-          "file": "e044bd5c7c0c",
+          "file": "cb5ae286ceb2",
           "counts": {
             "esri": 44,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -13021,6 +13321,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Ada apa di sini? pencarian setiap lapis yang diaktifkan dan ditampilkan pada zoom saat ini, di sekitar titik yang Anda klik, dan daftar apa yang ditemukan, satu baris per fitur.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Nyalakan atau matikan lapis pada daftar lapis ketika daftar terbuka dan memutakhirkan dengan sendirinya.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klik baris untuk melihat rinciannya. Gunakan Kembali untuk kembali ke daftar dan Zoom untuk pergi ke fitur tersebut.",
               "src": "machine",
@@ -13050,6 +13360,11 @@
               "t": "Pada layar sentuh, tekan dan tahan pada peta selama sekitar setengah detik untuk membuka menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Lapisan hilang dari Apa yang ada di sini?: itu dimatikan, atau tidak menunjukkan pada zoom ini. Aktifkan dalam daftar lapisan, perbesar sampai ditampilkan, dan klik kanan lagi.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Tidak ada yang terjadi pada klik kanan: klik mendarat di luar peta, atau menu peramban mengambil alih. Klik kanan lagi di peta.",
@@ -13531,6 +13846,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Apa ini? daftar telah diperbarui untuk mencocokkan lapisan yang berada di.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Galat saat merender popup gubahan:",
               "src": "machine",
@@ -13589,16 +13909,16 @@
           }
         },
         "it": {
-          "file": "343228305706",
+          "file": "101e8e373d25",
           "counts": {
             "esri": 45,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -13861,6 +14181,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Che c'è? cerca ogni livello che è acceso e mostra allo zoom corrente, intorno al punto che hai cliccato, e elenca ciò che trova, una riga per funzione.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Attivare o spegnere gli strati nell'elenco dei livelli mentre l'elenco è aperto e si aggiorna da solo.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Fare clic su una riga per vedere i suoi dettagli. Usare Indietro per tornare alla lista e Zoom per andare a quella funzione.",
               "src": "machine",
@@ -13890,6 +14220,11 @@
               "t": "Su un touch screen, premere e tenere premuto sulla mappa per circa mezzo secondo per aprire il menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Uno strato manca da Cosa c'è qui?: è spento, o non mostra a questo zoom. Accendilo nell'elenco dei livelli, ingrandisci finché non mostra e fai clic con il pulsante destro del mouse di nuovo.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Non succede nulla sul click destro: il clic è atterrato fuori dalla mappa, o il menu del browser ha preso il sopravvento. Fare clic con il tasto destro sulla mappa stessa.",
@@ -14371,6 +14706,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Cosa c'è qui? elenco è stato aggiornato per abbinare gli strati che sono in.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "popup personalizzato di rendering degli errori:",
               "src": "machine",
@@ -14429,16 +14769,16 @@
           }
         },
         "ja": {
-          "file": "be31acc56bb8",
+          "file": "90d69f0171a1",
           "counts": {
             "esri": 46,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -14701,6 +15041,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "お問い合わせ クリックした場所の周り、現在のズームで切り替えて表示されているすべてのレイヤーを検索し、それが見つけたもの、機能ごとの1列をリストします。",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "リストが開いている間、レイヤーリストでレイヤーをオンまたはオフにします。",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "行をクリックすると詳細が表示されます。 リストに戻り、ズームしてその機能に移動します。",
               "src": "machine",
@@ -14730,6 +15080,11 @@
               "t": "タッチスクリーンで、メニューを開くために、約半秒間地図を押し続けます。",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "レイヤーは、ここのものから欠落していますか?: スイッチオフ、またはこのズームでは表示されません。 レイヤーリストでそれを切り替え、表示するまでズームインし、右クリックします。",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "右クリックで何も起こりません:マップの外側にクリックされたクリック、またはブラウザメニューが引き継がれました。 地図自体でもう一度クリックしてください。",
@@ -15211,6 +15566,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "お問い合わせ リストは、上にあるレイヤーに合わせて更新されました。",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "カスタムポップアップをレンダリングするエラー:",
               "src": "machine",
@@ -15269,16 +15629,16 @@
           }
         },
         "ko": {
-          "file": "8634b1da0242",
+          "file": "c0075e01a03a",
           "counts": {
             "esri": 44,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -15541,6 +15901,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "여기는? 현재 줌을 켜고 보여주는 모든 층을 검색하고, 클릭 한 자리 주위에, 그리고 기능 당 한 줄을 찾습니다.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "레이어를 켜거나 레이어 목록에서 목록이 열리고 자체로 업데이트합니다.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "다음을 클릭합니다. 뒤를 사용하여 목록과 Zoom로 돌아갑니다.",
               "src": "machine",
@@ -15570,6 +15940,11 @@
               "t": "터치 스크린에서, 누르고 메뉴를 열려면 약 반 정도의 맵을 잡고.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "레이어는 여기에서 어떤 점에서 누락됩니까?: 그것은 꺼지고, 또는 이 급상승에서 표시하지 않습니다. 레이어 목록에서 전환, 줌까지 표시, 오른쪽 클릭 다시.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "이 페이지는 자동으로 번역 되었다. 원문 언어: How to the map 오른쪽 지도에서 다시 클릭.",
@@ -16051,6 +16426,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "여기 뭐니? 목록은 레이어와 일치하도록 업데이트되었습니다.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "사용자 정의 팝업을 렌더링 오류 :",
               "src": "machine",
@@ -16109,16 +16489,16 @@
           }
         },
         "lt": {
-          "file": "982c0c762d72",
+          "file": "ca16a325551f",
           "counts": {
             "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -16381,6 +16761,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Kas čia? ieško kiekvieno sluoksnio, kuris yra įjungtas ir rodo dabartinį priartinimą, aplink vietą, jūs paspaudėte, ir išvardyti, ką jis randa, vieną eilutę už funkciją.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "NAME OF TRANSLATORS",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Spustelėkite eilutę norėdami pamatyti savo detales. Naudoti atgal grįžti į sąrašą ir padidinti eiti į tą funkciją.",
               "src": "machine",
@@ -16410,6 +16800,11 @@
               "t": "Jutiklinio ekrano, paspauskite ir palaikykite žemėlapyje apie pusę sekundės atidaryti meniu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Trūksta sluoksnio iš to, kas čia?: jis yra išjungtas, arba jis nerodomas prie šio didinimo. Įjunkite jį į sluoksnių sąrašą, priartinkite, kol jis parodys, ir dešiniuoju pelės mygtuku vėl spustelėkite.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nieko nenutinka dešiniuoju pelės mygtuku: spustelėkite nusileido už žemėlapio, arba naršyklės meniu perėmė. Dešiniuoju pelės mygtuku vėl spustelėkite patį žemėlapį.",
@@ -16891,6 +17286,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Kas čia? sąrašas buvo atnaujintas, kad atitiktų sluoksnius, kurie yra.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "@ info: whatsthis",
               "src": "machine",
@@ -16944,16 +17344,16 @@
           }
         },
         "lv": {
-          "file": "b9ad5bc0c0b3",
+          "file": "7f3dfb57e161",
           "counts": {
             "esri": 43,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -17216,6 +17616,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Kas te ir? meklē katru slāni, kas ir ieslēgts un rāda pašreizējā tālummaiņas, ap vietas jūs noklikšķiniet, un sarakstu, ko tā atrod, vienu rindu katrai funkcijai.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Ieslēdziet vai izslēdziet slāņu sarakstu, kamēr saraksts ir atvērts, un tas pats atjauninās.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Noklikšķiniet uz rindu, lai redzētu tās detaļas. Izmantojiet, lai atgrieztos sarakstā un Zoom, lai dotos uz šo funkciju.",
               "src": "machine",
@@ -17245,6 +17655,11 @@
               "t": "Uz skārienekrāna nospiediet un turiet karti apmēram pussekundi, lai atvērtu izvēlni.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Slānis trūkst no Kas ir šeit?: tas ir izslēgts, vai arī tas nav redzams šajā tālummaiņa. Ieslēdziet to slāņa sarakstā, pietuviniet līdz tas rāda, un labo klikšķi vēlreiz.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nekas nenotiek ar labo klikšķi: klikšķis nolaidās ārpus kartes, vai pārlūka izvēlne pārņēma. Labais klikšķis atkal uz kartes pati.",
@@ -17726,6 +18141,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Kas te ir? saraksts tika atjaunināts, lai atbilstu tiem slāņiem, kas ir ieslēgti.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Kļūda renderējot pielāgotu izlecošo logu:",
               "src": "machine",
@@ -17779,16 +18199,16 @@
           }
         },
         "no": {
-          "file": "3a7e1540fa09",
+          "file": "f10637c64962",
           "counts": {
             "esri": 43,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 170,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -18051,6 +18471,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Hva er her? søker hvert lag som er slått på og viser på den gjeldende zoomen, rundt det punktet du klikket på, og viser hva det finner, én rad per funksjon.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Slå på eller av lag i laglisten mens listen er åpen og den oppdateres av seg selv.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klikk på en rad for å se detaljene. Bruk Tilbake til listen og Zoom for å gå til den funksjonen.",
               "src": "machine",
@@ -18080,6 +18510,11 @@
               "t": "På en berøringsskjerm, trykk og hold på kartet i ca. et halvt sekund for å åpne menyen.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Et lag mangler fra Hva er her?: det er slått av, eller det vises ikke på denne zoomen. Slå den på i laglisten, zoom inn til den vises, og høyreklikk igjen.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Ingenting skjer på høyreklikk: klikket landet utenfor kartet, eller nettlesermenyen tok over. Høyreklikk igjen på kartet selv.",
@@ -18561,6 +18996,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Hva er det her? Listen ble oppdatert for å matche lagene som er på.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Feil ved gjengivelse av egendefinert popup:",
               "src": "machine",
@@ -18624,16 +19064,16 @@
           }
         },
         "nl": {
-          "file": "d4da8de25118",
+          "file": "40749ebdf12c",
           "counts": {
             "esri": 43,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 170,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -18896,6 +19336,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Wat is hier? zoekt elke laag die is ingeschakeld en toont op de huidige zoom, rond de plek die u klikte, en geeft een lijst van wat het vindt, een rij per functie.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Zet de lagen aan of uit in de lijst met lagen terwijl de lijst geopend is en deze vanzelf wordt bijgewerkt.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klik op een rij om de details te zien. Gebruik Terug om terug te keren naar de lijst en Zoom om naar die functie te gaan.",
               "src": "machine",
@@ -18925,6 +19375,11 @@
               "t": "Op een touch screen, druk en houd op de kaart voor ongeveer een halve seconde om het menu te openen.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Er ontbreekt een laag in Wat is hier?: hij is uitgeschakeld, of hij is niet zichtbaar in deze zoom. Schakel het in in de laaglijst, zoom in totdat het verschijnt, en klik met de rechtermuisknop opnieuw.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Er gebeurt niets op de rechtermuisknop: de klik landde buiten de kaart, of het browsermenu nam het over. Klik met de rechtermuisknop weer op de kaart zelf.",
@@ -19406,6 +19861,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Wat is hier? lijst is bijgewerkt om de lagen aan te passen.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Fout bij het renderen van aangepaste popup:",
               "src": "machine",
@@ -19469,16 +19929,16 @@
           }
         },
         "pl": {
-          "file": "3451d1c89afc",
+          "file": "fab6f2dea470",
           "counts": {
             "esri": 45,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -19741,6 +20201,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Co tu jest? przeszukuje każdą włączoną warstwę i pokazuje przy bieżącym zoomie, wokół miejsca, które kliknąłeś, i wymienia co znajduje, jeden wiersz na funkcję.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Włącza lub wyłącza warstwy na liście warstw, gdy lista jest otwarta i sama się aktualizuje.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknij wiersz, aby zobaczyć jego szczegóły. Użyj Back, aby powrócić do listy i Zoom, aby przejść do tej funkcji.",
               "src": "machine",
@@ -19770,6 +20240,11 @@
               "t": "Na ekranie dotykowym naciśnij i przytrzymaj mapę przez około pół sekundy, aby otworzyć menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Brakuje warstwy z tego co tu jest?: jest wyłączona lub nie pokazuje się przy tym zoomie. Włącz go na liście warstw, powiększ, aż się pojawi i kliknij ponownie prawym przyciskiem myszy.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nic się nie dzieje przy kliknięciu prawym przyciskiem myszy: kliknięcie wylądowało poza mapą lub menu przeglądarki przejęło kontrolę. Kliknij prawym przyciskiem myszy na mapie.",
@@ -20251,6 +20726,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Co tu jest? Lista została zaktualizowana, aby dopasować warstwy, które są na.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Błąd renderowania własnego popup:",
               "src": "machine",
@@ -20304,16 +20784,16 @@
           }
         },
         "pt-br": {
-          "file": "3705e9906ae9",
+          "file": "7e3110f4c0d6",
           "counts": {
             "esri": 47,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -20576,6 +21056,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "O que tem aqui? pesquisa cada camada que é ligada e mostrando no zoom atual, ao redor do ponto que você clicou, e lista o que encontra, uma linha por recurso.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Ligar ou desligar camadas na lista de camadas enquanto a lista está aberta e atualiza por si só.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Clique em uma linha para ver seus detalhes. Use Back para voltar para a lista e Zoom para ir para esse recurso.",
               "src": "machine",
@@ -20605,6 +21095,11 @@
               "t": "Em uma tela sensível ao toque, pressione e segure o mapa por cerca de meio segundo para abrir o menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Está desligado, ou não aparece neste zoom. Ligue na lista de camadas, amplie até que apareça, e clique com o botão direito novamente.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nada acontece no clique direito: o clique caiu fora do mapa, ou o menu do navegador assumiu. Clique direito novamente no mapa.",
@@ -21086,6 +21581,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "O quê está aqui? A lista foi atualizada para combinar com as camadas que estão.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Erro ao renderizar popup personalizado:",
               "src": "machine",
@@ -21139,16 +21639,16 @@
           }
         },
         "pt-pt": {
-          "file": "236019af9f57",
+          "file": "db4eda1c6232",
           "counts": {
             "esri": 45,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -21411,6 +21911,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "O que há aqui? pesquisa cada camada que é ligada e mostra no zoom atual, em torno do ponto que você clicou, e lista o que ele encontra, uma linha por recurso.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Activar ou desactivar as camadas na lista de camadas enquanto a lista está aberta e actualiza por si só.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Clique em uma linha para ver seus detalhes. Use Voltar para retornar à lista e Zoom para ir para esse recurso.",
               "src": "machine",
@@ -21440,6 +21950,11 @@
               "t": "Em uma tela sensível ao toque, pressione e segure no mapa por cerca de meio segundo para abrir o menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Falta uma camada do O que está aqui?: está desligada, ou não aparece neste zoom. Ligue-o na lista de camadas, aumente o zoom até que ele apareça e clique com o botão direito novamente.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nada acontece no clique direito: o clique caiu fora do mapa, ou o menu do navegador assumiu. Clique com o botão direito novamente no próprio mapa.",
@@ -21921,6 +22436,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "O quê? a lista foi atualizada para corresponder às camadas que estão ligadas.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Erro ao renderizar a janela personalizada:",
               "src": "machine",
@@ -21979,16 +22499,16 @@
           }
         },
         "ro": {
-          "file": "83e41eeece35",
+          "file": "f8e016054b21",
           "counts": {
             "esri": 43,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -22251,6 +22771,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Ce e aici? caută fiecare strat care este pornit și arată la zoom curent, în jurul locului pe care l-ați făcut clic, și enumeră ceea ce găsește, un rând pe funcție.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Porniți sau dezactivați straturile din lista de straturi în timp ce lista este deschisă și se actualizează singură.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Faceţi clic pe un rând pentru a vedea detaliile sale. Utilizați Înapoi pentru a reveni la lista și Zoom pentru a merge la acea caracteristică.",
               "src": "machine",
@@ -22280,6 +22810,11 @@
               "t": "Pe un ecran tactil, apăsați și țineți apăsat pe hartă pentru aproximativ o jumătate de secundă pentru a deschide meniul.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Lipsește un strat din Ce este aici?: este închis, sau nu apare la acest zoom. Porniți-l în lista de straturi, măriți până când apare, și faceți clic dreapta din nou.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nimic nu se întâmplă pe clic dreapta: click-ul a aterizat în afara hărții, sau meniul browser-ului preluat. Faceţi clic din nou pe hartă.",
@@ -22761,6 +23296,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Ce e aici? lista a fost actualizată pentru a se potrivi straturilor care sunt pe.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Eroare la redarea popup-ului personalizat:",
               "src": "machine",
@@ -22814,16 +23354,16 @@
           }
         },
         "ru": {
-          "file": "6808482d0a8b",
+          "file": "bacb37c96d07",
           "counts": {
             "esri": 43,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 166,
+            "machine": 170,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -23086,6 +23626,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Что здесь? Проводит поиск по каждому слою, который включен и отображается в текущем зуме, вокруг места, на которое вы нажали, и перечисляет то, что он находит, по одному ряду на функцию.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Включайте или выключайте слои в списке слоев, пока список открыт и обновляется сам по себе.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Нажмите на строку, чтобы увидеть ее детали. Используйте Back, чтобы вернуться в список, и Zoom, чтобы перейти к этой функции.",
               "src": "machine",
@@ -23115,6 +23665,11 @@
               "t": "На сенсорном экране нажмите и удерживайте на карте примерно полсекунды, чтобы открыть меню.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Слой отсутствует из Что здесь?: он выключен, или он не отображается при этом зум. Переключите его в списке слоев, масштабируйте, пока он не появится, и снова щелкните правой кнопкой мыши.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "На правом клике ничего не происходит: клик приземлился за пределами карты, или меню браузера взяло верх. Нажмите еще раз на саму карту.",
@@ -23596,6 +24151,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Что здесь? Список был обновлен, чтобы соответствовать слоям, которые включены.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Ошибка отображения пользовательского всплывающего окна:",
               "src": "machine",
@@ -23659,16 +24219,16 @@
           }
         },
         "sk": {
-          "file": "59222e96ffb3",
+          "file": "360ba237d1ce",
           "counts": {
             "esri": 44,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -23931,6 +24491,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Čo je tu? prehľadá každú zapnutú vrstvu a zobrazí sa na aktuálnom zoome, okolo miesta, na ktorom ste klikli, a uvádza zoznam toho, čo nájde, jeden riadok za funkciu.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Zapnite alebo vypnite vrstvy v zozname vrstiev, kým je zoznam otvorený a aktualizuje sa sám.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknite na riadok pre zobrazenie detailov. Použite Späť na návrat do zoznamu a Zoom ísť do tejto funkcie.",
               "src": "machine",
@@ -23960,6 +24530,11 @@
               "t": "Na dotykovej obrazovke stlačte a podržte na mape približne pol sekundy a otvorte menu.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Chýba vrstva z toho, čo je tu?: je vypnutá, alebo sa neukáže v tomto zoome. Zapnite ho vo vrstve, priblížte ho, kým sa zobrazí, a kliknite pravým tlačidlom znova.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nič sa nedeje pravým tlačidlom myši: kliknite mimo mapy, alebo menu prehliadača prevzal. Kliknite pravým tlačidlom myši na mapu.",
@@ -24441,6 +25016,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Čo je tu? Zoznam bol aktualizovaný tak, aby zodpovedal vrstvám, ktoré sú na.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Chyba pri zobrazovaní vlastného popupupu:",
               "src": "machine",
@@ -24499,16 +25079,16 @@
           }
         },
         "sl": {
-          "file": "5b067b33e185",
+          "file": "4f4a7d2b6ac7",
           "counts": {
             "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -24771,6 +25351,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Kaj je tukaj? išče vsako plast, ki je vklopljena in prikazuje pri trenutnem zoomu, okoli mesta, ki ste ga kliknili, in navaja, kaj najde, eno vrstico na funkcijo.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Vklopi ali izklopi plasti v seznamu slojev, medtem ko je seznam odprt in se sam posodablja.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknite vrstico za prikaz njenih podrobnosti. Uporabite Nazaj za vrnitev na seznam in Zoom, da gredo na to funkcijo.",
               "src": "machine",
@@ -24800,6 +25390,11 @@
               "t": "Na zaslonu na dotik pritisnite in držite zemljevid približno pol sekunde, da odprete meni.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Plast manjka od Kaj je tukaj?: je izklopljena, ali pa se ne prikaže na tej povečavi. Vklopi ga na seznamu slojev, povečaj, dokler se ne prikaže, in ponovno desno klikni.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Nič se ne zgodi ob desnem kliku: klik je pristal zunaj zemljevida, ali pa je menu brskalnika prevzel. Z desnim gumbom ponovno kliknite na zemljevid.",
@@ -25281,6 +25876,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Kaj je tukaj? Seznam je bil posodobljen, da se ujema s plastmi.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Napaka pri odpiranju po meri:",
               "src": "machine",
@@ -25334,16 +25934,16 @@
           }
         },
         "sr": {
-          "file": "c35b36a2cc40",
+          "file": "022a326865bc",
           "counts": {
             "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -25606,6 +26206,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Šta je ovde? Pretražuje svaki sloj koji je uključen i pokazuje na trenutnom zumu, oko mesta na koje ste kliknuli, i navodi šta nađe, jedan red po osobini.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Uključite ili isključite slojeve u listi slojeva dok je lista otvorena i sama ažurira.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Kliknite red da vidite njegove detalje. Koristite Nazad da se vratite na listu i Zoom da biste otišli na tu osobinu.",
               "src": "machine",
@@ -25635,6 +26245,11 @@
               "t": "Na ekranu za dodir, pritisnite i držite na mapi oko pola sekunde da otvorite meni.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Nedostaje jedan sloj iz Šta je ovde?: isključen je ili se ne vidi na ovom uvećanju. Uključite ga u listu slojeva, zumirajte dok se ne pokaže i ponovo kliknite desnim dugmetom.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Ništa se ne dešava na desnom kliku: klik je sleteo van mape, ili je izbornik preglednika preuzeo. Desni klik ponovo na samu mapu.",
@@ -26116,6 +26731,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Lista je ažurirana kako bi odgovarala slojevima koji su na njoj.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Greška pri pravljenju korisničkog popup-a:",
               "src": "machine",
@@ -26169,16 +26789,16 @@
           }
         },
         "sv": {
-          "file": "91c3718fcebf",
+          "file": "0a373375968e",
           "counts": {
             "esri": 44,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -26441,6 +27061,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Vad är här? Söker varje lager som är påslagen och visar på den aktuella zoomen, runt den plats du klickade, och listar vad den hittar, en rad per funktion.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Slå lager på eller av i lagerlistan medan listan är öppen och den uppdateras själv.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Klicka på en rad för att se dess detaljer. Använd Back för att återvända till listan och Zoom för att gå till den funktionen.",
               "src": "machine",
@@ -26470,6 +27100,11 @@
               "t": "På en pekskärm, tryck och håll på kartan i ungefär en halv sekund för att öppna menyn.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Ett lager saknas från Vad är här?: det är avstängt, eller det visar inte på denna zoom. Byt den på i lagerlistan, zooma in tills den visar och högerklicka igen.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Inget händer på högerklick: klicket landade utanför kartan, eller webbläsarmenyn tog över. Högerklicka igen på själva kartan.",
@@ -26951,6 +27586,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Vad är här? Listan uppdaterades för att matcha de lager som finns på.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Fel rendering custom popup:",
               "src": "machine",
@@ -27004,16 +27644,16 @@
           }
         },
         "th": {
-          "file": "b1130b3f80e9",
+          "file": "11ff6ef0cab0",
           "counts": {
             "esri": 42,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -27276,6 +27916,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "อะไรอยู่ที่นี่? สืบค้นทุกชั้นที่ถูกสลับและแสดงเมื่อย่อ/ขยายปัจจุบัน รอบจุดที่คุณคลิก และรายการสิ่งที่ค้นพบ แถวต่อคุณสมบัติ",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "เปิดเลเยอร์หรือปิดรายการเลเยอร์ ในขณะที่รายการถูกเปิด และปรับปรุงเอง",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "คลิกแถวเพื่อดูรายละเอียด ใช้ย้อนกลับไปยังรายการและย่อขยายไปยังคุณสมบัติดังกล่าว",
               "src": "machine",
@@ -27305,6 +27955,11 @@
               "t": "ในหน้าจอสัมผัส กดและถือบนแผนที่ประมาณครึ่งวินาทีเพื่อเปิดเมนู",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "เลเยอร์หายไปจากอะไรตรงนี้?: มันถูกปิด หรือมันไม่ได้แสดงที่ซูมนี้ สลับมันในรายการชั้น, ขยายเข้าไปจนกระทั่งมันแสดง, และคลิกขวาอีกครั้ง",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "ไม่มีอะไรเกิดขึ้นเมื่อคลิกเมาส์ปุ่มขวา: การคลิกเมาส์จะลงจอดนอกแผนที่ หรือเมนูเว็บเบราว์เซอร์เข้าควบคุม คลิกขวาอีกครั้งบนแผนที่ตัวเอง",
@@ -27786,6 +28441,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "อะไรอยู่ที่นี่? รายชื่อถูกปรับปรุงให้ตรงกับเลเยอร์",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "เกิดข้อผิดพลาดระหว่างการแสดงผลป๊อปอัปที่กําหนดเอง:",
               "src": "machine",
@@ -27844,16 +28504,16 @@
           }
         },
         "tr": {
-          "file": "22aa374df3bf",
+          "file": "9081320f6c90",
           "counts": {
             "esri": 45,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -28116,6 +28776,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Burada ne var? Şu anda yayınlanan ve gösteren her tabakayı arama, tıkladığın yerde ve hangi bulduğunu listeler, bir satır her özellik.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Liste açıkken ya da kendi tarafından güncellemelerini açın.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Ayrıntıları görmek için bir satır tıklayın. Bu özellike gitmek için listeye ve Zoom'a geri dönmek için geri dönün.",
               "src": "machine",
@@ -28145,6 +28815,11 @@
               "t": "Bir dokunmatik ekranda, basın ve menüyü açmak için yaklaşık yarım saniye boyunca haritada tutun.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Buradakilerden bir tabaka eksik mi?: kapalı mı, yoksa bu zoomda göstermiyor. Bunu katman listesinde, şovlara kadar yakınlaştırın ve tekrar tıklayın.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Hiçbir şey doğru tıklamada olmaz: tıklama haritanın dışına çıktı veya tarayıcı menüsü devraldı. Doğru haritanın kendisi üzerinde tekrar tıklayın.",
@@ -28626,6 +29301,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Burada ne var? Liste, üzerinde olan tabakaları eşleştirmek için güncellendi.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Hata oluşturma özel popup:",
               "src": "machine",
@@ -28679,16 +29359,16 @@
           }
         },
         "zh-cn": {
-          "file": "3c7608de795a",
+          "file": "593df4bbefc8",
           "counts": {
             "esri": 45,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -28951,6 +29631,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "这是什么? 搜索当前缩放时所打开和显示的每一层, 围绕单击的位置, 并列出它找到的, 每个特性一行。",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "在列表打开时打开或关闭层列表, 并自行更新 。",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "单击一行查看其细节 。 使用返回到列表中, 使用缩放到该特性 。",
               "src": "machine",
@@ -28980,6 +29670,11 @@
               "t": "在触摸屏上,按下并按住地图约半秒即可打开菜单.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "从这里少了一层 : 它被关闭了, 或者在这个缩放时没有显示 。 在图层列表中切换,放大到显示为止,再右键点击.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "右键点击时无事发生:点击落在地图外,或者浏览器菜单接管. 右键再次点击地图本身 。",
@@ -29461,6 +30156,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "这是什么? 列表已更新,以匹配所显示的层。",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "渲染自定义弹出出出错 :",
               "src": "machine",
@@ -29519,16 +30219,16 @@
           }
         },
         "uk": {
-          "file": "dfcf24d26f9d",
+          "file": "631be0157212",
           "counts": {
             "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -29791,6 +30491,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Що тут? пошук кожного шару, який перемикається і показується на поточний зум, навколо місця, натискається і списує, що він знаходить, один ряд за функції.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Поверніть шари на або відключіть в список шарів, поки список відкриється і його оновлення по собі.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Натисніть рядок, щоб побачити його деталі. Використовуйте зворотний зв'язок для повернення до списку і Zoom, щоб перейти до цієї функції.",
               "src": "machine",
@@ -29820,6 +30530,11 @@
               "t": "На сенсорному екрані натисніть і утримуйте на карті близько половини другого, щоб відкрити меню.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Шар відсутній з Що тут?: він вимкнений, або він не відображається на цьому зумі. Перемикайте його в списку шарів, збільшуйте до тих пір, поки він не показує, і клацніть правою кнопкою миші знову.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Ніщо відбувається на правому кліку: натиснути, висадивши за межі карти, або меню браузера. Клацніть правою кнопкою миші знову на карті.",
@@ -30301,6 +31016,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Що тут? Список було оновлено, щоб відповідати шарам, які знаходяться на.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Помилка рендерингу на замовлення:",
               "src": "machine",
@@ -30354,16 +31074,16 @@
           }
         },
         "vi": {
-          "file": "209094a8c01a",
+          "file": "cc33ae9ba329",
           "counts": {
             "esri": 45,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 165,
+            "machine": 169,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -30626,6 +31346,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "Cái gì đây? Tìm kiếm mỗi lớp được bật và hiển thị tại phóng đại hiện tại, xung quanh điểm bạn nhấn, và liệt kê những gì nó tìm thấy, một hàng trên mỗi tính năng.",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "Bật hay tắt các lớp trong khi danh sách được mở và tự nó cập nhật.",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "Nhấn một hàng để xem chi tiết của nó. Sử dụng trở lại danh sách và Zoom để đi đến đó.",
               "src": "machine",
@@ -30655,6 +31385,11 @@
               "t": "Trên màn hình cảm ứng, hãy ấn vào bản đồ trong khoảng nửa giây để mở thực đơn.",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "Một lớp bị thiếu từ những gì ở đây?: nó bị tắt, hoặc nó không hiển thị tại phóng to này. Bật nó lên trong danh sách lớp, phóng to cho đến khi nó hiện ra, và nhấn chuột phải lần nữa.",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "Không có gì xảy ra khi nhắp phải: nhấn vào bên ngoài bản đồ, hoặc trình đơn duyệt tiếp tục. Nhấn phải lần nữa vào bản đồ.",
@@ -31136,6 +31871,11 @@
               "src": "machine",
               "h": "5a5e22033a3c"
             },
+            "whUpdated": {
+              "t": "Cái gì đây? Danh sách đã được cập nhật để phù hợp với các lớp đang có.",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
+            },
             "whPopupRenderError": {
               "t": "Gặp lỗi khi vẽ sự bật lên tự chọn:",
               "src": "machine",
@@ -31194,16 +31934,16 @@
           }
         },
         "zh-hk": {
-          "file": "e044be3fefbb",
+          "file": "1d51fc652031",
           "counts": {
             "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -31466,6 +32206,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "有甚么. 在您所點擊的地點相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相相接相相接相接相接相接相相接相相相相相接相接相相接相相相相相相相相相接相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "在清單開啟并自動更新相關相關相關相關相關相關相關相關相關相",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "點擊一列以查看其細節 。 使用回歸到清單中, 使用 Zimo 來執行此功能 。",
               "src": "machine",
@@ -31495,6 +32245,11 @@
               "t": "在觸摸屏上 按住地圖半秒鐘",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "有一層被錯失了? 有一層被關閉了, 有嗎? 在地層清單中切換, 在顯示前放大, 再按右鍵 。",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "右鍵沒有發生任何事情: 點擊落在地圖外面, 或是瀏覽器選單被接管 。 在地圖本身再按右鍵 。",
@@ -31975,6 +32730,11 @@
               "t": "此特性沒有要顯示的屬性 。",
               "src": "machine",
               "h": "5a5e22033a3c"
+            },
+            "whUpdated": {
+              "t": "有甚么. 列表已更新以匹配所上層。",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
             },
             "whPopupRenderError": {
               "t": "自訂彈出出錯 :",
@@ -32029,16 +32789,16 @@
           }
         },
         "zh-tw": {
-          "file": "e044be3fefbb",
+          "file": "1d51fc652031",
           "counts": {
             "esri": 46,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 164,
+            "machine": 168,
             "stale": 0,
-            "missing": 4
+            "missing": 0
           },
           "entries": {
             "_widgetLabel": {
@@ -32301,6 +33061,16 @@
               "src": "machine",
               "h": "c2d0aaf8146b"
             },
+            "helpInfo1": {
+              "t": "有甚么. 在您所點擊的地點相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相相接相相接相接相接相接相相接相相相相相接相接相相接相相相相相相相相相接相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相",
+              "src": "machine",
+              "h": "98bacb849bf1"
+            },
+            "helpInfoLive": {
+              "t": "在清單開啟并自動更新相關相關相關相關相關相關相關相關相關相",
+              "src": "machine",
+              "h": "d0e4e82552f3"
+            },
             "helpInfo2": {
               "t": "點擊一列以查看其細節 。 使用回歸到清單中, 使用 Zimo 來執行此功能 。",
               "src": "machine",
@@ -32330,6 +33100,11 @@
               "t": "在觸摸屏上 按住地圖半秒鐘",
               "src": "machine",
               "h": "76c5fdfdc8cb"
+            },
+            "helpTroubleWhatsHereMissing": {
+              "t": "有一層被錯失了? 有一層被關閉了, 有嗎? 在地層清單中切換, 在顯示前放大, 再按右鍵 。",
+              "src": "machine",
+              "h": "bfce7939b216"
             },
             "helpTroubleNoMenu": {
               "t": "右鍵沒有發生任何事情: 點擊落在地圖外面, 或是瀏覽器選單被接管 。 在地圖本身再按右鍵 。",
@@ -32810,6 +33585,11 @@
               "t": "此特性沒有要顯示的屬性 。",
               "src": "machine",
               "h": "5a5e22033a3c"
+            },
+            "whUpdated": {
+              "t": "有甚么. 列表已更新以匹配所上層。",
+              "src": "machine",
+              "h": "7b3a37c24b9a"
             },
             "whPopupRenderError": {
               "t": "自訂彈出出錯 :",
@@ -33212,16 +33992,16 @@
       },
       "locales": {
         "ar": {
-          "file": "7e048b05e8d3",
+          "file": "d39709a4bcb5",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -34174,6 +34954,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "ما هو هنا يفتش كل طبقة التي تحولت في الخريطة ورسمت في حديقة الحيوان الحالية، لذلك تتبع مسحة الخرائط فك طبقة هنا للحفاظ على ما هو هنا من أي وقت مضى تفتيشه. تزيين المجموعة يترك كل طبقة فيها",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "ويُبحث تلقائياً عن الملاوير الذين أضيفوا إلى الخريطة فيما بعد، على سبيل المثال مع إضافة بيانات في قائمة طبقات. فقط الطبقات التي لا تلبسها",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "هذا التطبيق إستخدم قائمة من الطبقات لتضمّن، وإنقاذ قبل ما يتبع الخريطة وهي تورد الآن طبقات لتركها بدلا من ذلك: وتدغدغ الطبقات نفسها، وتبحث الطبقات المضافة فيما بعد. احتفظ بالتطبيق لإبقاء التغيير",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "إختارْ a مسحة خريطة فوق أولاً لتَحْملُ شجرةَ طبقاتِه.",
               "src": "machine",
@@ -34632,16 +35427,16 @@
           }
         },
         "bg": {
-          "file": "486f46900b51",
+          "file": "3b20e4a7c792",
           "counts": {
             "esri": 52,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -35594,6 +36389,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Какво е тук търси всеки слой, който е включен в картата и начертан в текущото увеличение, така че тя следва джаджата Карта Layers, тъй като хората включват и изключват слоеве. Развържете слой тук, за да не може това, което е тук да го търси. Развързването на група изключва всеки слой в нея.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Слоеве добавени към картата по-късно, например с Добавяне на данни в списък със слоеве, се търсят автоматично. Само слоевете, които отлепяш са оставени.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Това приложение използва списък на слоевете, за да включва, записва преди What's Here следва картата. Сега се посочват слоевете, които да се оставят навън вместо това: същите слоеве са тиктакане, а добавените слоеве по-късно се търсят. Запазете приложението, за да запазите промяната.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Изберете карта джаджа над първо да заредите своя слой дърво.",
               "src": "machine",
@@ -36052,16 +36862,16 @@
           }
         },
         "bs": {
-          "file": "588ca0a435df",
+          "file": "deef5517f7d5",
           "counts": {
             "esri": 56,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 278,
+            "machine": 281,
             "stale": 0,
-            "missing": 6
+            "missing": 3
           },
           "entries": {
             "customActions": {
@@ -37004,6 +37814,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Šta ovdje pretražuje svaki sloj koji je uključen u mapi i iscrtan na trenutnom uvećanju, tako da slijedi grafički element Slojevi za mape dok ljudi uključuju i gase slojeve. Otkopčaj sloj ovdje da bi spriječio ono što je ovdje da ga ikada pretražuje. Unticking grupa izostavlja svaki sloj u njemu.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Slojevi koji su kasnije dodani na mapu, na primjer sa podacima Dodaj u listu slojeva, automatski se pretražuju. Izostavljeni su samo slojevi koje otkopčate.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ova aplikacija je koristila listu slojeva za uključivanje, snimljeno prije What's Here slijedi mapu. Sada navodi slojeve da izostave umjesto toga: isti slojevi su označeni, a slojevi dodani kasnije se pretražuju. Sačuvajte aplikaciju da zadržite promjenu.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Izaberi grafički element mape prije nego što učitaš njegovo stablo sloja.",
               "src": "machine",
@@ -37457,16 +38282,16 @@
           }
         },
         "ca": {
-          "file": "ae2c5dc5fc09",
+          "file": "50f2594a270b",
           "counts": {
             "esri": 52,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 285,
+            "machine": 288,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -38439,6 +39264,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "El que és aquí cerca cada capa que està activat en el mapa i dibuixa en el zoom actual, de manera que segueix l' estri Maps capes mentre la gent apaga capes i s' apaga. Tanca una capa aquí per mantenir el que hi ha aquí des de la recerca. Aixecar un grup surt de cada capa.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Capes afegits al mapa més tard, per exemple amb Afegeix dades en una llista de capes, se cercaran automàticament. Només les capes que no et queden.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Aquesta aplicació usa una llista de capes per incloure, desat abans del que està aquí seguit del mapa. Ara llista les capes per sortir en lloc d'això: les mateixes capes estan marques, i les capes afegides més tard seran cercades. Desa l' aplicació per a mantenir el canvi.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Seleccioneu un estri de mapa sobre primer per a carregar el seu arbre de capes.",
               "src": "machine",
@@ -38897,16 +39737,16 @@
           }
         },
         "cs": {
-          "file": "a173d894d22d",
+          "file": "423c174eb47a",
           "counts": {
             "esri": 52,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -39864,6 +40704,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Co je zde hledá každou vrstvu, která je zapnuta v mapě a nakreslena v aktuálním zoomu, takže to sleduje widget Map Layers, jak lidé zapínají a vypínají vrstvy. Oddělte vrstvu, aby to, co je tady, nikdy neprohledávalo. Odříznutí skupiny vynechává každou vrstvu.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Vrstvy přidávané do mapy později, například s přidáním dat v seznamu vrstev, jsou automaticky vyhledávány. Jen vrstvy, které odklízíte, jsou vynechány.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Tato aplikace použila seznam vrstev, které měla obsahovat, uložená před tím, než co je zde následovalo mapu. To nyní uvádí vrstvy vynechat místo: stejné vrstvy jsou zaškrtnuty, a vrstvy přidány později se hledají. Uložit aplikaci pro zachování změny.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Nejprve zvolte mapový widget, který načte vrstvu stromu.",
               "src": "machine",
@@ -40322,16 +41177,16 @@
           }
         },
         "da": {
-          "file": "f26b105893c4",
+          "file": "7eeb51b1fb90",
           "counts": {
             "esri": 50,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 284,
+            "machine": 287,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -41299,6 +42154,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Hvad er her søger hvert lag, der er tændt på kortet og tegnet ved den aktuelle zoom, så det følger kort Layers widget som folk tænder og slukker. Fjern et lag her for at forhindre, at det, der er her, nogensinde søger det. En gruppe udelader alle lag.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Lag tilføjet til kortet senere, for eksempel med Tilføj data i et lag liste, søges automatisk. Kun de lag, du sætter af, er udeladt.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Denne app brugte en liste af lag til at inkludere, gemt før Hvad er her fulgte kortet. Det nu lister lag til at udelade i stedet: de samme lag er tikket, og lag tilføjet senere gennemsøges. Gem appen til at beholde ændringen.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Vælg en kortkontrol over først for at indlæse sit lagtræ.",
               "src": "machine",
@@ -41757,16 +42627,16 @@
           }
         },
         "de": {
-          "file": "a6a6ae30d15b",
+          "file": "8a4544d12572",
           "counts": {
             "esri": 50,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 286,
+            "machine": 289,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -42734,6 +43604,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "What's Here durchsucht jede Ebene, die in der Karte eingeschaltet und im aktuellen Zoom gezeichnet wird, so dass sie dem Map Layers-Widget folgt, wenn die Leute die Ebenen ein- und ausschalten. Deaktivieren Sie hier eine Ebene, um What's Here davon abzuhalten, sie jemals zu suchen. Das Aufdecken einer Gruppe lässt jede Schicht darin aus.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Schichten, die später zur Karte hinzugefügt werden, beispielsweise mit Daten in einer Layerliste hinzufügen, werden automatisch durchsucht. Nur die Schichten, die Sie abhaken, werden ausgelassen.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Diese App verwendete eine Liste von Ebenen, die enthalten waren, bevor What's Here der Karte folgte. Es listet nun die Schichten auf, die stattdessen weggelassen werden sollen: Die gleichen Schichten werden angekreuzt und später hinzugefügte Schichten werden durchsucht. Speichern Sie die App, um die Änderung beizubehalten.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Wählen Sie zuerst ein Karten-Widget aus, um den Layer-Baum zu laden.",
               "src": "machine",
@@ -43202,16 +44087,16 @@
           }
         },
         "el": {
-          "file": "8159bfcd0972",
+          "file": "cde67baa7f9e",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -44164,6 +45049,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Τι είναι εδώ ψάχνει κάθε στρώμα που είναι ενεργοποιημένο στο χάρτη και σχεδιάζεται στο τρέχον ζουμ, έτσι ώστε να ακολουθεί το γραφικό συστατικό Layers χάρτη καθώς οι άνθρωποι ενεργοποιούν τα στρώματα επάνω και off. Ξεκολλήστε ένα στρώμα εδώ για να μην το ψάξει ποτέ αυτό που είναι εδώ. Ανοίγοντας μια ομάδα αφήνει έξω κάθε στρώμα σε αυτό.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Τα στρώματα που προστίθενται στο χάρτη αργότερα, για παράδειγμα με προσθήκη δεδομένων σε μια λίστα επιπέδων, αναζητούνται αυτόματα. Μόνο τα στρώματα που ξεκολλάς μένουν έξω.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Αυτή η εφαρμογή χρησιμοποίησε μια λίστα των στρωμάτων για να συμπεριλάβει, αποθηκεύεται πριν Τι είναι Εδώ ακολούθησε το χάρτη. Τώρα απαριθμεί τα στρώματα που πρέπει να παραλείψουν: τα ίδια στρώματα ενεργοποιούνται και τα στρώματα που προστίθενται αργότερα αναζητούνται. Αποθήκευση της εφαρμογής για να κρατήσετε τα ρέστα.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Επιλέξτε ένα γραφικό συστατικό χάρτη πάνω πρώτα για να φορτώσετε το δέντρο στρώμα του.",
               "src": "machine",
@@ -44622,16 +45522,16 @@
           }
         },
         "es": {
-          "file": "77bd78875004",
+          "file": "c279f30f34dd",
           "counts": {
             "esri": 53,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 283,
+            "machine": 286,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -45594,6 +46494,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Lo que está Aquí busca cada capa que se enciende en el mapa y se dibuja en el zoom actual, por lo que sigue el widget de Map Layers a medida que la gente se enciende y se apaga. Untick una capa aquí para mantener lo que está aquí desde siempre buscándola. Desvelar un grupo deja cada capa en él.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Las capas agregadas al mapa más tarde, por ejemplo con Add data in a layer list, se registran automáticamente. Sólo quedan las capas que desentrañas.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Esta aplicación utilizó una lista de capas para incluir, guardado antes de lo que está aquí seguido el mapa. Ahora enumera las capas para dejar fuera en su lugar: las mismas capas están marcadas, y las capas agregadas más adelante son registradas. Guarda la aplicación para mantener el cambio.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Seleccione un widget de mapa sobre el primero para cargar su árbol de capa.",
               "src": "machine",
@@ -46052,16 +46967,16 @@
           }
         },
         "et": {
-          "file": "e6e8bcf1550b",
+          "file": "22703e429d31",
           "counts": {
             "esri": 53,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -47019,6 +47934,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Mis siin on, otsib iga kihi, mis on kaardil sisse lülitatud ja joonistatud praeguse suumi juures, nii et see järgib kaardikihtide vidinat, kui inimesed kihid sisse ja välja lülitavad. Võta kiht lahti, et see, mis siin on, seda kunagi ei otsiks. Rühma lahtivõtmine jätab välja iga kihi selles.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Hiljem kaardile lisatud kihid, näiteks kihtide loendis andmete lisamine, otsitakse automaatselt. Välja jäetakse ainult need kihid, mida te eemaldate.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "See rakendus kasutas kihtide loendit, mis salvestati enne, kui Mis siin järgnes kaardile. Nüüd loetletakse kihid, mida selle asemel välja jätta: samad kihid märgistatakse ja hiljem lisatud kihid otsitakse. Salvesta rakendus muudatuste hoidmiseks.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Vali esmalt kaardividin, et laadida selle kihipuu.",
               "src": "machine",
@@ -47477,16 +48407,16 @@
           }
         },
         "fi": {
-          "file": "77cd2020d917",
+          "file": "9ecf4a8a7c9a",
           "counts": {
             "esri": 55,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -48439,6 +49369,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Mitä täällä etsii jokainen kerros, joka on päällä kartalla ja piirretty nykyisen zoomauksen, joten se seuraa Kartta Layers widget kuin ihmiset sammuttaa kerroksia. Tyhjennä kerros tästä estääksesi sitä etsimästä. Ryhmä jättää pois kaikki kerrokset.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Kartalle myöhemmin lisätyt tasot, esimerkiksi Add-tiedot kerrosluettelossa, etsitään automaattisesti. Vain kerrokset, joita et koske, jätetään pois.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Tämä sovellus käytti luetteloa kerroksia sisällyttää, tallennettu ennen What's Here seurasi karttaa. Se listaa nyt kerrokset jättää pois sen sijaan: samat kerrokset rastitetaan, ja kerrokset lisätään myöhemmin etsitään. Tallenna sovellus pitääksesi vaihtorahat.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Valitse ensin karttaelementti ladataksesi sen kerrospuun.",
               "src": "machine",
@@ -48897,16 +49842,16 @@
           }
         },
         "fr": {
-          "file": "ef0286ddd18e",
+          "file": "18de68a3f9aa",
           "counts": {
             "esri": 49,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 284,
+            "machine": 287,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -49869,6 +50814,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "What's Here recherche chaque calque qui est activé dans la carte et dessiné au zoom actuel, de sorte qu'il suit le widget Map Layers lorsque les gens allument et désactivent les calques. Détache une couche ici pour empêcher ce qui est ici de le chercher. Détachement d'un groupe enlevant toutes les couches.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Les calques ajoutés à la carte plus tard, par exemple avec Ajouter des données dans une liste de calques, sont recherchés automatiquement. Seules les couches que vous décochez sont laissées de côté.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Cette application a utilisé une liste de calques à inclure, sauvegardé avant What's Here a suivi la carte. Il liste maintenant les calques à laisser de côté : les mêmes calques sont cochés, et les calques ajoutés plus tard sont recherchés. Enregistrer l'application pour garder la modification.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Sélectionnez un widget de carte au-dessus pour charger son arborescence de calques.",
               "src": "machine",
@@ -50332,16 +51292,16 @@
           }
         },
         "he": {
-          "file": "ee2ffea4fc64",
+          "file": "6c0ea6819d0f",
           "counts": {
             "esri": 55,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -51294,6 +52254,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "מה כאן מחפש כל שכבה שעוברת במפה ונמשכת בגן החיות הנוכחי, אז זה עוקב אחר שכבת המפה כאנשים הופכים שכבות. נקה שכבה כאן כדי לשמור על מה שנמצא כאן אי פעם בחיפוש אחר זה. Unticking קבוצה משאירה בתוכה כל שכבה.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "שכבות שנוספו למפה מאוחר יותר, למשל עם הוספת נתונים ברשימה שכבתית, חיפשו באופן אוטומטי. רק השכבות שאתם לא מעשנים נותרו בחוץ.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "אפליקציה זו השתמשה ברשימת השכבות כדי לכלול, שנשמרו לפני מה שנמצא כאן בעקבות המפה. עכשיו היא מתעדת את השכבות לעזוב במקום: אותן שכבות הן קרות, ושכבות שנוספו מאוחר יותר חיפשו. שמור את האפליקציה כדי לשמור על השינוי.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "בחר מפה widget מעל הראשון לטעון את עץ השכבה שלו.",
               "src": "machine",
@@ -51752,16 +52727,16 @@
           }
         },
         "hr": {
-          "file": "2905e4e835f3",
+          "file": "d8b9048c7a70",
           "counts": {
             "esri": 56,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 280,
+            "machine": 283,
             "stale": 0,
-            "missing": 4
+            "missing": 1
           },
           "entries": {
             "customActions": {
@@ -52709,6 +53684,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Ono što je ovdje traži svaki sloj koji je uključen u karti i nacrtan na trenutnom zumu, tako da slijedi Map Layers widget kao ljudi uključite i isključite. Otkopčajte sloj ovdje zadržati ono što je ovdje iz ikada pretraživanja. Unticking grupa izostavlja svaki sloj u njemu.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Slojevi dodani na kartu kasnije, na primjer s Dodati podatke u popisu slojeva, automatski se pretražuju. Samo slojevi koje untick su izostavljeni.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ova aplikacija koristi popis slojeva za uključivanje, spremljen prije What's Here slijedio kartu. Ona sada navodi slojeve da izostave umjesto: isti slojevi su označeni, a slojevi dodani kasnije se pretražuju. Spremi aplikaciju za zadržavanje promjene.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Odaberite mapu widget iznad prvi učitati svoj sloj stablo.",
               "src": "machine",
@@ -53167,16 +54157,16 @@
           }
         },
         "hu": {
-          "file": "64c119e41b40",
+          "file": "beb97a4b5018",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -54129,6 +55119,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Ami itt van, az a térkép minden rétegét átnézi, ami be van kapcsolva, és az aktuális zoomnál rajzol, így követi a térkép rétegek szélességét, amikor az emberek rétegeket kapcsolnak ki és be. Oldozz ki egy réteget, hogy megakadályozd, hogy bármi is legyen itt. A csoport kiszabadítása minden rétegét kihagyja.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "A térképhez később hozzáadott rétegek, például a réteglistában szereplő adatok hozzáadása esetén automatikusan keresendők. Csak a rétegeket hagyja ki.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ez az alkalmazás a rétegek listáját használta, amit a térkép után mentett el. Most azokat a rétegeket sorolja fel, amelyeket inkább kihagy: ugyanazokat a rétegeket jelölik meg, és később további rétegeket keresnek. Mentse az alkalmazás tartani a visszajáró.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Válassza ki a fenti térkép widget először betölteni a réteg fa.",
               "src": "machine",
@@ -54587,16 +55592,16 @@
           }
         },
         "id": {
-          "file": "2698136d351e",
+          "file": "114a3a2e0b40",
           "counts": {
             "esri": 50,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 283,
+            "machine": 286,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -55559,6 +56564,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Apa yang Di sini mencari setiap lapis yang diaktifkan dalam peta dan digambar pada zoom saat ini, sehingga mengikuti widget Map Lapers saat orang-orang menyalakan dan mematikan lapisan. Mencabut lapisan di sini untuk menjaga Apa yang Di sini dari pernah mencarinya. Tidak berdetak kelompok daun keluar setiap lapisan di dalamnya.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Lapisan ditambahkan ke peta kemudian, misalnya dengan Tambah data dalam daftar lapis, dicari secara otomatis. Hanya lapisan Anda untick ditinggalkan.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Aplikasi ini menggunakan daftar lapisan untuk memasukkan, disimpan sebelum Apa yang Di sini mengikuti peta. Sekarang daftar lapisan-lapisan yang akan ditinggalkan sebagai gantinya: lapis yang sama digelitik, dan lapis yang ditambahkan kemudian dicari. Simpan aplikasi untuk menyimpan perubahan.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Pilih widget peta di atas dulu untuk memuat lapis pohon.",
               "src": "machine",
@@ -56017,16 +57037,16 @@
           }
         },
         "it": {
-          "file": "ab2e3722cde8",
+          "file": "5a9b4e8aa865",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -56979,6 +57999,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Cosa c'è qui cerca ogni livello che è acceso nella mappa e disegnato sullo zoom corrente, quindi segue il widget di Map Layers come persone accendere e spegnere strati. Slegare uno strato qui per mantenere Che cosa c'è qui da mai cercarlo. Slegare un gruppo lascia fuori ogni strato in esso.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "I livelli aggiunti alla mappa in seguito, ad esempio con Aggiungi dati in un elenco di strati, vengono ricercati automaticamente. Solo gli strati che si staccano sono lasciati fuori.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Questa applicazione ha usato un elenco di strati da includere, salvato prima di Che cosa è qui seguito la mappa. Ora elenca gli strati per uscire invece: gli stessi strati sono spuntati, e gli strati aggiunti successivamente vengono ricercati. Salvare l'app per mantenere il cambiamento.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Selezionare un widget di mappa sopra per caricare il suo albero di livello.",
               "src": "machine",
@@ -57437,16 +58472,16 @@
           }
         },
         "ja": {
-          "file": "7d5cd2d00cf7",
+          "file": "b2c2e60b7682",
           "counts": {
             "esri": 55,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -58399,6 +59434,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "ここでは、マップに切り替えて現在のズームで描画されるレイヤーを全て検索するので、マップレイヤーウィジェットをフォローしてレイヤーをオン/オフにします。 ここでレイヤーを解凍して、検索から何をここにいるかを保持します。 グループが各レイヤーを離れるのを禁止します。",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "レイヤーは後でマップに追加され、例えばレイヤーリストにデータを追加して、自動的に検索されます。 おつまみが残っているレイヤーだけ。",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "このアプリは、マップが続く前に保存されたレイヤーのリストを含んだために使用されます。 レイヤーをリストして、代わりにレイヤーを外します。同じレイヤーがチェックされ、レイヤーは後で検索されます。 アプリを保存して変更を保存します。",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "最初に上のマップウィジェットを選択し、レイヤーツリーをロードします。",
               "src": "machine",
@@ -58857,16 +59907,16 @@
           }
         },
         "ko": {
-          "file": "972df2d04111",
+          "file": "1c158cc1777d",
           "counts": {
             "esri": 53,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -59819,6 +60869,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "여기에서는 지도에서 전환되는 각 층을 검색하고 현재 급상승에서 그려내는 것은, 그래서 사람들이 층을 켜고 떨어져로 지도 층 위젯을 따릅니다. 여기에서 레이어를 사용하지 마십시오. 그룹이 모든 층을 나타낸다.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "레이어가 나중에 지도에 추가되어 레이어 목록에서 데이터를 추가하면 자동으로 검색됩니다. untick이 왼쪽 층 만.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "이 응용 프로그램은 레이어의 목록을 사용하여, 여기에 지도를 따라 무엇을 저장. 그것은 지금 대신 떠나는 층을 나열합니다: 동일한 층은 ticked, 그리고 층은 나중에 검색됩니다. 변화를 유지하기 위해 앱을 저장합니다.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "위의 맵 위젯을 선택하여 레이어 트리를로드합니다.",
               "src": "machine",
@@ -60277,16 +61342,16 @@
           }
         },
         "lt": {
-          "file": "a5dd77239efa",
+          "file": "68bc2d046804",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -61239,6 +62304,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Kas čia ieško visus sluoksnius, kurie yra įjungtas žemėlapyje ir piešiamas dabartinio priartinimo, todėl jis seka Žemėlapis sluoksniai valdikliui, kaip žmonės įjungti ir išjungti sluoksnius. Atriškite sluoksnį, kad išlaikytumėte tai, kas čia yra, nuo kada nors jo ieškodami. Betikimas grupė palieka visus sluoksnius.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Lapai, įtraukti į žemėlapį vėliau, pavyzdžiui, su Pridėti duomenis sluoksnių sąraše, yra ieškoma automatiškai. Jus paliekate tik sluoksnius.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "@ info: whatsthis Dabar jame išvardyti sluoksniai, kuriuos reikia palikti: tie patys sluoksniai yra pažymėti, ir vėliau įterpti sluoksniai yra apieškomi. Įrašyti programą, kad palaikytumėte pakeitimą.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Pažymėkite žemėlapio valdiklį virš pirmojo, kad įkeltų jo sluoksnio medį.",
               "src": "machine",
@@ -61697,16 +62777,16 @@
           }
         },
         "lv": {
-          "file": "bff39b6441ce",
+          "file": "0e36a874e07a",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -62659,6 +63739,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Kas ir Šeit tiek meklēts katrs slānis, kas ir ieslēgts kartē un uzzīmēts pašreizējā tālummaiņā, tāpēc tas seko Map Layers logdaļai, kad cilvēki ieslēdz un izslēdz slāņus. Atzīmējiet slāni šeit, lai saglabātu to, kas ir šeit, no kādreiz to meklējot. Atdarinot grupa atstāj katru slāni tajā.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Slāņi, kas pievienoti kartei vēlāk, piemēram, ar Pievienot datus slāņa sarakstā, tiek meklēti automātiski. Tikai tie slāņi, kurus atzīmējat, ir izlaisti.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Šī programma izmantoja slāņu sarakstu, lai iekļautu, saglabātu pirms Kas šeit sekoja kartei. Tagad tajā ir uzskaitīti slāņi, kurus atstāt: tie paši slāņi ir atzīmēti, un vēlāk pievienotie slāņi tiek meklēti. Saglabāt programmu, lai saglabātu izmaiņas.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Atzīmējiet jūsu makro beigu objektu.",
               "src": "machine",
@@ -63117,16 +64212,16 @@
           }
         },
         "no": {
-          "file": "f6fb7fd6e3a7",
+          "file": "c0c53e1af369",
           "counts": {
             "esri": 52,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -64084,6 +65179,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Hva er Her søker hvert lag som er slått på på kartet og tegnet ved den gjeldende zoomen, så det følger Map lag widget som folk slår lag på og av. Ta av et lag her for å holde det her fra å søke det. Å frigjøre en gruppe etterlater hvert lag i den.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Lag lagt til kartet senere, for eksempel med Legg til data i en lagliste, søkes automatisk. Bare lagene du ikke har merket er utelatt.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Denne appen brukte en liste over lag til å inkludere, lagret før What's Here fulgte kartet. Den lister nå lagene å forlate i stedet: de samme lagene er merket, og lagene som er lagt til senere søkes. Lagre appen for å holde endringen.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Velg en kart widget over først for å laste lagtreet.",
               "src": "machine",
@@ -64542,16 +65652,16 @@
           }
         },
         "nl": {
-          "file": "ae932e123e8f",
+          "file": "5b73dcb94ea7",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -65504,6 +66614,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Wat is Hier zoekt elke laag die is ingeschakeld in de kaart en getekend bij de huidige zoom, dus het volgt de Map Lagen widget als mensen lagen in- en uitschakelen. Maak hier een laag los om te voorkomen dat What's Here het ooit doorzoekt. Het verwijderen van een groep laat elke laag eruit.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Lagen die later aan de kaart worden toegevoegd, bijvoorbeeld met gegevens toevoegen in een laaglijst, worden automatisch doorzocht. Alleen de lagen die je niet aanraakt blijven buiten beschouwing.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Deze app heeft een lijst met lagen gebruikt om op te nemen, opgeslagen voordat What's Here volgde de kaart. Het geeft nu een lijst van de lagen om uit te laten: dezelfde lagen worden aangevinkt, en lagen die later worden toegevoegd worden doorzocht. Bewaar de app om het wisselgeld te behouden.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Selecteer een kaartwidget hierboven om de laagboom te laden.",
               "src": "machine",
@@ -65962,16 +67087,16 @@
           }
         },
         "pl": {
-          "file": "0f4b54e23b5a",
+          "file": "d09eb34c9b12",
           "counts": {
             "esri": 54,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -66929,6 +68054,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Co to jest Tutaj przeszukuje każdą warstwę, która jest włączona na mapie i rysowana przy bieżącym zoomie, tak więc podąża za widżetem Map Layers jak ludzie włączają i wyłączają warstwy. Odkleić warstwę tutaj, aby powstrzymać to, co jest tutaj przed przeszukaniem. Grupa pomija każdą warstwę.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Warstwy dodane do mapy później, na przykład z dodatkiem danych na liście warstw, są automatycznie przeszukiwane. Tylko warstwy, które usuwasz są pominięte.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ta aplikacja użyła listy warstw do włączenia, zapisanych przed Co jest tutaj, po mapie. Obecnie zawiera listę warstw, które należy pominąć: te same warstwa są zaznaczone, a warstwy dodane później są przeszukiwane. Zapisz aplikację, aby zachować zmiany.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Wybierz widget mapy powyżej, aby najpierw załadować drzewo warstw.",
               "src": "machine",
@@ -67387,16 +68527,16 @@
           }
         },
         "pt-br": {
-          "file": "497d76287eb9",
+          "file": "abd672657ed0",
           "counts": {
             "esri": 51,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 283,
+            "machine": 286,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -68359,6 +69499,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "O que está aqui pesquisa cada camada que é ligada no mapa e desenhada no zoom atual, então segue o widget Camadas de mapa enquanto as pessoas ligam e desligam as camadas. Desamarre uma camada aqui para impedir que o que está aqui o procure. Desamarrar um grupo deixa de fora todas as camadas.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Camadas adicionadas ao mapa mais tarde, por exemplo, com Adicionar dados em uma lista de camadas, são pesquisadas automaticamente. Só as camadas que você desmarca são deixadas de fora.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Este aplicativo usou uma lista de camadas para incluir, salvo antes do que está aqui seguiu o mapa. Ele agora lista as camadas para deixar de fora em vez disso: as mesmas camadas são marcadas, e camadas adicionadas mais tarde são pesquisadas. Guarde o aplicativo para manter o troco.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Selecione um widget de mapa para carregar sua árvore de camadas.",
               "src": "machine",
@@ -68817,16 +69972,16 @@
           }
         },
         "pt-pt": {
-          "file": "bbf922d4aba1",
+          "file": "50ecd205011f",
           "counts": {
             "esri": 52,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -69784,6 +70939,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "O que é Aqui pesquisa cada camada que é ligada no mapa e desenhada no zoom atual, por isso segue o widget Camadas de Mapas enquanto as pessoas ligam e desligam as camadas. Desmarque uma camada aqui para impedir que o que está aqui o procure. Desmarcar um grupo deixa de fora todas as camadas.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Camadas adicionadas ao mapa mais tarde, por exemplo com Adicionar dados em uma lista de camadas, são pesquisadas automaticamente. Só as camadas que desembaraças ficam de fora.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Este aplicativo usou uma lista de camadas para incluir, salvo antes do O que está aqui seguiu o mapa. Ele agora lista as camadas para deixar de fora: as mesmas camadas são marcadas, e camadas adicionadas mais tarde são pesquisadas. Salve o aplicativo para manter o troco.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Selecione um widget de mapa acima para carregar sua árvore de camadas.",
               "src": "machine",
@@ -70242,16 +71412,16 @@
           }
         },
         "ro": {
-          "file": "49e2abf1835f",
+          "file": "a4afd628550c",
           "counts": {
             "esri": 49,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 285,
+            "machine": 288,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -71224,6 +72394,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Ceea ce este aici caută fiecare strat care este pornit pe hartă și desenat la zoomul curent, astfel încât urmează widget-ul Map Layers ca oamenii rândul său, straturile pe și off. Desfă un strat aici pentru a păstra ceea ce este aici să nu-l caute vreodată. Dezlegarea unui grup lasă fiecare strat în ea.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Straturile adăugate pe hartă mai târziu, de exemplu prin adăugarea datelor într-o listă de straturi, sunt căutate automat. Doar straturile pe care le desfaci sunt lăsate pe dinafară.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Această aplicație a folosit o listă de straturi pentru a include, salvate înainte ca What's Here să urmeze harta. Acum enumeră straturile care trebuie lăsate afară: aceleaşi straturi sunt bifate, iar straturile adăugate mai târziu sunt căutate. Salvează aplicația pentru a păstra restul.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Selectaţi un widget hartă de mai sus primul pentru a încărca arborele său strat.",
               "src": "machine",
@@ -71682,16 +72867,16 @@
           }
         },
         "ru": {
-          "file": "bc02cb1b2a6f",
+          "file": "0bf0151c52fe",
           "counts": {
             "esri": 52,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -72644,6 +73829,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Здесь выполняется поиск по каждому слою, который включен на карте и нарисован при текущем увеличении, поэтому он следует за виджетом Map Layers, когда люди включают и выключают слои. Развяжите слой здесь, чтобы сохранить то, что здесь, от поиска. Удаление группы оставляет каждый слой в ней.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Слои, добавленные на карту позже, например, с добавлением данных в список слоев, ищутся автоматически. Остались только те слои, которые вы расщепляете.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Это приложение использовало список слоев для включения, сохраненных до того, как What's Here последовал за картой. Теперь он перечисляет слои, чтобы оставить их: те же слои тикают, и слои, добавленные позже, ищутся. Сохраните приложение, чтобы сохранить изменения.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Сначала выберите виджет карты, чтобы загрузить его дерево слоя.",
               "src": "machine",
@@ -73102,16 +74302,16 @@
           }
         },
         "sk": {
-          "file": "a9e8514010a8",
+          "file": "de8786b4b337",
           "counts": {
             "esri": 52,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 4
+            "missing": 1
           },
           "entries": {
             "customActions": {
@@ -74074,6 +75274,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Čo je Tu prehľadáva každú vrstvu, ktorá je zapnutá v mape a vykreslená v aktuálnom zoome, takže sleduje widget Map Layers ako ľudia zapnú a vypnú vrstvy. Odškrtnite vrstvu, aby ste zabránili tomu, čo je tu, aby ste ju nikdy nehľadali. Odhalenie skupiny vynecháva každú vrstvu v nej.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Vrstvy pridané do mapy neskôr, napríklad s Pridať dáta v zozname vrstiev, sú automaticky vyhľadávané. Len vrstvy, ktoré odškrtnete, sú vynechané.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Táto aplikácia používa zoznam vrstiev, ktoré zahŕňajú, uložené pred tým, čo je tu nasledoval mapu. To teraz uvádza vrstvy vynechať miesto: rovnaké vrstvy sú zaškrtnuté, a vrstvy pridané neskôr sú prehľadané. Uložiť aplikáciu pre zachovanie zmeny.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Vyberte mapový prvok nad prvý načítať svoju vrstvu stromu.",
               "src": "machine",
@@ -74527,16 +75742,16 @@
           }
         },
         "sl": {
-          "file": "23bac76e4276",
+          "file": "e431340a0088",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 280,
+            "machine": 283,
             "stale": 0,
-            "missing": 4
+            "missing": 1
           },
           "entries": {
             "customActions": {
@@ -75489,6 +76704,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Kaj je tukaj išče vsako plast, ki je vklopljena na zemljevidu in narisana pri trenutnem povečavi, tako da sledi gradnik Map Layers kot ljudje vklopijo in izklopijo plasti. Odkljukajte plast, da jo ne boste nikoli preiskali. Če odtegnemo skupino, izpustimo vsako plast.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Plasti, dodane na zemljevid kasneje, na primer z Dodaj podatke v seznam slojev, se samodejno iščejo. Samo plasti, ki jih odpneš, so izpuščene.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ta aplikacija je uporabila seznam slojev, ki jih je treba vključiti, shraniti, preden je Kar je tukaj sledilo zemljevidu. Sedaj navaja plasti, ki jih namesto tega izpustimo: iste plasti se odkljukajo, kasneje pa se preiščejo še dodatne plasti. Shranite aplikacijo, da obdržite spremembo.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Izberite gradnik zemljevida nad prvo naložiti svojo plast drevo.",
               "src": "machine",
@@ -75942,16 +77172,16 @@
           }
         },
         "sr": {
-          "file": "cffe57599d41",
+          "file": "4c4dae823f61",
           "counts": {
             "esri": 53,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 282,
+            "machine": 285,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -76909,6 +78139,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Ono što je ovde pretražuje svaki sloj koji je uključen u mapi i iscrtan na trenutnom zumu, tako da prati grafički element Mapa slojeva dok ljudi ukljućuju i gase. Otkopčajte sloj ovde da bi sprečili ono što je ovde da ga pretraži.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Slojevi koji se kasnije dodaju na mapu, na primer sa podacima Dodaj u listu slojeva, automatski se pretražuju. Samo su slojevi koje otkopčaš izostavljeni.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ova aplikacija je koristila listu slojeva za uključivanje, čuvanje pre Šta je ovde sledilo mapu. Sada navodi slojeve da izostave umesto toga: isti slojevi su označeni, a slojevi dodati kasnije se pretražuju. Sačuvajte aplikaciju da zadržite kusur.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Prvo izaberite grafički element mape koji će učitati njegovo stablo sloja.",
               "src": "machine",
@@ -77367,16 +78612,16 @@
           }
         },
         "sv": {
-          "file": "a537ab701c49",
+          "file": "a0311d2b5532",
           "counts": {
             "esri": 52,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 284,
+            "machine": 287,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -78344,6 +79589,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Här söker varje lager som är påslagen i kartan och dras på den nuvarande zoomen, så det följer Map Layers widget när människor slår lager på och av. Untick ett lager här för att hålla vad som är här från att någonsin söka det. Unticking en grupp lämnar ut varje lager i den.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Lager som läggs till på kartan senare, till exempel med Lägg till data i en lagerlista, söks automatiskt. Endast de lager du untick lämnas ut.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Den här appen använde en lista över lager för att inkludera, sparade innan What's Here följde kartan. Det listar nu lagren för att lämna ut istället: samma lager är kryssade, och lager som läggs till senare söks. Spara appen för att hålla förändringen.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Välj en karta widget ovan först för att ladda sitt lagerträd.",
               "src": "machine",
@@ -78802,16 +80062,16 @@
           }
         },
         "th": {
-          "file": "b6c5faf22584",
+          "file": "b3c81ef533c4",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -79764,6 +81024,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "สิ่งใดต่อไปนี้ คือการค้นหาทุกชั้นที่ถูกเปิดดูในแผนที่ และวาดที่ซูมปัจจุบัน ดังนั้นมันจึงติดตามวิดเจ็ตของแผนที่ เมื่อคนเปิดและปิดชั้น ปลดปล่อยชั้นที่นี่เพื่อรักษาสิ่งที่อยู่ที่นี่ จากที่เคยค้นหามัน การแยกกลุ่มออกจากทุกๆชั้น",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "เลเยอร์ที่ถูกเพิ่มไว้ในแผนที่ในภายหลัง ตัวอย่างเช่น การเพิ่มข้อมูลในรายการชั้นต่างๆ จะถูกค้นหาโดยอัตโนมัติ มีแต่ชั้นที่คุณปล่อยไว้เท่านั้น",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "แอพนี้ใช้รายการชั้นต่าง ๆ เพื่อรวมเข้าไปด้วย ได้ถูกบันทึกไว้ก่อนที่สิ่งที่อยู่ที่นี่จะเป็นไปตามแผนที่ ตอน นี้ หนังสือ นี้ จัด รายการ ชั้น ต่าง ๆ ที่ จะ ทิ้ง ไว้ แทน: มี การ ตรวจ สอบ ชั้น ต่าง ๆ ของ ชั้น ต่าง ๆ ด้วย และ เพิ่ม ชั้น ต่าง ๆ เข้า มา ใน เวลา ต่อ มา. เก็บแอพไว้เก็บเศษเหรียญ",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "เลือกวิดเจ็ตของแผนที่ด้านบนก่อนในการโหลดรายการชั้นของต้นไม้",
               "src": "machine",
@@ -80222,16 +81497,16 @@
           }
         },
         "tr": {
-          "file": "c4cdf8f99704",
+          "file": "032fb54ea5c4",
           "counts": {
             "esri": 48,
             "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 284,
+            "machine": 287,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -81194,6 +82469,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "İşte haritada geçiş yapan ve şu anki zoom'da çizilen her tabakayı araştırıyor, bu yüzden Map Katmans widget'ı insanlar tabakaları açıp kapatıyor. Untick burada her zaman onu aramaktan ne olduğunu tutmak için bir tabaka. Bir grup içinde her katmandan ayrılır.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Katmanlar daha sonra haritaya eklendi, örneğin bir tabaka listesindeki verileri ekleyin, otomatik olarak aranır. Sadece intikk olmayan tabakalar dışarıda bırakılır.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Bu uygulama, haritayı takip eden şeyden önce katmanların listesini kullandı. Şu anda tabakaları yerine terk etmek için listeler: aynı tabakalar kenetleniyor ve daha sonra eklenmiş tabakalar arıyor. Değişimi tutmak için uygulamayı kurtarın.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "İlk önce katmanını yüklemek için bir harita öğesi seçin.",
               "src": "machine",
@@ -81657,16 +82947,16 @@
           }
         },
         "zh-cn": {
-          "file": "825e27924497",
+          "file": "8c052d787291",
           "counts": {
             "esri": 54,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -82619,6 +83909,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "在此搜索图中切换到的、 在当前缩放时绘制的图层, 当人们打开和关闭图层时, 它会遵循图层部件 。 在这里解开一层 来保存这里的一切 解开一个团体 离开它的每一层。",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "以后添加到映射图中的图层,比如在图层列表中添加数据,会自动被搜索. 只有你没有被打掉的地层才被忽略.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "此应用程序使用一个包含层列表, 在“ 这里” 遵循地图之前保存 。 它现在列出要忽略的地层: 相同的地层被勾选, 之后添加的地层被搜索 。 保存应用程序以保持零用.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "先在上方选择一个地图部件来加载其图层树。",
               "src": "machine",
@@ -83077,16 +84382,16 @@
           }
         },
         "uk": {
-          "file": "8550983b01ba",
+          "file": "c1092f332cd6",
           "counts": {
             "esri": 55,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -84039,6 +85344,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Що тут шукає кожен шар, який перемикається на карті і намальовується на поточному зумі, так що це випливає з віджету шарів мапи, як люди перетворюються шари і відключаються. Незайміть шар тут, щоб зберегти Що тут з будь-якого пошуку. Непристойна група залишає за собою кожен шар.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Шари, що додаються до карти пізніше, наприклад, з додаванням даних в списку шарів, автоматично дивляться. Тільки шари, які ви вмирають.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Цей додаток використовує список шарів, щоб включити, збережених до Що тут слідувати карті. В даний час перераховують шари, щоб залишити замість: ті ж шари вирубуються, а шари додаються пізніше. Заощаджуйте додаток, щоб зберегти зміни.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Виберіть віджет мапи над першим, щоб завантажити його шар дерева.",
               "src": "machine",
@@ -84497,16 +85817,16 @@
           }
         },
         "vi": {
-          "file": "f942bd57544b",
+          "file": "82c17fb6e412",
           "counts": {
             "esri": 53,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -85459,6 +86779,21 @@
               "src": "machine",
               "h": "55703684ff88"
             },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "Ở đây tìm kiếm mỗi lớp được bật và vẽ theo phóng đại hiện tại, vì vậy nó đi theo các ô điều khiển Ánh xạ khi mọi người bật và tắt các lớp. Bỏ một lớp ở đây để giữ những gì ở đây không bao giờ tìm kiếm nó. Loại bỏ một nhóm bỏ đi từng lớp trong đó.",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "Các lớp được thêm vào bản đồ sau này, ví dụ với thêm dữ liệu trong danh sách lớp, được tìm kiếm tự động. Chỉ còn lại những lớp mà bạn chưa đánh dấu.",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "Ứng dụng này sử dụng danh sách các lớp bao gồm, được lưu trước khi những gì ở đây theo bản đồ. Bây giờ nó liệt kê các lớp để bỏ ra ngoài: người ta đánh dấu cùng một lớp, và sau đó người ta tìm các lớp khác. Lưu ứng dụng để giữ tiền lẻ.",
+              "src": "machine",
+              "h": "35b551c84016"
+            },
             "selectAMapWidgetAboveFirst": {
               "t": "Chọn một ô điều khiển trên bản đồ trước tiên để tải cây lớp.",
               "src": "machine",
@@ -85917,16 +87252,16 @@
           }
         },
         "zh-hk": {
-          "file": "e35f067c829b",
+          "file": "ee1cfb86e022",
           "counts": {
             "esri": 56,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -86878,6 +88213,21 @@
               "t": "這是什麼? 層次選擇",
               "src": "machine",
               "h": "55703684ff88"
+            },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "在地圖上被啟動并被畫出相關縮放的地圖相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相相相接相相相相相接相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相 在這裏取出一層去取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取的\" \" \" \" \" \" \"\" \"\" 有一群人被放出一地",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "在地圖上添加的地層被自動搜尋, 例如在地層清單中加入資料等 。 就被你所忽略了",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "有相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相相相關相關相關相關相相相關相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相 它現在列出要忽略的地層: 有同樣地層被勾選出, 有相關地層被搜尋出 。 有活用就省去找活口了",
+              "src": "machine",
+              "h": "35b551c84016"
             },
             "selectAMapWidgetAboveFirst": {
               "t": "選擇上面的地圖元件來先載入其層面樹 。",
@@ -87337,16 +88687,16 @@
           }
         },
         "zh-tw": {
-          "file": "e35f067c829b",
+          "file": "ee1cfb86e022",
           "counts": {
             "esri": 56,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 281,
+            "machine": 284,
             "stale": 0,
-            "missing": 3
+            "missing": 0
           },
           "entries": {
             "customActions": {
@@ -88298,6 +89648,21 @@
               "t": "這是什麼? 層次選擇",
               "src": "machine",
               "h": "55703684ff88"
+            },
+            "chooseWhichMapLayersParticipateIn": {
+              "t": "在地圖上被啟動并被畫出相關縮放的地圖相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相接相相相相接相相相相相接相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相 在這裏取出一層去取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取取的\" \" \" \" \" \" \"\" \"\" 有一群人被放出一地",
+              "src": "machine",
+              "h": "1f5bc47c7849"
+            },
+            "whLayerSelectionFollowsMap": {
+              "t": "在地圖上添加的地層被自動搜尋, 例如在地層清單中加入資料等 。 就被你所忽略了",
+              "src": "machine",
+              "h": "2f0873077d3e"
+            },
+            "whLayerSelectionConverted": {
+              "t": "有相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相關相相相關相關相關相關相相相關相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相相 它現在列出要忽略的地層: 有同樣地層被勾選出, 有相關地層被搜尋出 。 有活用就省去找活口了",
+              "src": "machine",
+              "h": "35b551c84016"
             },
             "selectAMapWidgetAboveFirst": {
               "t": "選擇上面的地圖元件來先載入其層面樹 。",

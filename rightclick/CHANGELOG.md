@@ -2,6 +2,12 @@
 
 Newest first. `manifest.json` and `package.json` are bumped together.
 
+## 2.4.2 (2026-12-02)
+
+- Fixed: Measure Area filled the measured shape with solid black. Hiding Esri's built-in area label cleared the symbol on a polygon graphic, and a polygon with no symbol is drawn with the SDK default black fill. The label graphic is now hidden instead, so the normal see-through orange fill shows.
+- Fixed: the measurement panels had no padding, so the unit list and results ran into the panel border. Each panel now has padding and a title bar (Measure Distance, Measure Area), which also tells the two apart when both are open.
+- Fixed: Measure Distance showed a stray label of a foot or two on top of the total. The double-click that ends a line adds a second point right next to the last one; points closer than 3 screen pixels are now ignored when labeling.
+
 ## 2.4.1 (2026-11-25)
 
 ### Fixed

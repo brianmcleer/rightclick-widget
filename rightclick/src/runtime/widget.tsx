@@ -414,7 +414,7 @@ const createMeasureCloseButton = (label: string): HTMLElement => {
 const styleMeasurePanel = (panel: HTMLElement, fontFamily: string) => {
     const c = rcPalette;
     // overflow:hidden clips the component's square corners to the radius.
-    panel.style.cssText += `;background:${c.surface};color:${c.text};border-radius:${c.radiusLg};box-shadow:${c.shadowHover};border:1px solid ${c.divider};min-width:260px;font-family:${fontFamily};overflow:hidden;`;
+    panel.style.cssText += `;background:${c.surface};color:${c.text};border-radius:${c.radiusLg};box-shadow:${c.shadowHover};border:1px solid ${c.divider};min-width:260px;max-width:320px;box-sizing:border-box;font-family:${fontFamily};overflow:hidden;`;
 };
 
 // The measurement tools are the Maps SDK <arcgis-distance-measurement-2d> and
@@ -445,9 +445,20 @@ interface MeasurePanel {
     destroy: () => void;
 }
 
-const createMeasurePanel = (tag: MeasureTag, mapView: any, unitOptions: string[]): MeasurePanel => {
+const createMeasurePanel = (tag: MeasureTag, mapView: any, unitOptions: string[], title: string): MeasurePanel => {
     const host = document.createElement('div');
     host.className = 'rc-measure-panel';
+    // Title bar, so the distance and area panels can be told apart when
+    // both are open.
+    const header = document.createElement('div');
+    header.textContent = title;
+    header.style.cssText = `padding:10px 12px;font-size:14px;font-weight:600;line-height:1.3;border-bottom:1px solid ${rcPalette.divider};`;
+    host.appendChild(header);
+    // The component has no padding of its own; without this its unit list
+    // and results sit flush against the panel border.
+    const body = document.createElement('div');
+    body.style.cssText = 'padding:12px 12px 0;';
+    host.appendChild(body);
     const element: any = document.createElement(tag);
     // Set before the element is attached, so the component binds to this
     // view instead of looking for a parent <arcgis-map>.
@@ -462,7 +473,7 @@ const createMeasurePanel = (tag: MeasureTag, mapView: any, unitOptions: string[]
     element.style.display = 'block';
     element.style.width = '100%';
     element.style.setProperty('--calcite-color-foreground-1', 'transparent');
-    host.appendChild(element);
+    body.appendChild(element);
     const ready: Promise<void> = (typeof element.componentOnReady === 'function'
         ? Promise.resolve(element.componentOnReady()).then((): void => undefined)
         : Promise.resolve()
@@ -497,8 +508,11 @@ const createLabelSuppressor = (mapView: any) => {
             const sym = g?.symbol;
             if (!attrs || !sym || sym.type !== 'cim') return;
             if ('areaText' in attrs) {
-                // Label-only graphic: it draws nothing else.
-                g.symbol = null;
+                // Label-only graphic: it draws nothing else, so hide it.
+                // Do not clear its symbol: it is a polygon, and a polygon
+                // with no symbol is drawn with the SDK default, a solid
+                // black fill over the whole measured area.
+                g.visible = false;
                 return;
             }
             if ('lengthText' in attrs) {
@@ -2305,7 +2319,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 try {
                     // <arcgis-distance-measurement-2d> in place of the
                     // DistanceMeasurement2D widget class (deprecated in SDK 5.0).
-                    const panel = createMeasurePanel('arcgis-distance-measurement-2d', mapView, validUnits);
+                    const panel = createMeasurePanel('arcgis-distance-measurement-2d', mapView, validUnits, t('measureDistance'));
                     const distanceMeasurement2D = panel.element;
                     // Set by cleanup(); stops late callbacks from touching a closed tool.
                     let closed = false;
@@ -2388,7 +2402,18 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         const path = polyline.paths?.[0];
                         if (!path) return;
 
-                        const points = path.map(([x, y]) => new Point({
+                        // The double-click that ends the line adds a second
+                        // vertex a pixel or two from the last one. Drop
+                        // vertices closer than 3 screen pixels to the one
+                        // before, so no "1.96 feet" label lands on the total.
+                        const minGap = (Number(mapView.resolution) || 0) * 3;
+                        const distinct = path.filter((v: number[], i: number) => {
+                            if (i === 0) return true;
+                            const prev = path[i - 1];
+                            return Math.hypot(v[0] - prev[0], v[1] - prev[1]) > minGap;
+                        });
+
+                        const points = distinct.map(([x, y]) => new Point({
                             x, y,
                             spatialReference: polyline.spatialReference || mapView.spatialReference
                         }));
@@ -2624,7 +2649,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     const validAreaUnits = ['square-feet', 'square-yards', 'square-miles', 'square-meters', 'square-kilometers', 'acres'];
                     // <arcgis-area-measurement-2d> in place of the
                     // AreaMeasurement2D widget class (deprecated in SDK 5.0).
-                    const panel = createMeasurePanel('arcgis-area-measurement-2d', mapView, validAreaUnits);
+                    const panel = createMeasurePanel('arcgis-area-measurement-2d', mapView, validAreaUnits, t('measureArea'));
                     const measurement = panel.element;
                     // Set by cleanup(); stops late callbacks from touching a closed tool.
                     let closed = false;
