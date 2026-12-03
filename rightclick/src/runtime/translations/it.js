@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} unità",
         layerFallbackName: "Livello",
         featureNumber: "Caratteristica{id}",
-        featureFallbackName: "Funzionalità",
+        featureFallbackName: "Caratteristica",
         whLocationLabel: "Posizione:",
         whNoFeatures: "Nessuna funzionalità trovata in questa posizione.",
         whNoInformation: "Nessuna informazione trovata in questo luogo.",

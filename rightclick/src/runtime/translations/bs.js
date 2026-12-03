@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} jedinice",
         layerFallbackName: "Sloj",
         featureNumber: "Osobina #{id}",
-        featureFallbackName: "Geoobjekt",
+        featureFallbackName: "Osobine",
         whLocationLabel: "Lokacija:",
         whNoFeatures: "Nema osobina na ovoj lokaciji.",
         whNoInformation: "Nema podataka na ovoj lokaciji.",

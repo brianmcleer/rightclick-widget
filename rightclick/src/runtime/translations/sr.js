@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} јединице",
         layerFallbackName: "Sloj",
         featureNumber: "Značajka #{id}",
-        featureFallbackName: "Funkcionalnost",
+        featureFallbackName: "Vazduh",
         whLocationLabel: "Lokacija:",
         whNoFeatures: "Nema znakova na ovoj lokaciji.",
         whNoInformation: "Nema informacija na ovoj lokaciji.",

@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} 单位",
         layerFallbackName: "图层",
         featureNumber: "特质 #{id}",
-        featureFallbackName: "功能",
+        featureFallbackName: "特性",
         whLocationLabel: "位置:",
         whNoFeatures: "在此位置找不到任何特性 。",
         whNoInformation: "在此位置找不到信息 。",

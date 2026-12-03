@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} блоки",
         layerFallbackName: "Шар",
         featureNumber: "Функція #{id}",
-        featureFallbackName: "Об'єкт",
+        featureFallbackName: "Головна",
         whLocationLabel: "Місце розташування:",
         whNoFeatures: "Немає функцій, знайдених в цьому місці.",
         whNoInformation: "Не знайдено інформації на цьому місці.",

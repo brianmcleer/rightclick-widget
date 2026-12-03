@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} jednostki",
         layerFallbackName: "Warstwa",
         featureNumber: "Cecha #{id}",
-        featureFallbackName: "Obiekt",
+        featureFallbackName: "Cecha",
         whLocationLabel: "Lokalizacja:",
         whNoFeatures: "Nie znaleziono żadnych funkcji w tym miejscu.",
         whNoInformation: "Brak informacji w tym miejscu.",

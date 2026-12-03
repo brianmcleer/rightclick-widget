@@ -284,7 +284,7 @@ System.register([], function (e) {
         titleOptional: "Tytuł (nieobowiązkowo)",
         friendlyLabel: "Przyjazna etykieta",
         returnType: "Typ zwrotu",
-        string: "Ciąg znakowy",
+        string: "ciąg",
         number: "Liczba",
         date: "Data",
         boolean: "boolean",

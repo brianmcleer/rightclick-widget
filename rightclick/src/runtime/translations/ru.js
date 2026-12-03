@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} единицы",
         layerFallbackName: "Слой",
         featureNumber: "Особенность #{id}",
-        featureFallbackName: "Пространственный объект",
+        featureFallbackName: "Особенность",
         whLocationLabel: "Местоположение:",
         whNoFeatures: "Никаких признаков не найдено в этом месте.",
         whNoInformation: "Никакой информации в этом месте не найдено.",

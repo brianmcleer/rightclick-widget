@@ -224,14 +224,14 @@
       },
       "locales": {
         "ar": {
-          "file": "8117c44f74c2",
+          "file": "8c86b94a6397",
           "counts": {
-            "esri": 44,
-            "esri-check": 3,
+            "esri": 38,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -761,6 +761,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "النص",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Mailing Labels",
               "src": "machine",
@@ -981,6 +986,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Feature",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "لا توجد ملامح في هذا الموقع",
               "src": "machine",
@@ -1046,10 +1056,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "الهوية العالمية",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "الحالة",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "المدينة",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP Code",
@@ -1079,14 +1099,14 @@
           }
         },
         "bg": {
-          "file": "d883a1083db1",
+          "file": "87cf6172f9c7",
           "counts": {
-            "esri": 44,
+            "esri": 40,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -1616,6 +1636,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Добавяне на текст",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Пощенски етикети",
               "src": "machine",
@@ -1836,6 +1861,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Характеристики",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Не са открити никакви черти на това място.",
               "src": "machine",
@@ -1901,10 +1931,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Глобален идентификационен код",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Състояние",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Град",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP код",
@@ -1934,14 +1974,14 @@
           }
         },
         "bs": {
-          "file": "60a350535396",
+          "file": "7c8e99e8033c",
           "counts": {
-            "esri": 45,
-            "esri-check": 2,
+            "esri": 42,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 162,
+            "machine": 166,
             "stale": 0,
             "missing": 6
           },
@@ -2466,6 +2506,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Poštanske oznake",
               "src": "machine",
@@ -2661,6 +2706,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Osobine",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nema osobina na ovoj lokaciji.",
               "src": "machine",
@@ -2726,10 +2776,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globalni ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Grad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP kod",
@@ -2759,14 +2819,14 @@
           }
         },
         "ca": {
-          "file": "eb99e979d936",
+          "file": "9590bd514783",
           "counts": {
-            "esri": 47,
+            "esri": 43,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -3296,6 +3356,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Afegeix text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Etiquetes de correu",
               "src": "machine",
@@ -3516,6 +3581,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Característica",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "No s' han trobat característiques en aquesta ubicació.",
               "src": "machine",
@@ -3581,10 +3651,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID global",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Estat",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Ciutat",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Codi ZIPName",
@@ -3614,14 +3694,14 @@
           }
         },
         "cs": {
-          "file": "fc84a3726c8f",
+          "file": "d8a057d49fd2",
           "counts": {
-            "esri": 46,
-            "esri-check": 1,
+            "esri": 41,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -4151,6 +4231,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Přidat text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Poštovní štítky",
               "src": "machine",
@@ -4371,6 +4456,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Funkce",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Na tomto místě nebyly nalezeny žádné funkce.",
               "src": "machine",
@@ -4436,10 +4526,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globální ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Stav",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Město",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Kód ZIP",
@@ -4469,14 +4569,14 @@
           }
         },
         "da": {
-          "file": "172049c09780",
+          "file": "fdde918fe92d",
           "counts": {
-            "esri": 46,
-            "esri-check": 0,
+            "esri": 41,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -5006,6 +5106,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Tilføj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Postmærker",
               "src": "machine",
@@ -5226,6 +5331,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Funktion",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Ingen funktioner fundet på dette sted.",
               "src": "machine",
@@ -5291,6 +5401,11 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Global ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasType": {
               "t": "Type",
               "src": "machine",
@@ -5300,6 +5415,11 @@
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "By",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP-kode",
@@ -5329,14 +5449,14 @@
           }
         },
         "de": {
-          "file": "26f7d365e96a",
+          "file": "4318df7d22bb",
           "counts": {
-            "esri": 44,
+            "esri": 41,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 171,
+            "machine": 174,
             "stale": 0,
             "missing": 0
           },
@@ -5866,6 +5986,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Text hinzufügen",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Versandetiketten",
               "src": "machine",
@@ -6156,6 +6281,11 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Global ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasName": {
               "t": "Name",
               "src": "machine",
@@ -6165,6 +6295,11 @@
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Stadt",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP-Code",
@@ -6199,14 +6334,14 @@
           }
         },
         "el": {
-          "file": "fcf7b95d513a",
+          "file": "b29c966bdd2d",
           "counts": {
-            "esri": 43,
-            "esri-check": 4,
+            "esri": 38,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -6736,6 +6871,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Προσθήκη κειμένου",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Ετικέτα αλληλογραφίας",
               "src": "machine",
@@ -6956,6 +7096,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Χαρακτηριστικό",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Δεν βρέθηκαν χαρακτηριστικά σε αυτή την τοποθεσία.",
               "src": "machine",
@@ -7021,10 +7166,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Συνολικό ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Κατάσταση",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Πόλη",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Κωδικός ZIP",
@@ -7054,14 +7209,14 @@
           }
         },
         "es": {
-          "file": "7268d4e9f15d",
+          "file": "eeb42e2a8fb6",
           "counts": {
-            "esri": 47,
+            "esri": 43,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -7591,6 +7746,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Agregar texto",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Etiquetas de correo",
               "src": "machine",
@@ -7811,6 +7971,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Característica",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "No hay características encontradas en esta ubicación.",
               "src": "machine",
@@ -7876,10 +8041,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Global ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Situación",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Ciudad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP Code",
@@ -7909,14 +8084,14 @@
           }
         },
         "et": {
-          "file": "fd04a561b3f7",
+          "file": "645228756d2c",
           "counts": {
-            "esri": 43,
+            "esri": 39,
             "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -8446,6 +8621,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Lisa tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Postituse sildid",
               "src": "machine",
@@ -8666,6 +8846,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Funktsioon",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Selles kohas ei leitud ühtegi omadust.",
               "src": "machine",
@@ -8731,10 +8916,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globaalne ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Staatus",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "City",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP-kood",
@@ -8764,14 +8959,14 @@
           }
         },
         "fi": {
-          "file": "59eb0501b553",
+          "file": "2af861598fc4",
           "counts": {
-            "esri": 45,
+            "esri": 41,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -9301,6 +9496,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Lisää teksti",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Postitusmerkit",
               "src": "machine",
@@ -9521,6 +9721,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Ominaisuus",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Täältä ei löydy ominaisuuksia.",
               "src": "machine",
@@ -9586,10 +9791,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Kokonaistunnus",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Tila",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Kaupunki",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP-koodi",
@@ -9619,14 +9834,14 @@
           }
         },
         "fr": {
-          "file": "42234b6d239f",
+          "file": "20f547f31d23",
           "counts": {
-            "esri": 42,
-            "esri-check": 2,
+            "esri": 37,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 171,
+            "machine": 175,
             "stale": 0,
             "missing": 0
           },
@@ -10156,6 +10371,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Ajouter un texte",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Affichage des étiquettes",
               "src": "machine",
@@ -10381,6 +10601,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Fonctionnalité",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Aucune caractéristique trouvée à cet emplacement.",
               "src": "machine",
@@ -10446,6 +10671,11 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID mondial",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasType": {
               "t": "Type",
               "src": "machine",
@@ -10460,6 +10690,11 @@
               "t": "Désignation des marchandises",
               "src": "machine",
               "h": "55f8ebc805e6"
+            },
+            "aliasCity": {
+              "t": "Ville",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Code ZIP",
@@ -10489,14 +10724,14 @@
           }
         },
         "he": {
-          "file": "90617e8d8cf1",
+          "file": "80f0f2a99104",
           "counts": {
-            "esri": 44,
-            "esri-check": 3,
+            "esri": 41,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -11026,6 +11261,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "הוסף טקסט",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "הודעות דואר",
               "src": "machine",
@@ -11246,6 +11486,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "תכונות",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "אין תכונות שנמצאו במיקום זה.",
               "src": "machine",
@@ -11311,10 +11556,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "מזהה עולמי",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "סטטוס",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "העיר City",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "קוד ZIP",
@@ -11344,14 +11599,14 @@
           }
         },
         "hr": {
-          "file": "6b36d7d32892",
+          "file": "2033b744bf88",
           "counts": {
-            "esri": 45,
-            "esri-check": 2,
+            "esri": 42,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 167,
+            "machine": 171,
             "stale": 0,
             "missing": 1
           },
@@ -11881,6 +12136,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Poštanske oznake",
               "src": "machine",
@@ -12096,6 +12356,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Značajka",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nema značajki pronađenih na ovoj lokaciji.",
               "src": "machine",
@@ -12161,10 +12426,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globalni ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Grad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP oznaka",
@@ -12194,14 +12469,14 @@
           }
         },
         "hu": {
-          "file": "3fa30b4e08df",
+          "file": "36555e0d9270",
           "counts": {
-            "esri": 45,
+            "esri": 41,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -12731,6 +13006,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Szöveg hozzáadása",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Levelezési címkék",
               "src": "machine",
@@ -12951,6 +13231,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Jellemzők",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Ezen a helyen nincsenek funkciók.",
               "src": "machine",
@@ -13016,10 +13301,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globális azonosító",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Állapot",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Város",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP-kód",
@@ -13049,14 +13344,14 @@
           }
         },
         "id": {
-          "file": "cb5ae286ceb2",
+          "file": "12c76a19134a",
           "counts": {
-            "esri": 44,
+            "esri": 40,
             "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -13586,6 +13881,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Tambah Teks",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Label Mailing",
               "src": "machine",
@@ -13806,6 +14106,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Fitur",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Tidak ditemukan fitur di lokasi ini.",
               "src": "machine",
@@ -13871,10 +14176,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID Global",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Kota",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Kode ZIP",
@@ -13909,14 +14224,14 @@
           }
         },
         "it": {
-          "file": "101e8e373d25",
+          "file": "480731931d47",
           "counts": {
-            "esri": 45,
-            "esri-check": 1,
+            "esri": 40,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -14446,6 +14761,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Aggiungi testo",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Etichette di mailing",
               "src": "machine",
@@ -14666,6 +14986,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Caratteristica",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nessuna funzionalità trovata in questa posizione.",
               "src": "machine",
@@ -14736,10 +15061,20 @@
               "src": "machine",
               "h": "2745debaa64a"
             },
+            "aliasGlobalId": {
+              "t": "ID globale",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Stato",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Città",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Codice ZIP",
@@ -14769,14 +15104,14 @@
           }
         },
         "ja": {
-          "file": "90d69f0171a1",
+          "file": "1d034e8f724f",
           "counts": {
-            "esri": 46,
-            "esri-check": 0,
+            "esri": 42,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -15306,6 +15641,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "テキストの追加",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "郵送ラベル",
               "src": "machine",
@@ -15526,6 +15866,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "スタッフ",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "この場所にある特徴はありません。",
               "src": "machine",
@@ -15601,6 +15946,11 @@
               "src": "machine",
               "h": "bae7d5be7082"
             },
+            "aliasCity": {
+              "t": "シティ",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "aliasZipCode": {
               "t": "ZIPコード",
               "src": "machine",
@@ -15629,14 +15979,14 @@
           }
         },
         "ko": {
-          "file": "c0075e01a03a",
+          "file": "e714f450c751",
           "counts": {
-            "esri": 44,
-            "esri-check": 2,
+            "esri": 42,
+            "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -16166,6 +16516,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "본문 바로가기",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "메일링 라벨",
               "src": "machine",
@@ -16386,6 +16741,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "제품 정보",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "이 위치에 있는 특징 없음.",
               "src": "machine",
@@ -16461,6 +16821,11 @@
               "src": "machine",
               "h": "bae7d5be7082"
             },
+            "aliasCity": {
+              "t": "(주)",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "aliasZipCode": {
               "t": "ZIP 코드",
               "src": "machine",
@@ -16489,14 +16854,14 @@
           }
         },
         "lt": {
-          "file": "ca16a325551f",
+          "file": "e3847db6f4ff",
           "counts": {
-            "esri": 44,
+            "esri": 40,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -17026,6 +17391,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Pridėti tekstą",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Pašto ženklai",
               "src": "machine",
@@ -17246,6 +17616,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Atvaizdas",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "NAME OF TRANSLATORS",
               "src": "machine",
@@ -17311,10 +17686,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globalus ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Būsena",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Miestas",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP kodas",
@@ -17344,14 +17729,14 @@
           }
         },
         "lv": {
-          "file": "7f3dfb57e161",
+          "file": "a2b3ca545f78",
           "counts": {
-            "esri": 43,
-            "esri-check": 4,
+            "esri": 40,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -17881,6 +18266,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Pievienot tekstu",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Pasta etiķetes",
               "src": "machine",
@@ -18101,6 +18491,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Īpašība",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Šajā vietā nav atrasta neviena iespēja.",
               "src": "machine",
@@ -18166,10 +18561,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globālais ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Statuss",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Pilsēta",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP kods",
@@ -18199,14 +18604,14 @@
           }
         },
         "no": {
-          "file": "f10637c64962",
+          "file": "e0515acdcbae",
           "counts": {
-            "esri": 43,
-            "esri-check": 2,
+            "esri": 39,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 170,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -18736,6 +19141,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Legg til tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "E-postetiketter",
               "src": "machine",
@@ -18956,6 +19366,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Funksjon",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Ingen funksjoner funnet på dette stedet.",
               "src": "machine",
@@ -19036,6 +19451,11 @@
               "src": "machine",
               "h": "bae7d5be7082"
             },
+            "aliasCity": {
+              "t": "Byen",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "aliasZipCode": {
               "t": "postnummer",
               "src": "machine",
@@ -19064,14 +19484,14 @@
           }
         },
         "nl": {
-          "file": "40749ebdf12c",
+          "file": "4ac0aa51a66e",
           "counts": {
-            "esri": 43,
-            "esri-check": 2,
+            "esri": 37,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 170,
+            "machine": 174,
             "stale": 0,
             "missing": 0
           },
@@ -19601,6 +20021,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Tekst toevoegen",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Postetiketten",
               "src": "machine",
@@ -19821,6 +20246,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Functie",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Geen functies gevonden op deze locatie.",
               "src": "machine",
@@ -19886,6 +20316,11 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Algemeen ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasType": {
               "t": "Type",
               "src": "machine",
@@ -19895,6 +20330,11 @@
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Stad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Postcode",
@@ -19929,14 +20369,14 @@
           }
         },
         "pl": {
-          "file": "fab6f2dea470",
+          "file": "84caed16feca",
           "counts": {
-            "esri": 45,
-            "esri-check": 2,
+            "esri": 40,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -20466,6 +20906,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Etykiety pocztowe",
               "src": "machine",
@@ -20686,6 +21131,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Cecha",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nie znaleziono żadnych funkcji w tym miejscu.",
               "src": "machine",
@@ -20751,10 +21201,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Identyfikator globalny",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Stan",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Miasto",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Kod ZIP",
@@ -20784,14 +21244,14 @@
           }
         },
         "pt-br": {
-          "file": "7e3110f4c0d6",
+          "file": "f22839cc1319",
           "counts": {
-            "esri": 47,
+            "esri": 43,
             "esri-check": 0,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -21321,6 +21781,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Adicionar texto",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Etiquetas de Correio",
               "src": "machine",
@@ -21541,6 +22006,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Característica",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nenhuma característica encontrada neste local.",
               "src": "machine",
@@ -21606,10 +22076,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID Global",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Situação",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Cidade",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Código ZIP",
@@ -21639,14 +22119,14 @@
           }
         },
         "pt-pt": {
-          "file": "db4eda1c6232",
+          "file": "3ec1cf0c32ec",
           "counts": {
-            "esri": 45,
+            "esri": 41,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -22176,6 +22656,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Adicionar texto",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "E- mailing Labels",
               "src": "machine",
@@ -22396,6 +22881,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Característica",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nenhuma funcionalidade encontrada neste local.",
               "src": "machine",
@@ -22461,10 +22951,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID Global",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Estado",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Cidade",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Código ZIP",
@@ -22499,14 +22999,14 @@
           }
         },
         "ro": {
-          "file": "f8e016054b21",
+          "file": "178488d52c5f",
           "counts": {
-            "esri": 43,
-            "esri-check": 4,
+            "esri": 40,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -23036,6 +23536,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Adaugă text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Etichete poștale",
               "src": "machine",
@@ -23256,6 +23761,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Caracteristici",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nu s-au găsit caracteristici în această locație.",
               "src": "machine",
@@ -23321,10 +23831,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID global",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Stare",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Oraș",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Codul ZIP",
@@ -23354,14 +23874,14 @@
           }
         },
         "ru": {
-          "file": "bacb37c96d07",
+          "file": "767f464608af",
           "counts": {
-            "esri": 43,
-            "esri-check": 2,
+            "esri": 39,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 170,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -23891,6 +24411,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Добавить текст",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Почтовые этикетки",
               "src": "machine",
@@ -24111,6 +24636,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Особенность",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Никаких признаков не найдено в этом месте.",
               "src": "machine",
@@ -24186,6 +24716,11 @@
               "src": "machine",
               "h": "bae7d5be7082"
             },
+            "aliasCity": {
+              "t": "Город",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "aliasZipCode": {
               "t": "ZIP код",
               "src": "machine",
@@ -24219,14 +24754,14 @@
           }
         },
         "sk": {
-          "file": "360ba237d1ce",
+          "file": "48c8b36d2155",
           "counts": {
-            "esri": 44,
-            "esri-check": 2,
+            "esri": 38,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -24756,6 +25291,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Pridať text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Poštové etikety",
               "src": "machine",
@@ -24976,6 +25516,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Funkcia",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Na tomto mieste sa nenašli žiadne funkcie.",
               "src": "machine",
@@ -25041,10 +25586,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globálne ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Stav",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Mesto",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Kód ZIP",
@@ -25079,14 +25634,14 @@
           }
         },
         "sl": {
-          "file": "4f4a7d2b6ac7",
+          "file": "96bf3d02f2e4",
           "counts": {
-            "esri": 44,
+            "esri": 40,
             "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -25616,6 +26171,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Dodaj besedilo",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Poštne oznake",
               "src": "machine",
@@ -25836,6 +26396,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Lastnosti",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Na tej lokaciji ni najdenih nobenih lastnosti.",
               "src": "machine",
@@ -25901,10 +26466,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globalni ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Stanje",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Mesto",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Koda ZIP",
@@ -25934,14 +26509,14 @@
           }
         },
         "sr": {
-          "file": "022a326865bc",
+          "file": "e11eaca94029",
           "counts": {
-            "esri": 46,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -26471,6 +27046,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Mailing Labels",
               "src": "machine",
@@ -26691,6 +27271,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Vazduh",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Nema znakova na ovoj lokaciji.",
               "src": "machine",
@@ -26756,10 +27341,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globalni ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "СтатусQShortcut",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Grad",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP kod",
@@ -26789,14 +27384,14 @@
           }
         },
         "sv": {
-          "file": "0a373375968e",
+          "file": "3cd1b9987781",
           "counts": {
-            "esri": 44,
-            "esri-check": 3,
+            "esri": 41,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -27326,6 +27921,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Lägg till text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Mailing Labels",
               "src": "machine",
@@ -27546,6 +28146,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Funktion",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Inga funktioner som finns på denna plats.",
               "src": "machine",
@@ -27611,10 +28216,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Globalt ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Status",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Staden City",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP-kod",
@@ -27644,14 +28259,14 @@
           }
         },
         "th": {
-          "file": "11ff6ef0cab0",
+          "file": "0b34fe018d7d",
           "counts": {
-            "esri": 42,
-            "esri-check": 4,
+            "esri": 41,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -28181,6 +28796,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "เพิ่มข้อความ",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "ป้ายจดหมายเวียน",
               "src": "machine",
@@ -28401,6 +29021,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "คุณสมบัติ",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "ไม่พบคุณสมบัติที่ตําแหน่งนี้",
               "src": "machine",
@@ -28476,6 +29101,11 @@
               "src": "machine",
               "h": "bae7d5be7082"
             },
+            "aliasCity": {
+              "t": "เมือง",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "aliasZipCode": {
               "t": "รหัส ZIP",
               "src": "machine",
@@ -28504,14 +29134,14 @@
           }
         },
         "tr": {
-          "file": "9081320f6c90",
+          "file": "6bc4de4151ed",
           "counts": {
-            "esri": 45,
-            "esri-check": 2,
+            "esri": 39,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -29041,6 +29671,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Add Text Add Text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Mailing Etiketler",
               "src": "machine",
@@ -29261,6 +29896,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Özellik",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Bu yerde bulunan özellikler yok.",
               "src": "machine",
@@ -29326,10 +29966,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Global ID",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Durum durumu",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Şehir Şehri",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP Kodu",
@@ -29359,14 +30009,14 @@
           }
         },
         "zh-cn": {
-          "file": "593df4bbefc8",
+          "file": "6f2b32f05a4b",
           "counts": {
-            "esri": 45,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -29896,6 +30546,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "添加文本",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "邮寄标签",
               "src": "machine",
@@ -30116,6 +30771,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "特性",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "在此位置找不到任何特性 。",
               "src": "machine",
@@ -30191,6 +30851,11 @@
               "src": "machine",
               "h": "bae7d5be7082"
             },
+            "aliasCity": {
+              "t": "城市",
+              "src": "machine",
+              "h": "4271627f4f0b"
+            },
             "aliasZipCode": {
               "t": "ZIP 代码",
               "src": "machine",
@@ -30219,14 +30884,14 @@
           }
         },
         "uk": {
-          "file": "631be0157212",
+          "file": "d047c8f91aa1",
           "counts": {
-            "esri": 46,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -30756,6 +31421,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Додати текст",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Каталоги розсилки",
               "src": "machine",
@@ -30976,6 +31646,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Головна",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Немає функцій, знайдених в цьому місці.",
               "src": "machine",
@@ -31041,10 +31716,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "Глобальний ідентифікатор",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Статус на сервери",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Місто",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Поштовий індекс",
@@ -31074,14 +31759,14 @@
           }
         },
         "vi": {
-          "file": "cc33ae9ba329",
+          "file": "a5ad621ded29",
           "counts": {
-            "esri": 45,
+            "esri": 41,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 169,
+            "machine": 173,
             "stale": 0,
             "missing": 0
           },
@@ -31611,6 +32296,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "Thêm đoạn",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "Nhãn thư",
               "src": "machine",
@@ -31831,6 +32521,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "Tính năng",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "Không tìm thấy tính năng nào tại địa điểm này.",
               "src": "machine",
@@ -31896,10 +32591,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "ID toàn cục",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "Trạng thái",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "Thành phố",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "Mã ZIP",
@@ -31934,14 +32639,14 @@
           }
         },
         "zh-hk": {
-          "file": "1d51fc652031",
+          "file": "95349189ec6f",
           "counts": {
-            "esri": 46,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -32471,6 +33176,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "新增文字",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "信件標籤",
               "src": "machine",
@@ -32691,6 +33401,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "特性",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "找不到此地點的特性 。",
               "src": "machine",
@@ -32756,10 +33471,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "全球代碼",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "狀態",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "城市",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP 代碼",
@@ -32789,14 +33514,14 @@
           }
         },
         "zh-tw": {
-          "file": "1d51fc652031",
+          "file": "95349189ec6f",
           "counts": {
-            "esri": 46,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 168,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -33326,6 +34051,11 @@
               "src": "machine",
               "h": "b6d228116626"
             },
+            "addText": {
+              "t": "新增文字",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "mailingLabels": {
               "t": "信件標籤",
               "src": "machine",
@@ -33546,6 +34276,11 @@
               "src": "machine",
               "h": "e762e7c267ac"
             },
+            "featureFallbackName": {
+              "t": "特性",
+              "src": "machine",
+              "h": "ad565d9d01d0"
+            },
             "whNoFeatures": {
               "t": "找不到此地點的特性 。",
               "src": "machine",
@@ -33611,10 +34346,20 @@
               "src": "machine",
               "h": "ff81c8e9218b"
             },
+            "aliasGlobalId": {
+              "t": "全球代碼",
+              "src": "machine",
+              "h": "ea1debc9c401"
+            },
             "aliasStatus": {
               "t": "狀態",
               "src": "machine",
               "h": "bae7d5be7082"
+            },
+            "aliasCity": {
+              "t": "城市",
+              "src": "machine",
+              "h": "4271627f4f0b"
             },
             "aliasZipCode": {
               "t": "ZIP 代碼",
@@ -33992,10 +34737,10 @@
       },
       "locales": {
         "ar": {
-          "file": "d39709a4bcb5",
+          "file": "549b9be1da2c",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 49,
+            "esri-check": 7,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -34278,16 +35023,6 @@
               "t": "أقرأ الوصية على العثور على النباتات",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "...اختاروا واقي",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "إختاروا وايت",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "e.g. widget 3",
@@ -35209,6 +35944,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "سلسلة",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -35404,6 +36144,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "النص",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "مفتوح في شارع جوجل",
               "src": "machine",
@@ -35427,10 +36172,10 @@
           }
         },
         "bg": {
-          "file": "3b20e4a7c792",
+          "file": "6ade7ddc774e",
           "counts": {
-            "esri": 52,
-            "esri-check": 4,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -35713,16 +36458,6 @@
               "t": "Четене на приложения за намиране на джаджи",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Избор на джаджа...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Избор на джаджа",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "напр. джаджа 3",
@@ -36644,6 +37379,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "низ",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "булеан",
               "src": "machine",
@@ -36839,6 +37579,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Добавяне на текст",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Отваряне в Google Street View",
               "src": "machine",
@@ -36862,10 +37607,10 @@
           }
         },
         "bs": {
-          "file": "deef5517f7d5",
+          "file": "7061ffb36542",
           "counts": {
-            "esri": 56,
-            "esri-check": 0,
+            "esri": 54,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -37143,16 +37888,6 @@
               "t": "Čita aplikacijsku konfiguraciju za pronalaženje grafičkih elemenata",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Izaberi grafički element...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Izaberi grafički element",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Na primjer, grafički element_3",
@@ -38069,6 +38804,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "string",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -38259,6 +38999,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Otvori u Google Street pogledu",
               "src": "machine",
@@ -38282,10 +39027,10 @@
           }
         },
         "ca": {
-          "file": "50f2594a270b",
+          "file": "4914ac71bd00",
           "counts": {
-            "esri": 52,
-            "esri-check": 0,
+            "esri": 50,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -38573,16 +39318,6 @@
               "t": "Llegeix la configuració de l' aplicació per a trobar estris",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Seleccioneu un estri...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Seleccioneu un estri",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "p. ex. estri 3",
@@ -39519,6 +40254,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "cadena",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleà",
               "src": "machine",
@@ -39714,6 +40454,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Afegeix text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Obre a la vista de Google Street",
               "src": "machine",
@@ -39737,10 +40482,10 @@
           }
         },
         "cs": {
-          "file": "423c174eb47a",
+          "file": "0bd2150d153c",
           "counts": {
-            "esri": 52,
-            "esri-check": 3,
+            "esri": 49,
+            "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -40028,16 +40773,6 @@
               "t": "Name",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Vyberte widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Vybrat widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "např. widget _ 3",
@@ -40959,6 +41694,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "řetězec",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -41154,6 +41894,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Přidat text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Otevřít v Google Street View",
               "src": "machine",
@@ -41177,10 +41922,10 @@
           }
         },
         "da": {
-          "file": "7eeb51b1fb90",
+          "file": "872dab31c76c",
           "counts": {
-            "esri": 50,
-            "esri-check": 3,
+            "esri": 48,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -41473,16 +42218,6 @@
               "t": "Læser app config for at finde widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Vælg en kontrol...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Vælg en kontrol",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "F.eks. kontrol _ 3",
@@ -42409,6 +43144,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "streng",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolesk",
               "src": "machine",
@@ -42604,6 +43344,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Tilføj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Åbn i Google Street View",
               "src": "machine",
@@ -42627,14 +43372,14 @@
           }
         },
         "de": {
-          "file": "8a4544d12572",
+          "file": "768399204a49",
           "counts": {
-            "esri": 50,
-            "esri-check": 1,
+            "esri": 49,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 289,
+            "machine": 288,
             "stale": 0,
             "missing": 0
           },
@@ -42923,16 +43668,6 @@
               "t": "Lies App Config, um Widgets zu finden",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Wählen Sie ein Widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Wählen Sie ein Widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "z. B. widget 3",
@@ -43864,6 +44599,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "Schnur",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "Boolean",
               "src": "machine",
@@ -43989,11 +44729,6 @@
               "src": "machine",
               "h": "5b4ba71beef6"
             },
-            "showHelpGuide": {
-              "t": "Show Help Guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
-            },
             "trustedEveryNestedLayerCurrentFuture": {
               "t": "Trusted: Jede verschachtelte Schicht (current + future) wird automatisch einbezogen. Klicken Sie auf Untrust.",
               "src": "machine",
@@ -44064,6 +44799,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Text hinzufügen",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Geöffnet in Google Street View",
               "src": "machine",
@@ -44087,10 +44827,10 @@
           }
         },
         "el": {
-          "file": "cde67baa7f9e",
+          "file": "839d2e52cc5b",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -44373,16 +45113,6 @@
               "t": "Ανάγνωση ρυθμίσεων εφαρμογής για την εύρεση γραφικών συστατικών",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Επιλέξτε ένα γραφικό συστατικό...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Επιλέξτε ένα γραφικό συστατικό",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "π.χ. widget 3",
@@ -45304,6 +46034,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "συμβολοσειρά",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "βουλεάνη",
               "src": "machine",
@@ -45499,6 +46234,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Προσθήκη κειμένου",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Άνοιγμα στην προβολή οδών Google",
               "src": "machine",
@@ -45522,10 +46262,10 @@
           }
         },
         "es": {
-          "file": "c279f30f34dd",
+          "file": "ef823a145364",
           "counts": {
-            "esri": 53,
-            "esri-check": 1,
+            "esri": 51,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -45808,16 +46548,6 @@
               "t": "Reads app config para encontrar widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Seleccione un widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Seleccione un widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "por ejemplo widget 3",
@@ -46749,6 +47479,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "cuerda",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -46944,6 +47679,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Agregar texto",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Abierto en Google Street View",
               "src": "machine",
@@ -46967,10 +47707,10 @@
           }
         },
         "et": {
-          "file": "22703e429d31",
+          "file": "4e56e1d04e85",
           "counts": {
-            "esri": 53,
-            "esri-check": 2,
+            "esri": 51,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -47258,16 +47998,6 @@
               "t": "Loeb rakenduse seadistusi vidinate leidmiseks",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Vali vidin...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Vali vidin",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "nt vidin 3",
@@ -48189,6 +48919,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "string",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -48384,6 +49119,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Lisa tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Ava Google' i tänavavaates",
               "src": "machine",
@@ -48407,10 +49147,10 @@
           }
         },
         "fi": {
-          "file": "9ecf4a8a7c9a",
+          "file": "d0ef83efd768",
           "counts": {
-            "esri": 55,
-            "esri-check": 1,
+            "esri": 53,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -48693,16 +49433,6 @@
               "t": "Lue app config löytää widgetit",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Valitse elementti...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Valitse elementti",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "esim. widget 3",
@@ -49624,6 +50354,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "merkkijono",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleaani",
               "src": "machine",
@@ -49819,6 +50554,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Lisää teksti",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Avaa Google Street View",
               "src": "machine",
@@ -49842,10 +50582,10 @@
           }
         },
         "fr": {
-          "file": "18de68a3f9aa",
+          "file": "1d24ff8a7932",
           "counts": {
-            "esri": 49,
-            "esri-check": 4,
+            "esri": 47,
+            "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -50128,16 +50868,6 @@
               "t": "Lit la configuration de l'application pour trouver des widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Sélectionnez un widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Sélectionner un widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Par exemple widget 3",
@@ -51069,6 +51799,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "chaîne",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booléen",
               "src": "machine",
@@ -51269,6 +52004,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Ajouter un texte",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Ouvrir dans Google Street View",
               "src": "machine",
@@ -51292,10 +52032,10 @@
           }
         },
         "he": {
-          "file": "6c0ea6819d0f",
+          "file": "5360cb934937",
           "counts": {
-            "esri": 55,
-            "esri-check": 1,
+            "esri": 53,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -51578,16 +52318,6 @@
               "t": "Reads App config to Find widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "בחרו ב-Widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "בחר widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "תגית: widget 3",
@@ -52509,6 +53239,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "מחרוזת",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boo",
               "src": "machine",
@@ -52704,6 +53439,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "הוסף טקסט",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "פתוח ב-Google Street View",
               "src": "machine",
@@ -52727,10 +53467,10 @@
           }
         },
         "hr": {
-          "file": "d8b9048c7a70",
+          "file": "c905989b0469",
           "counts": {
-            "esri": 56,
-            "esri-check": 0,
+            "esri": 54,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -53013,16 +53753,6 @@
               "t": "Čita aplikacijsku konfiguraciju za pronalaženje widgeta",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Odaberi widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Odaberite widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Na primjer widget_3",
@@ -53939,6 +54669,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "niz",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -54134,6 +54869,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Otvori u Google Street View",
               "src": "machine",
@@ -54157,10 +54897,10 @@
           }
         },
         "hu": {
-          "file": "beb97a4b5018",
+          "file": "303d72591b6c",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -54443,16 +55183,6 @@
               "t": "Alkalmazási beállítások kereséséhez",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Válassza ki a widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Válassza ki a widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "pl. widget _ 3",
@@ -55374,6 +56104,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "sztring",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -55569,6 +56304,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Szöveg hozzáadása",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Megnyitás a Google Street View-ban",
               "src": "machine",
@@ -55592,10 +56332,10 @@
           }
         },
         "id": {
-          "file": "114a3a2e0b40",
+          "file": "1602cee23578",
           "counts": {
-            "esri": 50,
-            "esri-check": 4,
+            "esri": 48,
+            "esri-check": 6,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -55878,16 +56618,6 @@
               "t": "Baca konfigurasi aplikasi untuk menemukan widget",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Pilih widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Pilih widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "mis. Widget _ 3",
@@ -56819,6 +57549,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "string",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -57014,6 +57749,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Tambah Teks",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Buka dalam Tampilan Jalan Google",
               "src": "machine",
@@ -57037,10 +57777,10 @@
           }
         },
         "it": {
-          "file": "5a9b4e8aa865",
+          "file": "9aae7ed6dff2",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -57323,16 +58063,6 @@
               "t": "Leggi config app per trovare widget",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Seleziona un widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Selezionare un widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "ad esempio widget 3",
@@ -58254,6 +58984,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "stringa",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -58449,6 +59184,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Aggiungi testo",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Aperto in Google Street View",
               "src": "machine",
@@ -58472,10 +59212,10 @@
           }
         },
         "ja": {
-          "file": "b2c2e60b7682",
+          "file": "f914853e245f",
           "counts": {
-            "esri": 55,
-            "esri-check": 1,
+            "esri": 53,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -58758,16 +59498,6 @@
               "t": "ウィジェットを見つけるためにアプリの設定を読みます",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "ウィジェットを選択",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "ウィジェットを選択",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "例:ウィジェット 3",
@@ -59689,6 +60419,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "キーワード",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "ログイン",
               "src": "machine",
@@ -59884,6 +60619,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "テキストの追加",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Googleストリートビューで開く",
               "src": "machine",
@@ -59907,10 +60647,10 @@
           }
         },
         "ko": {
-          "file": "1c158cc1777d",
+          "file": "4e1d058c0313",
           "counts": {
-            "esri": 53,
-            "esri-check": 3,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -60193,16 +60933,6 @@
               "t": "위젯을 찾기 위해 앱 설정 읽기",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "위젯 선택...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "위젯 선택",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "e.g. 위젯 3",
@@ -61124,6 +61854,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "이름 *",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "한국어",
               "src": "machine",
@@ -61319,6 +62054,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "본문 바로가기",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Google 스트리트 뷰에서 열기",
               "src": "machine",
@@ -61342,10 +62082,10 @@
           }
         },
         "lt": {
-          "file": "68bc2d046804",
+          "file": "2e33e338a2d1",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -61628,16 +62368,6 @@
               "t": "Name",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Parinkite valdiklį...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Parinkite valdiklį",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Pvz., valdiklis _ 3",
@@ -62559,6 +63289,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "eilutė",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleanas",
               "src": "machine",
@@ -62754,6 +63489,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Pridėti tekstą",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Atidaryti Google Street View",
               "src": "machine",
@@ -62777,10 +63517,10 @@
           }
         },
         "lv": {
-          "file": "0e36a874e07a",
+          "file": "54fd73c11cbd",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -63063,16 +63803,6 @@
               "t": "Lasa programmas konfigurāciju, lai atrastu sīkrīkus",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Izvēlieties sīkrīku...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Izvēlieties sīkrīku",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Piemēram, logdaļa 3",
@@ -63994,6 +64724,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "virkne",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleāns",
               "src": "machine",
@@ -64189,6 +64924,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Pievienot tekstu",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Atvērt Google ielas skatā",
               "src": "machine",
@@ -64212,10 +64952,10 @@
           }
         },
         "no": {
-          "file": "c0c53e1af369",
+          "file": "f0a20fadb233",
           "counts": {
-            "esri": 52,
-            "esri-check": 3,
+            "esri": 50,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -64498,16 +65238,6 @@
               "t": "Leser appkonfigurasjon for å finne widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Velg en widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Velg en widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "For eksempel widget 3",
@@ -65434,6 +66164,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "streng",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolsk",
               "src": "machine",
@@ -65629,6 +66364,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Legg til tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Åpne i Google Street View",
               "src": "machine",
@@ -65652,10 +66392,10 @@
           }
         },
         "nl": {
-          "file": "5b73dcb94ea7",
+          "file": "d30ed36629e6",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -65938,16 +66678,6 @@
               "t": "Leest app-configuratie om widgets te vinden",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Een widget selecteren...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Een widget selecteren",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "bv. widget 3",
@@ -66869,6 +67599,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "tekenreeks",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleaans",
               "src": "machine",
@@ -67064,6 +67799,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Tekst toevoegen",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Openen in Google Street View",
               "src": "machine",
@@ -67087,10 +67827,10 @@
           }
         },
         "pl": {
-          "file": "d09eb34c9b12",
+          "file": "596a44f99bec",
           "counts": {
-            "esri": 54,
-            "esri-check": 1,
+            "esri": 52,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -67378,16 +68118,6 @@
               "t": "Odczytuje konfigurację aplikacji, aby znaleźć widżety",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Wybierz widżet...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Wybierz widżet",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "np. widget _ 3",
@@ -68309,6 +69039,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "ciąg",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -68504,6 +69239,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Otwórz w Google Street View",
               "src": "machine",
@@ -68527,10 +69267,10 @@
           }
         },
         "pt-br": {
-          "file": "abd672657ed0",
+          "file": "e72b09542184",
           "counts": {
-            "esri": 51,
-            "esri-check": 3,
+            "esri": 49,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -68818,16 +69558,6 @@
               "t": "Lê a configuração do aplicativo para encontrar widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Selecione um widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Selecione um widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Por exemplo, widget 3",
@@ -69754,6 +70484,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "string",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleano",
               "src": "machine",
@@ -69949,6 +70684,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Adicionar texto",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Aberto no Google Street View",
               "src": "machine",
@@ -69972,10 +70712,10 @@
           }
         },
         "pt-pt": {
-          "file": "50ecd205011f",
+          "file": "851fd2fbbd38",
           "counts": {
-            "esri": 52,
-            "esri-check": 3,
+            "esri": 50,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -70258,16 +70998,6 @@
               "t": "Lê a configuração da aplicação para encontrar widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Seleccione um elemento...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Seleccionar um elemento",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Por exemplo, widget 3",
@@ -71194,6 +71924,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "string",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "booleano",
               "src": "machine",
@@ -71389,6 +72124,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Adicionar texto",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Abrir no Google Street View",
               "src": "machine",
@@ -71412,10 +72152,10 @@
           }
         },
         "ro": {
-          "file": "a4afd628550c",
+          "file": "3b3f227152d6",
           "counts": {
-            "esri": 49,
-            "esri-check": 3,
+            "esri": 47,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -71713,16 +72453,6 @@
               "t": "Reads app config to find widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Alegeți un widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Alegeți un widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "de exemplu widget 3",
@@ -72649,6 +73379,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "șir",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -72844,6 +73579,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Adaugă text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Deschide în Google Street View",
               "src": "machine",
@@ -72867,10 +73607,10 @@
           }
         },
         "ru": {
-          "file": "0bf0151c52fe",
+          "file": "b11d3471c8ea",
           "counts": {
-            "esri": 52,
-            "esri-check": 4,
+            "esri": 48,
+            "esri-check": 8,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -73153,16 +73893,6 @@
               "t": "Читает конфигурацию приложения, чтобы найти виджеты",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Выберите виджет...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Выберите виджет",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Например, widget 3",
@@ -74084,6 +74814,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "струна",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "булевый",
               "src": "machine",
@@ -74279,6 +75014,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Добавить текст",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Открыть в Google Street View",
               "src": "machine",
@@ -74302,10 +75042,10 @@
           }
         },
         "sk": {
-          "file": "de8786b4b337",
+          "file": "45d46ccf15f6",
           "counts": {
-            "esri": 52,
-            "esri-check": 2,
+            "esri": 49,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -74598,16 +75338,6 @@
               "t": "Číta aplikáciu konfigurovať nájsť widgety",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Vyberte widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Vyberte widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "napr. widget 3",
@@ -75529,6 +76259,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "reťazec",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -75719,6 +76454,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Pridať text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Otvoriť v Google Street View",
               "src": "machine",
@@ -75742,10 +76482,10 @@
           }
         },
         "sl": {
-          "file": "e431340a0088",
+          "file": "840733e230d7",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -76028,16 +76768,6 @@
               "t": "Prebere nastavitve aplikacije za iskanje gradnikov",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Izberite gradnik...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Izberite gradnik",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Npr. gradnik 3",
@@ -76959,6 +77689,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "niz",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -77149,6 +77884,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Dodaj besedilo",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Odpri v pogledu Google Street",
               "src": "machine",
@@ -77172,10 +77912,10 @@
           }
         },
         "sr": {
-          "file": "4c4dae823f61",
+          "file": "0dc02b06fb11",
           "counts": {
-            "esri": 53,
-            "esri-check": 2,
+            "esri": 51,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -77463,16 +78203,6 @@
               "t": "Чита апликацијску поставку за проналажење виџета",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Izaberi grafički element...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Izaberi grafički element",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "На пример, виџет_3",
@@ -78394,6 +79124,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "nijansa",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boolean",
               "src": "machine",
@@ -78589,6 +79324,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Dodaj tekst",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Otvoren u Google Street View-u",
               "src": "machine",
@@ -78612,10 +79352,10 @@
           }
         },
         "sv": {
-          "file": "a0311d2b5532",
+          "file": "2f8297adff02",
           "counts": {
-            "esri": 52,
-            "esri-check": 1,
+            "esri": 51,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -78908,16 +79648,6 @@
               "t": "Läser app config för att hitta widgets",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Välj en widget...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Välj en widget",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "t.ex. widget 3",
@@ -79844,6 +80574,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "Sträng",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "Boolean",
               "src": "machine",
@@ -80039,6 +80774,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Lägg till text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Öppna i Google Street View",
               "src": "machine",
@@ -80062,10 +80802,10 @@
           }
         },
         "th": {
-          "file": "b3c81ef533c4",
+          "file": "9a3ed3a3a974",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 53,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -80348,16 +81088,6 @@
               "t": "ปรับแต่งโปรแกรมสําหรับค้นหาวิดเจ็ต",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "เลือกวิดเจ็ต...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "เลือกวิดเจ็ต",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "e.g. วิดเจ็ต 3",
@@ -81279,6 +82009,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "ข้อความ",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "บูเลียน",
               "src": "machine",
@@ -81474,6 +82209,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "เพิ่มข้อความ",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "เปิดในมุมมองของ Google Street",
               "src": "machine",
@@ -81497,14 +82237,14 @@
           }
         },
         "tr": {
-          "file": "032fb54ea5c4",
+          "file": "7f617dd331dc",
           "counts": {
-            "esri": 48,
-            "esri-check": 5,
+            "esri": 47,
+            "esri-check": 7,
             "community": 0,
             "manual": 0,
             "existing": 0,
-            "machine": 287,
+            "machine": 286,
             "stale": 0,
             "missing": 0
           },
@@ -81788,16 +82528,6 @@
               "t": "Widgets bulmak için uygulama yapılandırılır",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Bir widget seçin...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Bir widget seçin",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "e.g. widget 3",
@@ -82724,6 +83454,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "dize",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "boole",
               "src": "machine",
@@ -82849,11 +83584,6 @@
               "src": "machine",
               "h": "5b4ba71beef6"
             },
-            "showHelpGuide": {
-              "t": "Show help guide",
-              "src": "machine",
-              "h": "03e9f0b81336"
-            },
             "trustedEveryNestedLayerCurrentFuture": {
               "t": "Güven: Her nested tabaka (şimdi + gelecek) otomatik olarak dahil edilir. Güvensizliğe tıklayın.",
               "src": "machine",
@@ -82924,6 +83654,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Add Text Add Text",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Google Street View Open in Google",
               "src": "machine",
@@ -82947,10 +83682,10 @@
           }
         },
         "zh-cn": {
-          "file": "8c052d787291",
+          "file": "a6016ca9eb8c",
           "counts": {
-            "esri": 54,
-            "esri-check": 2,
+            "esri": 52,
+            "esri-check": 4,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -83233,16 +83968,6 @@
               "t": "读取应用程序配置以找到部件",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "选择一个部件...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "选择一个部件",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "例如部件 3",
@@ -84164,6 +84889,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "字符串",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "布尔",
               "src": "machine",
@@ -84359,6 +85089,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "添加文本",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "在 Google 街景中打开",
               "src": "machine",
@@ -84382,10 +85117,10 @@
           }
         },
         "uk": {
-          "file": "c1092f332cd6",
+          "file": "0879aaa49991",
           "counts": {
-            "esri": 55,
-            "esri-check": 1,
+            "esri": 53,
+            "esri-check": 3,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -84668,16 +85403,6 @@
               "t": "Налаштування програми для пошуку віджетів",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Виберіть віджет...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Виберіть віджет",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "JavaScript licenses API Веб-сайт Go1.13.8",
@@ -85599,6 +86324,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "Увійти",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "болеан",
               "src": "machine",
@@ -85794,6 +86524,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Додати текст",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Відкрити в Google Street View",
               "src": "machine",
@@ -85817,10 +86552,10 @@
           }
         },
         "vi": {
-          "file": "82c17fb6e412",
+          "file": "5a9c4156611e",
           "counts": {
-            "esri": 53,
-            "esri-check": 3,
+            "esri": 51,
+            "esri-check": 5,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -86103,16 +86838,6 @@
               "t": "Đọc ứng dụng cấu hình để tìm ô điều khiển",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "Chọn một ô điều khiển...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "Chọn ô điều khiển",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "Name",
@@ -87034,6 +87759,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "chuỗi",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "(Tiếng Tây Ban Nha)",
               "src": "machine",
@@ -87229,6 +87959,11 @@
               "src": "machine",
               "h": "da7446da00f4"
             },
+            "addText": {
+              "t": "Thêm đoạn",
+              "src": "machine",
+              "h": "827a9c0bcf77"
+            },
             "openInGoogleStreetView": {
               "t": "Mở trong Google Street View",
               "src": "machine",
@@ -87252,10 +87987,10 @@
           }
         },
         "zh-hk": {
-          "file": "ee1cfb86e022",
+          "file": "8fb466546a68",
           "counts": {
-            "esri": 56,
-            "esri-check": 0,
+            "esri": 54,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -87538,16 +88273,6 @@
               "t": "讀取應用程式配置以尋找元件",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "選擇元件...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "選擇元件",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "例如元件 3",
@@ -88469,6 +89194,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "字串",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "布林",
               "src": "machine",
@@ -88663,6 +89393,11 @@
               "t": "繪圖標示",
               "src": "machine",
               "h": "da7446da00f4"
+            },
+            "addText": {
+              "t": "新增文字",
+              "src": "machine",
+              "h": "827a9c0bcf77"
             },
             "openInGoogleStreetView": {
               "t": "在 Google 街景中開啟",
@@ -88687,10 +89422,10 @@
           }
         },
         "zh-tw": {
-          "file": "ee1cfb86e022",
+          "file": "8fb466546a68",
           "counts": {
-            "esri": 56,
-            "esri-check": 0,
+            "esri": 54,
+            "esri-check": 2,
             "community": 0,
             "manual": 0,
             "existing": 0,
@@ -88973,16 +89708,6 @@
               "t": "讀取應用程式配置以尋找元件",
               "src": "machine",
               "h": "f3df1dbcbb3d"
-            },
-            "selectAWidget": {
-              "t": "選擇元件...",
-              "src": "machine",
-              "h": "d3a2d11fde2c"
-            },
-            "selectAWidget2": {
-              "t": "選擇元件",
-              "src": "machine",
-              "h": "ee8d32079168"
             },
             "eGWidget3": {
               "t": "例如元件 3",
@@ -89904,6 +90629,11 @@
               "src": "machine",
               "h": "41b1fb407b7f"
             },
+            "string": {
+              "t": "字串",
+              "src": "machine",
+              "h": "ecb252044b5e"
+            },
             "boolean": {
               "t": "布林",
               "src": "machine",
@@ -90098,6 +90828,11 @@
               "t": "繪圖標示",
               "src": "machine",
               "h": "da7446da00f4"
+            },
+            "addText": {
+              "t": "新增文字",
+              "src": "machine",
+              "h": "827a9c0bcf77"
             },
             "openInGoogleStreetView": {
               "t": "在 Google 街景中開啟",

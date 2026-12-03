@@ -202,7 +202,7 @@ System.register([], function (e) {
         aliasLength: "Pituus",
         aliasCreatedDate: "Luontipäivämäärä",
         aliasLastModified: "Viimeksi muokattu",
-        aliasGlobalId: "Yleinen tunnus",
+        aliasGlobalId: "Kokonaistunnus",
         aliasName: "Nimi",
         aliasType: "Tyyppi",
         aliasStatus: "Tila",

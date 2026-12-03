@@ -202,7 +202,7 @@ System.register([], function (e) {
         aliasLength: "Länge",
         aliasCreatedDate: "Erstellungsdatum",
         aliasLastModified: "Zuletzt geändert",
-        aliasGlobalId: "Global-ID",
+        aliasGlobalId: "Global ID",
         aliasName: "Name",
         aliasType: "Typ",
         aliasStatus: "Status",

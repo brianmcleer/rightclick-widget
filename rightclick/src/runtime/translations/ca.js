@@ -178,7 +178,7 @@ System.register([], function (e) {
         valueUnits: "{value} unitats",
         layerFallbackName: "Capa",
         featureNumber: "Característica #{id}",
-        featureFallbackName: "Entitat",
+        featureFallbackName: "Característica",
         whLocationLabel: "Ubicació:",
         whNoFeatures: "No s' han trobat característiques en aquesta ubicació.",
         whNoInformation: "No s' ha trobat cap informació en aquesta ubicació.",

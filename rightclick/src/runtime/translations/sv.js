@@ -208,7 +208,7 @@ System.register([], function (e) {
         aliasStatus: "Status",
         aliasDescription: "Beskrivning",
         aliasAddress: "Adress",
-        aliasCity: "Stad",
+        aliasCity: "Staden City",
         aliasState: "Delstat",
         aliasZipCode: "ZIP-kod",
         aliasPhone: "Telefon",

@@ -284,7 +284,7 @@ System.register([], function (e) {
         titleOptional: "Pealkiri (valikuline)",
         friendlyLabel: "Sõbralik etikett",
         returnType: "Tagastustüüp",
-        string: "String",
+        string: "string",
         number: "Number",
         date: "Kuupäev",
         boolean: "boolean",
