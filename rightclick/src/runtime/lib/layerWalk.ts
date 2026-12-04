@@ -138,6 +138,20 @@ const isMapService = (l: any): boolean => {
 }
 const isSubtypeGroup = (l: any): boolean => l?.type === 'subtype-group' || classOf(l).indexOf('SubtypeGroupLayer') >= 0
 
+/**
+ * The "order by" setting, only when it is plain field names with an optional
+ * ASC or DESC each (for example "NAME" or "ZONE DESC, NAME"). Anything else
+ * returns '' and the query is left unsorted, so a typo or stray SQL in the
+ * setting can never reach the service.
+ */
+export const safeOrderBy = (value: any): string => {
+    const text = String(value ?? '').trim()
+    if (!text) return ''
+    const parts = text.split(',').map(p => p.trim())
+    const ok = parts.every(p => /^[A-Za-z_][A-Za-z0-9_]*(\.[A-Za-z_][A-Za-z0-9_]*)*(\s+(ASC|DESC))?$/i.test(p))
+    return ok ? parts.join(', ') : ''
+}
+
 /** Quote one subtype code for SQL. Numbers stay bare; strings are single-quoted with quotes doubled. */
 const sqlLiteral = (v: any): string =>
     typeof v === 'number' && isFinite(v) ? String(v) : `'${String(v).replace(/'/g, "''")}'`
@@ -313,7 +327,8 @@ export const buildPointQuery = (layer: any, o: PointQueryOptions): any => {
         q.distance = o.distanceMeters
         q.units = 'meters'
     }
-    if (o.orderBy) q.orderByFields = [o.orderBy]
+    const orderBy = safeOrderBy(o.orderBy)
+    if (orderBy) q.orderByFields = orderBy.split(', ')
     if (!q.timeExtent && o.viewTimeExtent && layer?.timeInfo && layer.useViewTime !== false) {
         q.timeExtent = o.viewTimeExtent
     }

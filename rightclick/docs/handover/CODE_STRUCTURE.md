@@ -10,6 +10,8 @@
 | `src/runtime/widget.tsx` | The whole runtime: one function component. See the table below. |
 | `src/runtime/components/HelpPopup.tsx` | The shared help guide dialog. Copied unchanged between GIS Division widgets; do not edit here. |
 | `src/runtime/components/Dialogs.tsx` | `TextInputDialog` (Add Text) and `MailingLabelsBufferDialog`, both jimu-ui `Modal`s. Strings arrive as props. |
+| `src/runtime/lib/mapComponent.ts` | Map helpers that go through the map component (`jimuMapView.mapComponent`) first and the MapView only as a fallback: open the popup, read whether it is open, put a panel in a map corner slot. Also the reduced-motion and cancelled-request checks. Pure, unit tested. |
+| `src/runtime/lib/esriTypes.ts` | Type names for Maps SDK objects, in place of the deprecated global `__esri` types. |
 | `src/runtime/lib/layerWalk.ts` | Which layers count as on (switched on up the tree, in scale, drawn per the layer view, not hidden from the layer list), the point query that matches what a layer draws, and the What's Here layer selection rules. Pure, unit tested. Used by What's Here and feature-scoped custom actions. |
 | `src/runtime/helpSections.ts` | Builds the help guide sections from feature flags. The only help file that is specific to this widget. |
 | `src/runtime/theme.ts` | `useTokens()`: theme colors, radii and shadows. Copied unchanged between widgets. |

@@ -36,6 +36,10 @@ declare module 'esri/core/reactiveUtils' {
     export = mod
 }
 
+// ── Side-effect import that registers the map components ────────────────────
+// TypeScript 6 reports a side-effect import it cannot resolve (TS2882).
+declare module 'arcgis-map-components'
+
 // ── Calcite wrapper supplied by Experience Builder ──────────────────────────
 declare module 'calcite-components' {
     export const CalciteIcon: any

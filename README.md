@@ -37,8 +37,8 @@ If you clone the repository instead of using the zip, delete `rightclick/src/exb
 
 ## Compatibility
 
-Built and tested on ArcGIS Experience Builder Developer Edition **1.21**
-(`exbVersion` 1.21.0). EB 1.18 and earlier (React 18) are not supported.
+Built and tested on ArcGIS Experience Builder Developer Edition **1.22**
+(`exbVersion` 1.22.0, Maps SDK for JavaScript 5.2). EB 1.18 and earlier (React 18) are not supported.
 
 ## Repository layout
 
@@ -79,7 +79,7 @@ release.
 - Edit the three variables at the top of `publish.ps1` if needed
   (`$WidgetName`, `$RepoName`, `$ExbWidgetPath`). For this repo they're
   already set to `rightclick`, `rightclick-widget`, and the standard
-  EB 1.21 path.
+  EB 1.22 path.
 
 ### Every later update
 

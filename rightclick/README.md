@@ -71,9 +71,9 @@ and Mailing Labels with the clicked location.
 
 ## Requirements
 
-- ArcGIS Experience Builder Developer Edition **1.21** (built and tested
-  there; `exbVersion` in the manifest is 1.21.0). EB 1.18 and earlier
-  (React 18) are not supported.
+- ArcGIS Experience Builder Developer Edition **1.22** (built and tested
+  there, with Maps SDK for JavaScript 5.2; `exbVersion` in the manifest is
+  1.22.0). EB 1.18 and earlier (React 18) are not supported.
 
 ## Install
 
@@ -209,7 +209,10 @@ Two things to know:
   maintenance, troubleshooting, the XML export format and the 1.21 porting
   notes.
 - Checks, run from the widget folder inside an Experience Builder client:
-  `npx tsc -p .` (type check) and `node --test "tests/*.test.cjs"` (tests).
+  `npx tsc -p . --ignoreDeprecations 6.0` (type check, TypeScript 6) and
+  `node --test "tests/*.test.cjs"` (tests).
+- `docs/esri-guidance.md` goes down Esri's developer guidance (Maps SDK,
+  authentication, accessibility) and says what the widget does about each point.
   The tests need no install; they use the TypeScript that ships in the
   client.
 

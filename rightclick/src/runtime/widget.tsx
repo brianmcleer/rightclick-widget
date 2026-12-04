@@ -11,7 +11,10 @@ import type { BeaconHandle } from '../shared/beacon';
 import HelpPopup from './components/HelpPopup';
 import { TextInputDialog, MailingLabelsBufferDialog } from './components/Dialogs';
 import { buildHelpSections, HelpFeatures } from './helpSections';
-import { collectQueryableLayers, buildPointQuery, layerSetSignature, makeSelectionFilter, itemsOf, QueryableLayerEntry } from './lib/layerWalk';
+import { collectQueryableLayers, buildPointQuery, layerSetSignature, makeSelectionFilter, itemsOf, QueryableLayerEntry, safeOrderBy } from './lib/layerWalk';
+import { labelFieldCandidates, attributeValue } from './lib/featureLabel';
+import { mapComponentOf, openMapPopup, isMapPopupOpen, addToMapCorner, prefersReducedMotion, isAbortError, isContextMenuKey } from './lib/mapComponent';
+import type { EsriPoint, EsriMapView, EsriGeometry, EsriPolyline, EsriSpatialReference, EsriGraphic, EsriWatchHandle } from './lib/esriTypes';
 import defaultMessages from './translations/default';
 // Registers the Maps SDK map components (<arcgis-distance-measurement-2d>,
 // <arcgis-area-measurement-2d>) through Experience Builder's shared bundle.
@@ -29,6 +32,7 @@ import SpatialReference from 'esri/geometry/SpatialReference';
 import * as projectOperator from 'esri/geometry/operators/projectOperator';
 import * as geometryJsonUtils from 'esri/geometry/support/jsonUtils';
 import * as locator from 'esri/rest/locator';
+import esriRequest from 'esri/request';
 import * as reactiveUtils from 'esri/core/reactiveUtils';
 import Graphic from 'esri/Graphic';
 import TextSymbol from 'esri/symbols/TextSymbol';
@@ -90,11 +94,26 @@ declare global {
 // in-flight promise so concurrent right-clicks don't trigger duplicate loads,
 // and we null it on rejection so a transient CSP/WASM failure (common in local
 // dev) doesn't permanently disable projection for the session.
+// Maps SDK 5.2 renamed the operator functions (projectLoad, projectIsLoaded,
+// projectExecute) and deprecated load / isLoaded / execute. Use the new
+// names when the SDK has them and the old ones on earlier releases.
+const projectIsLoaded = (): boolean => {
+    const f = (projectOperator as any).projectIsLoaded || (projectOperator as any).isLoaded;
+    return typeof f === 'function' ? !!f() : false;
+};
+const projectLoad = (): Promise<void> => {
+    const f = (projectOperator as any).projectLoad || (projectOperator as any).load;
+    return Promise.resolve(f());
+};
+const projectExecute = (geometry: any, outSR: any): any => {
+    const f = (projectOperator as any).projectExecute || (projectOperator as any).execute;
+    return f(geometry, outSR);
+};
 let _projectOperatorReady: Promise<void> | null = null;
 const ensureProjectOperator = (): Promise<void> => {
-    if (projectOperator.isLoaded && projectOperator.isLoaded()) return Promise.resolve();
+    if (projectIsLoaded()) return Promise.resolve();
     if (!_projectOperatorReady) {
-        _projectOperatorReady = projectOperator.load().catch((err: unknown) => {
+        _projectOperatorReady = projectLoad().catch((err: unknown) => {
             _projectOperatorReady = null; // allow retry on next call
             throw err;
         });
@@ -121,43 +140,51 @@ const loadArcadeModule = (): Promise<any> => {
     return _arcadeModulePromise;
 };
 
-// Length / area math for the measurement label overlays. geometryEngine is
-// deprecated in JS API 5.x in favor of the individual geometry operators
-// and is slated for removal. Load geometryEngine when it exists (EB 1.20
-// and current 1.21 builds) and fall back to the operator modules with a
-// geometryEngine-shaped shim when it doesn't, so the widget keeps working
-// the day Esri drops the module. Cached at module scope.
+// Length / area math for the measurement label overlays, from the geometry
+// operators. geometryEngine has been deprecated since Maps SDK 4.32, and SDK
+// 5.2 renamed each operator's functions (geodeticLengthExecute and so on), so
+// the new name is used when the SDK has it and the old one otherwise.
+// geometryEngine is only a last resort for a build without the operators.
+// Cached at module scope.
+const opFn = (op: any, newName: string, oldName: string): any =>
+    (op && typeof op[newName] === 'function') ? op[newName].bind(op) : (op && typeof op[oldName] === 'function' ? op[oldName].bind(op) : null);
 let _lengthAreaMathPromise: Promise<any> | null = null;
 const loadLengthAreaMath = (): Promise<any> => {
     if (_lengthAreaMathPromise) return _lengthAreaMathPromise;
     _lengthAreaMathPromise = (async () => {
         try {
-            const [ge] = await loadArcGISJSAPIModules(['esri/geometry/geometryEngine']);
-            if (ge && typeof ge.geodesicLength === 'function') return ge;
+            const [geodeticLengthOperator, lengthOperator, geodeticAreaOperator, areaOperator] =
+                await loadArcGISJSAPIModules([
+                    'esri/geometry/operators/geodeticLengthOperator',
+                    'esri/geometry/operators/lengthOperator',
+                    'esri/geometry/operators/geodeticAreaOperator',
+                    'esri/geometry/operators/areaOperator'
+                ]);
+            // The geodetic operators need their projection engine loaded first.
+            for (const [op, pre] of [[geodeticLengthOperator, 'geodeticLength'], [geodeticAreaOperator, 'geodeticArea']] as Array<[any, string]>) {
+                try {
+                    const isLoaded = opFn(op, `${pre}IsLoaded`, 'isLoaded');
+                    const load = opFn(op, `${pre}Load`, 'load');
+                    if (load && isLoaded && !isLoaded()) await load();
+                } catch (e) { /* the planar fallback below still works */ }
+            }
+            const geodesicLength = opFn(geodeticLengthOperator, 'geodeticLengthExecute', 'execute');
+            const planarLength = opFn(lengthOperator, 'lengthExecute', 'execute');
+            const geodesicArea = opFn(geodeticAreaOperator, 'geodeticAreaExecute', 'execute');
+            const planarArea = opFn(areaOperator, 'areaExecute', 'execute');
+            if (geodesicLength && planarLength && geodesicArea && planarArea) {
+                return {
+                    geodesicLength: (g: any, unit: any) => geodesicLength(g, { unit }),
+                    planarLength: (g: any, unit: any) => planarLength(g, { unit }),
+                    geodesicArea: (g: any, unit: any) => geodesicArea(g, { unit }),
+                    planarArea: (g: any, unit: any) => planarArea(g, { unit })
+                };
+            }
         } catch (e) {
-            // Module removed in this JS API build. Fall through to operators.
+            // Operators missing from this build. Fall through to geometryEngine.
         }
-        const [geodeticLengthOperator, lengthOperator, geodeticAreaOperator, areaOperator] =
-            await loadArcGISJSAPIModules([
-                'esri/geometry/operators/geodeticLengthOperator',
-                'esri/geometry/operators/lengthOperator',
-                'esri/geometry/operators/geodeticAreaOperator',
-                'esri/geometry/operators/areaOperator'
-            ]);
-        // Some operators require an async load() before first execute().
-        for (const op of [geodeticLengthOperator, lengthOperator, geodeticAreaOperator, areaOperator]) {
-            try {
-                if (op && typeof op.load === 'function' && typeof op.isLoaded === 'function' && !op.isLoaded()) {
-                    await op.load();
-                }
-            } catch (e) { /* operator load is best-effort */ }
-        }
-        return {
-            geodesicLength: (g: any, unit: any) => geodeticLengthOperator.execute(g, { unit }),
-            planarLength: (g: any, unit: any) => lengthOperator.execute(g, { unit }),
-            geodesicArea: (g: any, unit: any) => geodeticAreaOperator.execute(g, { unit }),
-            planarArea: (g: any, unit: any) => areaOperator.execute(g, { unit })
-        };
+        const [ge] = await loadArcGISJSAPIModules(['esri/geometry/geometryEngine']);
+        return ge;
     })().catch((err) => {
         _lengthAreaMathPromise = null; // allow retry
         throw err;
@@ -182,7 +209,7 @@ interface State {
         visible: boolean;
         x: number;
         y: number;
-        mapPoint?: __esri.Point;
+        mapPoint?: EsriPoint;
         coordinateLabel?: string;
         projectedLatLon?: { lat: number; lon: number };
         // Reverse-geocoded address for the header. undefined = not requested,
@@ -228,12 +255,12 @@ interface State {
     // Text graphics state
     textGraphics: TextGraphic[];
     showTextDialog: boolean;
-    pendingTextLocation: __esri.Point | null;
+    pendingTextLocation: EsriPoint | null;
     // Mailing Labels buffer-choice dialog state.
     // mailingLabelsBufferEnabled drives a checkbox inside the dialog — when on,
     // the user provides a distance and unit; when off, no buffer is applied.
     showMailingLabelsBufferDialog: boolean;
-    pendingMailingLabelsLocation: __esri.Point | null;
+    pendingMailingLabelsLocation: EsriPoint | null;
     mailingLabelsBufferEnabled: boolean;
     mailingLabelsBufferDistance: string;
     mailingLabelsBufferUnit: 'feet' | 'meters' | 'kilometers' | 'miles';
@@ -307,6 +334,7 @@ const rcWhContentCss = (): string => {
 .rc-wh-popup-root a { color: ${c.primary}; }
 .rc-wh-popup-root a:hover, .rc-wh-popup-root a:focus { color: ${rcMix(c.primary, 75, c.text)}; }
 .rc-wh-popup-root { box-sizing: border-box; }
+@media (prefers-reduced-motion: reduce) { .rc-wh-row--clickable { transition: none; } }
 `.trim();
 };
 
@@ -441,11 +469,13 @@ interface MeasurePanel {
     element: any;
     /** Settles when the component has loaded. Never rejects. */
     ready: Promise<void>;
+    /** Puts the panel in the top-right corner of the map. */
+    mount: () => void;
     /** Removes the panel from the map and destroys the component. */
     destroy: () => void;
 }
 
-const createMeasurePanel = (tag: MeasureTag, mapView: any, unitOptions: string[], title: string): MeasurePanel => {
+const createMeasurePanel = (tag: MeasureTag, jimuMapView: any, mapView: any, unitOptions: string[], title: string): MeasurePanel => {
     const host = document.createElement('div');
     host.className = 'rc-measure-panel';
     // Title bar, so the distance and area panels can be told apart when
@@ -460,9 +490,12 @@ const createMeasurePanel = (tag: MeasureTag, mapView: any, unitOptions: string[]
     body.style.cssText = 'padding:12px 12px 0;';
     host.appendChild(body);
     const element: any = document.createElement(tag);
-    // Set before the element is attached, so the component binds to this
-    // view instead of looking for a parent <arcgis-map>.
-    element.view = mapView;
+    // Set before the element is attached. Esri links a component to its map
+    // through referenceElement (the <arcgis-map> element); the view is used
+    // only on a release without a map component.
+    const mapComponent = mapComponentOf(jimuMapView);
+    if (mapComponent) element.referenceElement = mapComponent;
+    else element.view = mapView;
     // Only these units are offered in the unit dropdown.
     element.unitOptions = unitOptions;
     // The panel gets its own Close button below, and one measurement per
@@ -479,14 +512,21 @@ const createMeasurePanel = (tag: MeasureTag, mapView: any, unitOptions: string[]
         : Promise.resolve()
     ).catch((): void => undefined);
     let destroyed = false;
+    let removeFromMap: (() => void) | null = null;
+    // Top right of the map: in the map component's slot when there is one,
+    // in view.ui (deprecated since Maps SDK 5.1) only when there is not.
+    const mount = () => {
+        if (destroyed || removeFromMap) return;
+        removeFromMap = addToMapCorner(jimuMapView, mapView, host, 'top-right');
+    };
     const destroy = () => {
         if (destroyed) return;
         destroyed = true;
-        try { mapView.ui.remove(host); } catch (e) { /* ignore */ }
+        try { if (removeFromMap) removeFromMap(); } catch (e) { /* ignore */ }
         try { Promise.resolve(element.destroy && element.destroy()).catch((): void => undefined); } catch (e) { /* ignore */ }
         try { host.remove(); } catch (e) { /* ignore */ }
     };
-    return { host, element, ready, destroy };
+    return { host, element, ready, mount, destroy };
 };
 
 /**
@@ -735,7 +775,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         focusedMenuIndex: -1
     });
 
-    const mapViewRef = React.useRef<__esri.MapView | null>(null);
+    const mapViewRef = React.useRef<EsriMapView | null>(null);
     // Ordered history of user-placed graphics (coordinate markers, simple
     // markers, text) so "Undo last graphic" can remove the most recent one
     // regardless of type. Cleared by the clear-* actions.
@@ -743,13 +783,30 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // Identifies the current menu-open so late async results (address,
     // UTM projection) from a previous right-click are discarded.
     const menuOpenTokenRef = React.useRef<number>(0);
+    // Cancel searches that a newer right click or What's Here replaces, and
+    // anything still running when the widget closes.
+    const whatsHereAbortRef = React.useRef<AbortController | null>(null);
+    const hitAbortRef = React.useRef<AbortController | null>(null);
+    const zoomAbortRef = React.useRef<AbortController | null>(null);
+    // One map move at a time: a new one cancels the move still running.
+    const nextZoomSignal = React.useCallback((): AbortSignal => {
+        if (zoomAbortRef.current) zoomAbortRef.current.abort();
+        const c = new AbortController();
+        zoomAbortRef.current = c;
+        return c.signal;
+    }, []);
+    React.useEffect(() => () => {
+        try { whatsHereAbortRef.current?.abort(); } catch (_) { /* ignore */ }
+        try { hitAbortRef.current?.abort(); } catch (_) { /* ignore */ }
+        try { zoomAbortRef.current?.abort(); } catch (_) { /* ignore */ }
+    }, []);
     const menuRef = React.useRef<HTMLDivElement | null>(null);
     const previousActiveElement = React.useRef<HTMLElement | null>(null);
     const beaconRef = React.useRef<BeaconHandle | null>(null);
     React.useEffect(() => { beaconRef.current = beacon.init(props) }, []);
     // Track event handlers to prevent duplicates
     const handlersAttachedRef = React.useRef<boolean>(false);
-    const lastMapViewRef = React.useRef<__esri.MapView | null>(null);
+    const lastMapViewRef = React.useRef<EsriMapView | null>(null);
     // The JimuMapView behind mapViewRef. Custom actions of type 'select' need
     // it to reach the Experience Builder data source of a map layer.
     const jimuMapViewRef = React.useRef<JimuMapView | null>(null);
@@ -757,7 +814,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // (the click handlers on the popup's clickable rows and the Back button)
     // can re-render without re-running the underlying queries.
     const whatsHereSessionRef = React.useRef<{
-        mapPoint: __esri.Point;
+        mapPoint: EsriPoint;
         addressText: string;
         results: Array<{ layerName: string; features: any[]; layerUrl: string; popupEnabled: boolean; mapLayer?: any }>;
     } | null>(null);
@@ -773,7 +830,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // currently open. Set when renderFeature opens; cleared on renderMaster
     // (Back), on next renderFeature (so we don't stack highlights), and when
     // the popup closes entirely.
-    const whatsHereHighlightRef = React.useRef<__esri.Graphic | null>(null);
+    const whatsHereHighlightRef = React.useRef<EsriGraphic | null>(null);
     // WatchHandle for `popup.visible` that fires when the user dismisses the
     // popup (X button, click elsewhere, right-click again). Used to clear
     // the highlight graphic so it doesn't outlive the popup. Reassigned on
@@ -854,6 +911,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
     // Load field metadata for all configured layers
     React.useEffect(() => {
+        // Cancelled when the layer list changes or the widget closes.
+        const controller = new AbortController();
         const loadFieldMetadata = async () => {
             if (!props.config?.featureLayers?.length) return;
 
@@ -863,8 +922,10 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 if (!layer.url) continue;
 
                 try {
-                    const response = await fetch(`${layer.url}?f=json`);
-                    const layerInfo = await response.json();
+                    // esriRequest, not fetch: it adds the signed-in user's
+                    // token for a secured service, in a header or form body.
+                    const response: any = await esriRequest(layer.url, { query: { f: 'json' }, responseType: 'json', signal: controller.signal });
+                    const layerInfo = response?.data || {};
 
                     if (layerInfo.fields) {
                         metadata[layer.url] = {};
@@ -879,10 +940,12 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 }
             }
 
+            if (controller.signal.aborted) return;
             setState(prev => ({ ...prev, layerFieldMetadata: metadata }));
         };
 
         loadFieldMetadata();
+        return () => { controller.abort(); };
     }, [props.config?.featureLayers]);
 
     const copyWithPrompt = React.useCallback((coords: string) => {
@@ -904,7 +967,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         }
     }, []);
 
-    const projectToLatLon = React.useCallback(async (point: __esri.Point): Promise<__esri.Point> => {
+    const projectToLatLon = React.useCallback(async (point: EsriPoint): Promise<EsriPoint> => {
         try {
             await ensureProjectOperator();
             const wgs84SR = new SpatialReference({ wkid: 4326 });
@@ -913,7 +976,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 y: point.y,
                 spatialReference: point.spatialReference
             });
-            const projected = projectOperator.execute(sourcePoint, wgs84SR) as __esri.Point;
+            const projected = projectExecute(sourcePoint, wgs84SR) as EsriPoint;
             if (projected?.x !== undefined && projected?.y !== undefined &&
                 Math.abs(projected.y) <= 90 && Math.abs(projected.x) <= 180) {
                 return projected;
@@ -925,7 +988,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         return point;
     }, []);
 
-    const projectToSpatialReference = React.useCallback(async (point: __esri.Point, wkid: number): Promise<__esri.Point> => {
+    const projectToSpatialReference = React.useCallback(async (point: EsriPoint, wkid: number): Promise<EsriPoint> => {
         try {
             await ensureProjectOperator();
             const spatialRef = new SpatialReference({ wkid });
@@ -934,7 +997,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 y: point.y,
                 spatialReference: point.spatialReference
             });
-            const projected = projectOperator.execute(sourcePoint, spatialRef) as __esri.Point;
+            const projected = projectExecute(sourcePoint, spatialRef) as EsriPoint;
             return projected || point;
         } catch {
             return point;
@@ -961,12 +1024,12 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // SpatialReference objects built from WKT, cached by the WKT text so a
     // system is parsed once, not on every right click. null = the Maps SDK
     // rejected the definition; it is not retried.
-    const wktSpatialRefCacheRef = React.useRef<{ [wkt: string]: __esri.SpatialReference | null }>({});
+    const wktSpatialRefCacheRef = React.useRef<{ [wkt: string]: EsriSpatialReference | null }>({});
 
     // Project a map point into a coordinate system defined by WKT. Returns
     // null when the definition is rejected or the result is not finite, so
     // the caller can leave that row out of the menu.
-    const projectToWkt = React.useCallback(async (point: __esri.Point, rawWkt: string): Promise<__esri.Point | null> => {
+    const projectToWkt = React.useCallback(async (point: EsriPoint, rawWkt: string): Promise<EsriPoint | null> => {
         try {
             const wkt = normalizeWkt(rawWkt);
             const cache = wktSpatialRefCacheRef.current;
@@ -991,7 +1054,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 y: point.y,
                 spatialReference: point.spatialReference
             });
-            const projected = projectOperator.execute(sourcePoint, spatialRef) as __esri.Point;
+            const projected = projectExecute(sourcePoint, spatialRef) as EsriPoint;
             if (!projected || !isFinite(projected.x) || !isFinite(projected.y)) return null;
             return projected;
         } catch {
@@ -999,7 +1062,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         }
     }, []);
 
-    const manualProjectToLatLon = React.useCallback((point: __esri.Point): { lat: number, lon: number } => {
+    const manualProjectToLatLon = React.useCallback((point: EsriPoint): { lat: number, lon: number } => {
         try {
             const wkid = point.spatialReference?.wkid;
 
@@ -2319,7 +2382,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 try {
                     // <arcgis-distance-measurement-2d> in place of the
                     // DistanceMeasurement2D widget class (deprecated in SDK 5.0).
-                    const panel = createMeasurePanel('arcgis-distance-measurement-2d', mapView, validUnits, t('measureDistance'));
+                    const panel = createMeasurePanel('arcgis-distance-measurement-2d', jimuMapViewRef.current, mapView, validUnits, t('measureDistance'));
                     const distanceMeasurement2D = panel.element;
                     // Set by cleanup(); stops late callbacks from touching a closed tool.
                     let closed = false;
@@ -2352,7 +2415,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         }
                     };
 
-                    mapView.ui.add(panel.host, 'top-right');
+                    panel.mount();
                     initializeDistanceUnit();
 
                     // Start drawing as soon as the component has loaded.
@@ -2365,7 +2428,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     });
 
                     const formatDistance = (distance: number, unit: string): string => {
-                        let formatted = `${distance.toFixed(2)} ${unit}`;
+                        const num = (n: number) => n.toLocaleString(__locale(), { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+                        let formatted = `${num(distance)} ${__t(unit)}`;
                         if (secondaryUnit && measurementSettings.unitDisplay === 'both') {
                             const conversions: Record<string, number> = {
                                 'feet->meters': 0.3048, 'meters->feet': 3.28084,
@@ -2375,12 +2439,12 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                             const key = `${unit}->${secondaryUnit}`;
                             const factor = conversions[key] ?? 1;
                             const converted = distance * factor;
-                            formatted += ` (${converted.toFixed(2)} ${secondaryUnit})`;
+                            formatted += ` (${num(converted)} ${__t(secondaryUnit)})`;
                         }
                         return formatted;
                     };
 
-                    const createLabel = (pt: __esri.Point, text: string, attrType: string) => {
+                    const createLabel = (pt: EsriPoint, text: string, attrType: string) => {
                         const label = new Graphic({
                             geometry: pt,
                             symbol: new TextSymbol({
@@ -2397,8 +2461,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         mapView.graphics.add(label);
                     };
 
-                    const drawLabels = (geometry: __esri.Geometry, unit: string) => {
-                        const polyline = geometry as __esri.Polyline;
+                    const drawLabels = (geometry: EsriGeometry, unit: string) => {
+                        const polyline = geometry as EsriPolyline;
                         const path = polyline.paths?.[0];
                         if (!path) return;
 
@@ -2485,7 +2549,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                                 y: lastPoint.y + (mapView.extent.height * 0.01),
                                 spatialReference: mapView.spatialReference
                             });
-                            createLabel(offset, `Total: ${formatDistance(total, unit)}`, 'total-label');
+                            createLabel(offset, __t('totalValue', { value: formatDistance(total, unit) }), 'total-label');
                         }
                     };
 
@@ -2496,7 +2560,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         mapView.graphics.removeMany(labels.toArray());
                     };
 
-                    const watchHandles: __esri.WatchHandle[] = [];
+                    const watchHandles: EsriWatchHandle[] = [];
 
                     // The measured line is the component's analysis geometry.
                     // It is replaced on every vertex while drawing and while
@@ -2649,7 +2713,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     const validAreaUnits = ['square-feet', 'square-yards', 'square-miles', 'square-meters', 'square-kilometers', 'acres'];
                     // <arcgis-area-measurement-2d> in place of the
                     // AreaMeasurement2D widget class (deprecated in SDK 5.0).
-                    const panel = createMeasurePanel('arcgis-area-measurement-2d', mapView, validAreaUnits, t('measureArea'));
+                    const panel = createMeasurePanel('arcgis-area-measurement-2d', jimuMapViewRef.current, mapView, validAreaUnits, t('measureArea'));
                     const measurement = panel.element;
                     // Set by cleanup(); stops late callbacks from touching a closed tool.
                     let closed = false;
@@ -2726,7 +2790,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         return __t("perimeterValue", { value: perim.toLocaleString(__locale(), { minimumFractionDigits: 2, maximumFractionDigits: 2 }), unit: __t(linearUnit) });
                     };
 
-                    const createAreaLabel = (pt: __esri.Point, text: string, attrType: string) => {
+                    const createAreaLabel = (pt: EsriPoint, text: string, attrType: string) => {
                         const label = new Graphic({
                             geometry: pt,
                             symbol: new TextSymbol({
@@ -2789,7 +2853,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                                 }
                             } catch (_) { /* silent */ }
 
-                            let centroid: __esri.Point | null = null;
+                            let centroid: EsriPoint | null = null;
                             if (geometry.centroid) {
                                 centroid = geometry.centroid;
                             } else if (geometry.extent) {
@@ -2797,7 +2861,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                             }
                             if (!centroid) return;
 
-                            createAreaLabel(centroid, `Area: ${formatArea(area, unit)}`, 'area-label');
+                            createAreaLabel(centroid, __t('areaValue', { value: formatArea(area, unit) }), 'area-label');
 
                             if (perimeterLength > 0) {
                                 const offset = new Point({
@@ -2812,7 +2876,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     };
                     // --- End custom area label helpers ---
 
-                    mapView.ui.add(panel.host, 'top-right');
+                    panel.mount();
                     initializeUnit();
 
                     // Close button under the component, inside the same panel.
@@ -2834,7 +2898,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     }
 
                     // Watch for measurement updates to draw custom labels
-                    const areaWatchHandles: __esri.WatchHandle[] = [];
+                    const areaWatchHandles: EsriWatchHandle[] = [];
 
                     // The measured polygon is the component's analysis geometry.
                     // It is replaced on every vertex while drawing and while
@@ -2937,7 +3001,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
     const queryFeatureLayer = React.useCallback(async (
         layer: FeatureLayerConfig,
-        mapPoint: __esri.Point
+        mapPoint: EsriPoint,
+        signal?: AbortSignal
     ): Promise<{ layerName: string; features: any[]; layerUrl: string }> => {
         try {
             const whatsHereSettings = props.config?.whatsHereSettings || {};
@@ -3045,23 +3110,18 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
             for (let attemptIndex = 0; attemptIndex < queryAttempts.length; attemptIndex++) {
                 const queryParams = queryAttempts[attemptIndex];
-                const params = new URLSearchParams(queryParams);
+                const params: Record<string, string> = { ...queryParams };
                 // Add ordering if specified
-                if (whatsHereSettings.orderBy) {
-                    params.append('orderByFields', whatsHereSettings.orderBy);
+                const orderBy = safeOrderBy(whatsHereSettings.orderBy);
+                if (orderBy) {
+                    params.orderByFields = orderBy;
                 }
                 try {
-                    const response = await fetch(`${queryUrl}?${params.toString()}`, {
-                        method: 'GET',
-                        headers: {
-                            'Accept': 'application/json',
-                            'Content-Type': 'application/x-www-form-urlencoded'
-                        }
-                    });
-                    if (!response.ok) {
-                        throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-                    }
-                    const json = await response.json();
+                    // esriRequest, not fetch: the query runs as the signed-in
+                    // user (token added for a secured service, never in the
+                    // address) and stops when a newer search replaces it.
+                    const response: any = await esriRequest(queryUrl, { query: params, responseType: 'json', signal });
+                    const json = response?.data || {};
                     if (json.error) {
                         lastError = new Error(`[${json.error.code || 'Unknown'}] ${json.error.message || `Query failed for layer ${layer.name}`}`);
                         continue; // Try next attempt
@@ -3092,6 +3152,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         layerUrl: layer.url
                     };
                 } catch (error) {
+                    if (isAbortError(error)) throw error;
                     lastError = error;
                 }
             }
@@ -3100,6 +3161,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             throw lastError || new Error(`All query attempts failed for layer ${layer.name}`);
 
         } catch (error) {
+            // A cancelled search is not a failed layer; let the caller drop it.
+            if (isAbortError(error)) throw error;
             // Return empty result instead of throwing to prevent breaking other layers
             return { layerName: layer.name, features: [], layerUrl: layer.url };
         }
@@ -3370,7 +3433,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // automatically reprojects geometry as needed.
     const queryLayerEntryAtPoint = React.useCallback(async (
         entry: { name: string; mapLayer: any; layerUrl: string; popupEnabled: boolean; extraWhere?: string },
-        mapPoint: __esri.Point
+        mapPoint: EsriPoint,
+        signal?: AbortSignal
     ): Promise<{ layerName: string; features: any[]; layerUrl: string; popupEnabled: boolean; mapLayer: any }> => {
         const whatsHereSettings = (latestConfigRef.current as any)?.whatsHereSettings || {};
         const maxResults = whatsHereSettings.maxResults || 10;
@@ -3420,7 +3484,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 extraWhere: entry.extraWhere
             });
 
-            const fs = await entry.mapLayer.queryFeatures(q);
+            const fs = await entry.mapLayer.queryFeatures(q, { signal });
             result.features = (fs?.features || []).map((g: any) => ({
                 // Plain attributes plus the real Geometry, which the highlight
                 // and Zoom to pass straight to the Maps SDK.
@@ -3428,6 +3492,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 geometry: g?.geometry || null
             }));
         } catch (_e) {
+            // A cancelled search is not a failed layer; let the caller drop it.
+            if (isAbortError(_e)) throw _e;
             // Some sublayers (raster, etc.) advertise queryFeatures but fail
             // when actually called; leave features empty.
         }
@@ -3488,9 +3554,10 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     }, [findMapLayerByUrl]);
 
     // Pick a short, human-readable label for a feature row in the master list.
-    // Strategy: prefer the layer's popupTemplate.title (with {field} substitution),
-    // then well-known display fields, then the first non-system string value,
-    // then the OBJECTID.
+    // Esri's order: the popupTemplate.title (with {field} substitution), the
+    // first column of the attribute table template, a field the labels use,
+    // then displayField (lib/featureLabel.ts). After that, well-known name
+    // fields, then the first non-system value, then the object id.
     const getFeatureRowLabel = React.useCallback((feature: any, layerUrl: string, mapLayerOverride?: any): string => {
         const attrs = feature?.attributes || {};
         const mapLayer = mapLayerOverride || findMapLayerByUrl(layerUrl);
@@ -3505,6 +3572,12 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             }).trim();
             // Reject if substitution left nothing meaningful behind (e.g. just punctuation)
             if (filled && /[A-Za-z0-9]/.test(filled)) return filled;
+        }
+
+        // Attribute table template, labeling field, displayField.
+        for (const field of labelFieldCandidates(mapLayer)) {
+            const v = attributeValue(attrs, field);
+            if (v !== undefined && v !== null && String(v).trim() !== '') return String(v);
         }
 
         // Preferred display field names
@@ -3532,8 +3605,9 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             if (typeof v === 'number' && !isNaN(v)) return String(v);
         }
 
-        const oid = attrs.OBJECTID ?? attrs.ObjectID ?? attrs.FID;
-        return oid !== undefined ? __t("featureNumber", { id: String(oid) }) : __t("featureFallbackName");
+        const oidField = mapLayer?.objectIdField;
+        const oid = (oidField ? attributeValue(attrs, oidField) : undefined) ?? attrs.OBJECTID ?? attrs.ObjectID ?? attrs.FID;
+        return oid !== undefined && oid !== null ? __t("featureNumber", { id: String(oid) }) : __t("featureFallbackName");
     }, [findMapLayerByUrl]);
 
     // Build the master ("What's Here?" landing) popup HTML: address banner plus
@@ -4003,7 +4077,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // URL. Used for the first search and again whenever the layers that are
     // on change while the list is open.
     type WhatsHereRow = { layerName: string; features: any[]; layerUrl: string; popupEnabled?: boolean; mapLayer?: any };
-    const runWhatsHereQuery = React.useCallback(async (mapPoint: __esri.Point): Promise<WhatsHereRow[]> => {
+    const runWhatsHereQuery = React.useCallback(async (mapPoint: EsriPoint, signal?: AbortSignal): Promise<WhatsHereRow[]> => {
         const out: WhatsHereRow[] = [];
         const normalizeUrl = (u: string) => (u || '').replace(/\/+$/, '').toLowerCase();
         const seenUrls = new Set<string>();
@@ -4020,7 +4094,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         // 1) Layers that are on in the map, topmost first.
         const discovered = collectQueryableLayersFromMap();
         if (discovered.length > 0) {
-            const settled = await Promise.allSettled(discovered.map(entry => queryLayerEntryAtPoint(entry, mapPoint)));
+            const settled = await Promise.allSettled(discovered.map(entry => queryLayerEntryAtPoint(entry, mapPoint, signal)));
             for (const r of settled) if (r.status === 'fulfilled') keep(r.value);
         }
 
@@ -4032,11 +4106,13 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         });
         if (toQuery.length > 0) {
             const settled = await Promise.allSettled(toQuery.map(async (layer: any) => {
-                try { return await queryFeatureLayer(layer, mapPoint); }
+                try { return await queryFeatureLayer(layer, mapPoint, signal); }
                 catch { return { layerName: layer.name, features: [], layerUrl: layer.url }; }
             }));
             for (const r of settled) if (r.status === 'fulfilled') keep(r.value as WhatsHereRow);
         }
+        // A cancelled search reports itself as cancelled, never as "nothing here".
+        if (signal?.aborted) throw new DOMException('Aborted', 'AbortError');
         return out;
     }, [collectQueryableLayersFromMap, queryLayerEntryAtPoint, queryFeatureLayer]);
     const runWhatsHereQueryRef = React.useRef(runWhatsHereQuery);
@@ -4056,7 +4132,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // navigation handlers onto window so onclick attributes in the popup HTML
     // can call back into React-managed state.
     const openWhatsHerePopup = React.useCallback((
-        mapPoint: __esri.Point,
+        mapPoint: EsriPoint,
         addressText: string,
         rawResults: Array<{ layerName: string; features: any[]; layerUrl: string; popupEnabled?: boolean; mapLayer?: any }>
     ) => {
@@ -4167,14 +4243,23 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 return;
             }
             const t = String(geom.type || '').toLowerCase();
-            const opts = { animate: true, duration: 500 };
+            // A second Zoom to cancels the one still moving (Esri: pass an
+            // AbortSignal, cancel old work before starting new work).
+            const opts = { animate: !prefersReducedMotion(), duration: 500, signal: nextZoomSignal() };
+            // A cancelled or interrupted move is expected, not a failure.
+            const go = (target: any): void => {
+                Promise.resolve((mapView as any).goTo(target, opts)).catch((e: any) => {
+                    if (isAbortError(e) || String(e?.name || '').indexOf('interrupted') >= 0) return;
+                    console.warn('[rightclick] view.goTo failed:', e);
+                });
+            };
             try {
                 if (t === 'point') {
                     // A point has no extent — use it directly as the target,
                     // with a sensible zoom. Don't pull the user back out if
                     // they were already deeper than 18.
                     const targetZoom = Math.max((mapView as any).zoom || 0, 18);
-                    (mapView as any).goTo({ target: geom, zoom: targetZoom }, opts);
+                    go({ target: geom, zoom: targetZoom });
                     return;
                 }
 
@@ -4182,7 +4267,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 if (!ext || !ext.center) {
                     // No extent (unusual for a non-point) — let Esri figure
                     // it out from the geometry as a last resort.
-                    (mapView as any).goTo(geom, opts);
+                    go(geom);
                     return;
                 }
 
@@ -4215,7 +4300,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     // Degenerate extent (collapsed to a point) — treat the
                     // extent's centre like a point and zoom in.
                     const z = Math.max((mapView as any).zoom || 0, 18);
-                    (mapView as any).goTo({ target: ext.center, zoom: z }, opts);
+                    go({ target: ext.center, zoom: z });
                     return;
                 }
 
@@ -4228,10 +4313,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     targetScale = currentScale * (targetResolution / currentResolution);
                 }
 
-                (mapView as any).goTo(
-                    { center: ext.center, scale: targetScale },
-                    opts
-                );
+                go({ center: ext.center, scale: targetScale });
             } catch (err) {
                 console.warn('[rightclick] view.goTo failed:', err);
             }
@@ -4249,7 +4331,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             // 5.x) and tolerates the popup being created lazily: the getter
             // re-reads mapView.popup on each evaluation.
             whatsHerePopupCloseHandleRef.current = reactiveUtils.watch(
-                () => (mapView as any).popup?.visible,
+                () => isMapPopupOpen(jimuMapViewRef.current, mapView),
                 (visible: boolean) => {
                     if (!visible) {
                         clearHighlight();
@@ -4482,7 +4564,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 });
             });
 
-            (mapView as any).openPopup({
+            openMapPopup(jimuMapViewRef.current, mapView, {
                 title: __t("whatSHere"),
                 content: root,
                 location: session.mapPoint
@@ -4563,7 +4645,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     layerResult.mapLayer
                 ));
                 wireDetailActions(root, feature);
-                (mapView as any).openPopup({
+                openMapPopup(jimuMapViewRef.current, mapView, {
                     title: __t("whatSHere"),
                     content: root,
                     location: session.mapPoint
@@ -4584,7 +4666,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 override.title || undefined
             ));
             wireDetailActions(loadingRoot, feature);
-            (mapView as any).openPopup({
+            openMapPopup(jimuMapViewRef.current, mapView, {
                 title: __t("whatSHere"),
                 content: loadingRoot,
                 location: session.mapPoint
@@ -4622,7 +4704,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     override.title || undefined
                 ));
                 wireDetailActions(finalRoot, feature);
-                (mapView as any).openPopup({
+                openMapPopup(jimuMapViewRef.current, mapView, {
                     title: __t("whatSHere"),
                     content: finalRoot,
                     location: session2.mapPoint
@@ -4645,6 +4727,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             let lastSignature = layerSetSignature(collectQueryableLayersFromMap());
             let pending: number | null = null;
             let runToken = 0;
+            let liveController: AbortController | null = null;
             const handle = reactiveUtils.watch(
                 () => layerSetSignature(collectQueryableLayersFromMap()),
                 (signature: string) => {
@@ -4654,11 +4737,15 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     pending = window.setTimeout(async () => {
                         pending = null;
                         const myToken = ++runToken;
+                        // A newer toggle cancels the search still running.
+                        if (liveController) liveController.abort();
+                        const controller = new AbortController();
+                        liveController = controller;
                         let fresh: WhatsHereRow[] = [];
-                        try { fresh = await runWhatsHereQueryRef.current(sessionPoint); } catch (_) { return; }
+                        try { fresh = await runWhatsHereQueryRef.current(sessionPoint, controller.signal); } catch (_) { return; }
                         const session = whatsHereSessionRef.current;
                         if (myToken !== runToken || !session || session.mapPoint !== sessionPoint) return;
-                        if (!(mapView as any).popup?.visible) return;
+                        if (!isMapPopupOpen(jimuMapViewRef.current, mapView)) return;
                         session.results = fresh.map(r => ({
                             ...r,
                             popupEnabled: typeof r.popupEnabled === 'boolean' ? r.popupEnabled : isPopupEnabledForLayerUrl(r.layerUrl)
@@ -4673,6 +4760,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     if (pending !== null) window.clearTimeout(pending);
                     pending = null;
                     runToken++;
+                    if (liveController) { liveController.abort(); liveController = null; }
                     try { handle.remove(); } catch (_) { /* ignore */ }
                 }
             };
@@ -4769,13 +4857,13 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // Query every layer matched by a feature-scoped action at the click point
     // and store the results on the open menu. Token-guarded so a fast second
     // right click never shows the first click's features.
-    const resolveHitFeatures = React.useCallback(async (mapPoint: __esri.Point, stillCurrent: () => boolean) => {
+    const resolveHitFeatures = React.useCallback(async (mapPoint: EsriPoint, stillCurrent: () => boolean, signal?: AbortSignal) => {
         const found: HitFeature[] = [];
         try {
             const layers = collectLayersForCustomActions().filter(e =>
                 featureScopedActions.some(a => customActionMatchesLayer(a, e.titlePath, e.layerUrl)));
             if (layers.length) {
-                const settled = await Promise.allSettled(layers.map(e => queryLayerEntryAtPoint(e, mapPoint).then(res => ({ res, titlePath: e.titlePath }))));
+                const settled = await Promise.allSettled(layers.map(e => queryLayerEntryAtPoint(e, mapPoint, signal).then(res => ({ res, titlePath: e.titlePath }))));
                 for (const s of settled) {
                     if (s.status !== 'fulfilled' || !s.value.res.features.length) continue;
                     const r = { value: s.value.res };
@@ -5017,13 +5105,13 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
         switch (action) {
             case 'zoom-in':
-                mapView.goTo({ target: mapPoint, zoom: mapView.zoom + 1 }).catch(() => { });
+                mapView.goTo({ target: mapPoint, zoom: mapView.zoom + 1 }, { animate: !prefersReducedMotion(), signal: nextZoomSignal() }).catch(() => { });
                 break;
             case 'zoom-out':
-                mapView.goTo({ target: mapPoint, zoom: mapView.zoom - 1 }).catch(() => { });
+                mapView.goTo({ target: mapPoint, zoom: mapView.zoom - 1 }, { animate: !prefersReducedMotion(), signal: nextZoomSignal() }).catch(() => { });
                 break;
             case 'center-here':
-                mapView.goTo({ target: mapPoint }).catch(() => { });
+                mapView.goTo({ target: mapPoint }, { animate: !prefersReducedMotion(), signal: nextZoomSignal() }).catch(() => { });
                 break;
             case 'get-coordinates':
                 copyCoordinates();
@@ -5106,7 +5194,14 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     try {
                         type ResultRow = { layerName: string; features: any[]; layerUrl: string; popupEnabled?: boolean; mapLayer?: any };
                         // Start the layer search now so it runs while the address is looked up.
-                        const resultsPromise = runWhatsHereQuery(mapPoint);
+                        // A new What's Here cancels the one still searching.
+                        if (whatsHereAbortRef.current) whatsHereAbortRef.current.abort();
+                        const whController = new AbortController();
+                        whatsHereAbortRef.current = whController;
+                        const resultsPromise = runWhatsHereQuery(mapPoint, whController.signal);
+                        // Handled where it is awaited; this only keeps a cancel
+                        // during the address lookup from being reported as unhandled.
+                        resultsPromise.catch((): void => undefined);
 
                         let addressText = '';
                         if (props.config?.reverseGeocodeUrl) {
@@ -5147,8 +5242,10 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         openWhatsHerePopup(mapPoint, addressText, allResults);
 
                     } catch (error) {
+                        // Replaced by a newer What's Here: nothing to report.
+                        if (isAbortError(error)) return;
                         beaconRef.current?.error(error, 'whats-here');
-                        (mapView as any).openPopup({
+                        openMapPopup(jimuMapViewRef.current, mapView, {
                             title: __t("whatSHere"),
                             content: `<div style="color:${rcPalette.danger};padding:16px;text-align:center;"><strong>${escapePopupHtml(__t("whQueryError"))}</strong></div>`,
                             location: mapPoint
@@ -5254,7 +5351,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // screenY are MapView container coordinates (same as event.x / event.y
     // on Esri pointer events).
     const openContextMenuAtPoint = React.useCallback((
-        mapPoint: __esri.Point,
+        mapPoint: EsriPoint,
         screenX: number,
         screenY: number
     ) => {
@@ -5335,7 +5432,11 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         // rows sit at the end of the menu, so appearing late never renumbers
         // the rows above them.
         if (featureScopedActions.length) {
-            resolveHitFeatures(mapPoint, stillCurrent);
+            // A new right click cancels the feature lookup of the last one.
+            if (hitAbortRef.current) hitAbortRef.current.abort();
+            const hitController = new AbortController();
+            hitAbortRef.current = hitController;
+            resolveHitFeatures(mapPoint, stillCurrent, hitController.signal);
         }
 
         // Address for the menu header (only when configured).
@@ -5478,7 +5579,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
     const onActiveViewChange = React.useCallback((jmv: JimuMapView) => {
         if (jmv?.view) {
-            const mapView = jmv.view as __esri.MapView;
+            const mapView = jmv.view as EsriMapView;
             mapViewRef.current = mapView;
             jimuMapViewRef.current = jmv;
 
@@ -5605,6 +5706,22 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     if (event.button !== 2) {
                         hideContextMenu();
                     }
+                });
+
+                // Keyboard: with the map focused, the Menu key or Shift+F10
+                // (the standard context-menu keys) opens the menu at the
+                // center of the map. Move the map with the arrow keys first
+                // to choose the spot.
+                mapView.on('key-down', (event: any) => {
+                    if (!isContextMenuKey(event?.key, !!event?.native?.shiftKey)) return;
+                    try { event.stopPropagation?.(); event.native?.preventDefault?.(); } catch (_) { /* ignore */ }
+                    const w = Number(mapView.width) || (container as HTMLElement)?.clientWidth || 0;
+                    const h = Number(mapView.height) || (container as HTMLElement)?.clientHeight || 0;
+                    if (!w || !h) return;
+                    const x = Math.round(w / 2);
+                    const y = Math.round(h / 2);
+                    const mp = mapView.toMap({ x, y }) || mapView.center;
+                    if (mp) openContextMenuAtPointRef.current(mp, x, y);
                 });
 
                 mapView.on('drag', () => {

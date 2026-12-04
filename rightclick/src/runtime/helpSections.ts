@@ -124,7 +124,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
           body: [...when(f.whatsHere, 'helpInfo1', 'helpInfoLive', 'helpInfo2'), ...(launchTools ? [t('helpInfo3', { tools: launchTools })] : [])]
         }]
       : []),
-    { key: 'keys', icon: 'keyboard', title: t('helpKeysTitle'), body: [...when(f.hotkeys, 'helpKeys1'), t('helpKeys2'), ...when(f.longPress, 'helpKeys3')] },
+    { key: 'keys', icon: 'keyboard', title: t('helpKeysTitle'), body: [...when(f.hotkeys, 'helpKeys1'), t('helpKeys2'), t('helpKeys4'), ...when(f.longPress, 'helpKeys3')] },
     {
       key: 'trouble',
       icon: 'exclamation-mark-triangle',

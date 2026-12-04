@@ -81,6 +81,7 @@ export default {
   helpKeysTitle: 'Keyboard and touch',
   helpKeys1: 'Press the number shown at the right of a row to run it without the mouse.',
   helpKeys2: 'Use the up and down arrows to move through the menu, Enter to run the highlighted row, and Escape to close the menu.',
+  helpKeys4: 'With the map selected, press the Menu key or Shift+F10 to open the menu at the center of the map. Move the map with the arrow keys first to pick the spot.',
   helpKeys3: 'On a touch screen, press and hold on the map for about half a second to open the menu.',
 
   // If something looks wrong
@@ -187,6 +188,8 @@ export default {
   markerNumber: 'Marker {number}',
   coordinateMarkerNumber: 'Coordinate Marker {number}',
   perimeterValue: 'Perimeter: {value} {unit}',
+  areaValue: 'Area: {value}',
+  totalValue: 'Total: {value}',
   yards: 'yards',
   unitSqFt: 'sq ft',
   unitSqM: 'sq m',

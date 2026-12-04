@@ -3,8 +3,8 @@
   "generator": "exb-i18n-kit",
   "parts": {
     "runtime": {
-      "en": "1535b5c0d37d",
-      "keys": 215,
+      "en": "08147340d4ac",
+      "keys": 218,
       "hashes": {
         "_widgetLabel": "bc4085c9eeca",
         "helpTitle": "c47ae15370cf",
@@ -70,6 +70,7 @@
         "helpKeysTitle": "cf520ef4a932",
         "helpKeys1": "2944c32726e5",
         "helpKeys2": "0441f4a07a28",
+        "helpKeys4": "14de9d3e89f9",
         "helpKeys3": "76c5fdfdc8cb",
         "helpTroubleTitle": "6f7fec3ff1e0",
         "helpTroubleWhatsHereMissing": "bfce7939b216",
@@ -170,6 +171,8 @@
         "markerNumber": "bd9bcd38d471",
         "coordinateMarkerNumber": "1a7c8a67e886",
         "perimeterValue": "36e8ede0d5d7",
+        "areaValue": "b1121675c624",
+        "totalValue": "2cad47a737e1",
         "yards": "8301cabd803d",
         "unitSqFt": "77a7645bb769",
         "unitSqM": "e5392ef72414",
@@ -224,14 +227,14 @@
       },
       "locales": {
         "ar": {
-          "file": "8c86b94a6397",
+          "file": "5af0b0c899e5",
           "counts": {
             "esri": 38,
             "esri-check": 5,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -530,6 +533,11 @@
               "t": "إستخدم السهام للأعلى والاسفل للتحرّك من خلال القائمة، (إنتر) لتشغيل الصفّ المسلط، وهرب لإغلاق القائمة.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "عند تحديد الخريطة، اضغط على مفتاح القائمة أو Shift+F10 لفتح القائمة في وسط الخريطة. حرّك الخريطة بمفاتيح الأسهم أولاً لاختيار المكان.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "على شاشة اللمس، اضغط على الخريطة لحوالي نصف ثانية لفتح القائمة",
@@ -942,9 +950,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "المحيط: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "المساحة: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "الإجمالي: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "Sq ft",
@@ -1099,12 +1117,12 @@
           }
         },
         "bg": {
-          "file": "87cf6172f9c7",
+          "file": "d4534f015d38",
           "counts": {
             "esri": 40,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -1405,6 +1423,11 @@
               "t": "Използвайте стрелките нагоре и надолу, за да преминете през менюто, Въведете, за да стартирате подчертания ред, и избягайте, за да затворите менюто.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Когато картата е избрана, натиснете клавиша за меню или Shift+F10, за да отворите менюто в центъра на картата. Първо преместете картата със стрелките, за да изберете мястото.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "На сензорен екран натиснете и задръжте картата за около половин секунда, за да отворите менюто.",
@@ -1821,6 +1844,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Площ: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Общо: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "sq ft",
               "src": "machine",
@@ -1974,14 +2007,14 @@
           }
         },
         "bs": {
-          "file": "7c8e99e8033c",
+          "file": "ab066ed02386",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 166,
+            "machine": 165,
             "stale": 0,
             "missing": 6
           },
@@ -2275,6 +2308,11 @@
               "t": "Koristi strelice gore-dolje za pomjeranje kroz meni, Unesi za pokretanje istaknutog reda i Izbjegni zatvaranje menija.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kada je karta odabrana, pritisnite tipku Meni ili Shift+F10 da otvorite meni u sredini karte. Prvo pomjerite kartu strelicama da odaberete mjesto.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na ekranu za dodir, pritisnite i držite na mapi oko pola sekunde da otvorite meni.",
@@ -2662,9 +2700,19 @@
               "h": "604cbc418c46"
             },
             "perimeterValue": {
-              "t": "Perimetar: {value} {unit}",
-              "src": "machine",
+              "t": "Obim: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Površina: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Ukupno: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq ft",
@@ -2819,16 +2867,16 @@
           }
         },
         "ca": {
-          "file": "9590bd514783",
+          "file": "56c27a9dee8a",
           "counts": {
-            "esri": 43,
+            "esri": 44,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
             "machine": 172,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -3125,6 +3173,11 @@
               "t": "Useu les fletxes amunt i avall per a moure' s a través del menú, Introduïu- la per a executar la fila marcada, i escapant per a tancar el menú.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Amb el mapa seleccionat, premeu la tecla de menú o Maj+F10 per obrir el menú al centre del mapa. Primer moveu el mapa amb les fletxes per triar el lloc.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "En una pantalla tàctil, premeu i manteniu en el mapa durant aproximadament mig segon per obrir el menú.",
@@ -3694,14 +3747,14 @@
           }
         },
         "cs": {
-          "file": "d8a057d49fd2",
+          "file": "a6bbe2df5784",
           "counts": {
             "esri": 41,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -4000,6 +4053,11 @@
               "t": "Pomocí šipek nahoru a dolů pohybovat menu, Enter spustit zvýrazněný řádek, a Escape uzavřít menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Když je mapa vybraná, stiskněte klávesu Menu nebo Shift+F10 a nabídka se otevře uprostřed mapy. Místo nejdřív zvolte posunutím mapy šipkami.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na dotykovém displeji stiskněte a podržte na mapě asi půl sekundy pro otevření nabídky.",
@@ -4412,9 +4470,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimetr: {value} {unit}",
-              "src": "machine",
+              "t": "Obvod: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Plocha: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Celkem: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq ft",
@@ -4569,14 +4637,14 @@
           }
         },
         "da": {
-          "file": "fdde918fe92d",
+          "file": "aad7c754e3b4",
           "counts": {
             "esri": 41,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 173,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -4875,6 +4943,11 @@
               "t": "Brug pilene op og ned til at flytte gennem menuen, Indtast for at køre den fremhævede række, og undslippe for at lukke menuen.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Når kortet er valgt, skal du trykke på menutasten eller Skift+F10 for at åbne menuen midt på kortet. Flyt først kortet med piletasterne for at vælge stedet.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Tryk og hold på kortet i ca. et halvt sekund for at åbne menuen.",
@@ -5287,9 +5360,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "Omkreds: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Areal: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "I alt: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq ft",
@@ -5449,12 +5532,12 @@
           }
         },
         "de": {
-          "file": "4318df7d22bb",
+          "file": "b49657869719",
           "counts": {
-            "esri": 41,
+            "esri": 42,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 174,
             "stale": 0,
@@ -5755,6 +5838,11 @@
               "t": "Verwenden Sie die Pfeile nach oben und unten, um sich durch das Menü zu bewegen, geben Sie die hervorgehobene Zeile aus und entkommen Sie, um das Menü zu schließen.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Wenn die Karte ausgewählt ist, öffnet die Menütaste oder Umschalt+F10 das Menü in der Kartenmitte. Verschieben Sie die Karte vorher mit den Pfeiltasten, um die Stelle zu wählen.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Auf einem Touchscreen drücken und halten Sie die Karte etwa eine halbe Sekunde lang, um das Menü zu öffnen.",
@@ -6171,6 +6259,11 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "totalValue": {
+              "t": "Gesamt: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "sq ft",
               "src": "machine",
@@ -6334,12 +6427,12 @@
           }
         },
         "el": {
-          "file": "b29c966bdd2d",
+          "file": "43a34001d520",
           "counts": {
             "esri": 38,
             "esri-check": 5,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -6640,6 +6733,11 @@
               "t": "Χρησιμοποιήστε τα βέλη πάνω και κάτω για να μετακινηθείτε μέσα από το μενού, Εισάγετε για να εκτελέσετε την τονισμένη γραμμή, και Escape για να κλείσετε το μενού.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Με επιλεγμένο τον χάρτη, πατήστε το πλήκτρο μενού ή Shift+F10 για να ανοίξει το μενού στο κέντρο του χάρτη. Μετακινήστε πρώτα τον χάρτη με τα βέλη για να διαλέξετε το σημείο.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Σε μια οθόνη αφής, πατήστε και κρατήστε το στο χάρτη για περίπου μισό δευτερόλεπτο για να ανοίξετε το μενού.",
@@ -7056,6 +7154,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Εμβαδόν: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Σύνολο: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "τετραγωνικά ft",
               "src": "machine",
@@ -7209,16 +7317,16 @@
           }
         },
         "es": {
-          "file": "eeb42e2a8fb6",
+          "file": "ee9c421bc890",
           "counts": {
-            "esri": 43,
+            "esri": 44,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
             "machine": 172,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -7515,6 +7623,11 @@
               "t": "Utilice las flechas arriba y abajo para moverse a través del menú, Entrar para ejecutar la fila resaltada, y Escape para cerrar el menú.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Con el mapa seleccionado, pulse la tecla de menú o Mayús+F10 para abrir el menú en el centro del mapa. Antes, mueva el mapa con las flechas para elegir el lugar.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "En una pantalla táctil, presione y mantenga en el mapa durante aproximadamente medio segundo para abrir el menú.",
@@ -8084,14 +8197,14 @@
           }
         },
         "et": {
-          "file": "645228756d2c",
+          "file": "8aafa7ddc5e4",
           "counts": {
-            "esri": 39,
+            "esri": 40,
             "esri-check": 4,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -8390,6 +8503,11 @@
               "t": "Kasuta üles ja alla nooli, et liikuda läbi menüü, Enter käivitada esiletõstetud rida ja Escape sulgeda menüü.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kui kaart on valitud, vajutage menüüklahvi või Shift+F10 ja menüü avaneb kaardi keskel. Liigutage enne kaarti nooleklahvidega, et koht valida.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Puutetundlikul ekraanil vajutage ja hoidke kaarti umbes pool sekundit, et avada menüü.",
@@ -8802,9 +8920,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeeter: {value} {unit}",
-              "src": "machine",
+              "t": "Ümbermõõt: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "Kokku: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "ruutjalga",
@@ -8959,14 +9082,14 @@
           }
         },
         "fi": {
-          "file": "2af861598fc4",
+          "file": "7984dec7ab63",
           "counts": {
             "esri": 41,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -9265,6 +9388,11 @@
               "t": "Käytä ylös ja alas nuolia siirtyä valikosta, Enter ajaa korostettu rivi, ja Paeta sulkea valikko.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kun kartta on valittuna, avaa valikko kartan keskelle valikkonäppäimellä tai Vaihto+F10. Siirrä karttaa ensin nuolinäppäimillä valitaksesi kohdan.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Kosketusnäytöllä paina ja pidä kartalla noin puoli sekuntia avataksesi valikosta.",
@@ -9677,9 +9805,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Alue: {value} {unit}",
-              "src": "machine",
+              "t": "Ympärysmitta: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Pinta-ala: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Yhteensä: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sqft",
@@ -9834,16 +9972,16 @@
           }
         },
         "fr": {
-          "file": "20f547f31d23",
+          "file": "ce4de46b1950",
           "counts": {
             "esri": 37,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 175,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -10140,6 +10278,11 @@
               "t": "Utilisez les flèches haut et bas pour passer à travers le menu, Entrée pour exécuter la ligne surlignée et Échapper pour fermer le menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Lorsque la carte est sélectionnée, appuyez sur la touche Menu ou Maj+F10 pour ouvrir le menu au centre de la carte. Déplacez d’abord la carte avec les flèches pour choisir l’endroit.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Sur un écran tactile, appuyez et maintenez la carte pendant environ une demi-seconde pour ouvrir le menu.",
@@ -10561,6 +10704,11 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Superficie: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
             "unitSqFt": {
               "t": "m2",
               "src": "machine",
@@ -10724,14 +10872,14 @@
           }
         },
         "he": {
-          "file": "80f0f2a99104",
+          "file": "f30232fc6e0d",
           "counts": {
             "esri": 41,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -11030,6 +11178,11 @@
               "t": "השתמש בחצים למעלה ולמטה כדי לעבור דרך התפריט, להיכנס כדי להפעיל את השורה המודגשת, וברח לסגור את התפריט.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "כשהמפה נבחרה, הקישו על מקש התפריט או Shift+F10 כדי לפתוח את התפריט במרכז המפה. הזיזו קודם את המפה בעזרת מקשי החצים כדי לבחור את המקום.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "על מסך מגע, לחץ על המפה למשך כחצי שנייה כדי לפתוח את התפריט.",
@@ -11442,9 +11595,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "המונחים: {value} {unit}",
-              "src": "machine",
+              "t": "היקף: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "שטח: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "סה\"כ: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "רגל רבוע",
@@ -11599,14 +11762,14 @@
           }
         },
         "hr": {
-          "file": "2033b744bf88",
+          "file": "01794dbd1f7e",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 171,
+            "machine": 170,
             "stale": 0,
             "missing": 1
           },
@@ -11905,6 +12068,11 @@
               "t": "Koristite gore-dolje strelice za kretanje kroz izbornik, Unesite pokrenuti označeni red, i pobjeći zatvoriti izbornik.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kad je karta odabrana, pritisnite tipku Izbornik ili Shift+F10 da biste otvorili izbornik u sredini karte. Najprije pomaknite kartu strelicama da odaberete mjesto.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na zaslonu za dodir pritisnite i držite na karti oko pola sekunde za otvaranje izbornika.",
@@ -12312,9 +12480,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Područje: {value} {unit}",
-              "src": "machine",
+              "t": "Opseg: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Površina: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Ukupno: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "Sq ft",
@@ -12469,14 +12647,14 @@
           }
         },
         "hu": {
-          "file": "36555e0d9270",
+          "file": "bb3b9834ee17",
           "counts": {
-            "esri": 41,
+            "esri": 42,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -12775,6 +12953,11 @@
               "t": "Használja a fel és le nyilakat mozgatni a menü, Enter futtatni a kiemelt sor, és a menekülés bezárni a menüt.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Amikor a térkép ki van jelölve, a Menü billentyűvel vagy a Shift+F10 billentyűkkel a menü a térkép közepén nyílik meg. A helyet előbb a térkép nyilakkal való mozgatásával válassza ki.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Egy érintőképernyőn nyomja meg és tartsa a térképen körülbelül fél másodpercig, hogy nyissa meg a menüt.",
@@ -13187,9 +13370,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Periméter: {value} {unit}",
-              "src": "machine",
+              "t": "Kerület: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "Összesen: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "unit description in lists",
@@ -13344,16 +13532,16 @@
           }
         },
         "id": {
-          "file": "12c76a19134a",
+          "file": "0458d207f58c",
           "counts": {
             "esri": 40,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 173,
+            "machine": 172,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -13650,6 +13838,11 @@
               "t": "Gunakan panah atas dan bawah untuk bergerak melalui menu, Masukkan untuk menjalankan baris yang disorot, dan Escape untuk menutup menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Saat peta dipilih, tekan tombol Menu atau Shift+F10 untuk membuka menu di tengah peta. Geser peta dengan tombol panah terlebih dahulu untuk memilih tempatnya.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Pada layar sentuh, tekan dan tahan pada peta selama sekitar setengah detik untuk membuka menu.",
@@ -14062,9 +14255,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "Keliling: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Luas: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
             },
             "unitSqFt": {
               "t": "sq ft",
@@ -14224,16 +14422,16 @@
           }
         },
         "it": {
-          "file": "480731931d47",
+          "file": "d7dc1e859c58",
           "counts": {
             "esri": 40,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 173,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -14530,6 +14728,11 @@
               "t": "Utilizzare le frecce su e giù per passare attraverso il menu, entrare per eseguire la riga evidenziata, e sfuggire per chiudere il menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Con la mappa selezionata, premete il tasto Menu o Maiusc+F10 per aprire il menu al centro della mappa. Prima spostate la mappa con le frecce per scegliere il punto.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Su un touch screen, premere e tenere premuto sulla mappa per circa mezzo secondo per aprire il menu.",
@@ -14946,6 +15149,11 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "totalValue": {
+              "t": "Totale: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "Piena di piedi",
               "src": "machine",
@@ -15104,14 +15312,14 @@
           }
         },
         "ja": {
-          "file": "1d034e8f724f",
+          "file": "97df17d020e2",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -15410,6 +15618,11 @@
               "t": "上下矢印を使用してメニューを移動し、ハイライトされた行を実行し、メニューを閉じるためにエスケープします。",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "マップを選択した状態でメニュー キーまたは Shift+F10 を押すと、マップの中央にメニューが開きます。先に矢印キーでマップを動かして場所を選んでください。",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "タッチスクリーンで、メニューを開くために、約半秒間地図を押し続けます。",
@@ -15822,9 +16035,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "周囲: {value} {unit}",
-              "src": "machine",
+              "t": "周長：{value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "面積：{value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "合計：{value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "平方フィート",
@@ -15979,12 +16202,12 @@
           }
         },
         "ko": {
-          "file": "e714f450c751",
+          "file": "a0336086b600",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -16285,6 +16508,11 @@
               "t": "메뉴를 통해 이동하고 아래로 화살표를 사용하여 강조 표시 줄을 실행하고 메뉴를 닫습니다.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "지도를 선택한 상태에서 메뉴 키나 Shift+F10을 누르면 지도 가운데에 메뉴가 열립니다. 먼저 화살표 키로 지도를 움직여 위치를 고르세요.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "터치 스크린에서, 누르고 메뉴를 열려면 약 반 정도의 맵을 잡고.",
@@ -16701,6 +16929,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "면적: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "합계: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "평방 피트",
               "src": "machine",
@@ -16854,12 +17092,12 @@
           }
         },
         "lt": {
-          "file": "e3847db6f4ff",
+          "file": "ced70b580ba0",
           "counts": {
-            "esri": 40,
+            "esri": 41,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -17160,6 +17398,11 @@
               "t": "Naudokite rodykles aukštyn ir žemyn judėti per meniu, Įveskite paleisti pažymėtą eilutę, ir pabėgti uždaryti meniu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kai žemėlapis pasirinktas, paspauskite meniu klavišą arba Shift+F10 ir meniu atsidarys žemėlapio centre. Pirmiausia rodyklių klavišais pastumkite žemėlapį, kad pasirinktumėte vietą.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Jutiklinio ekrano, paspauskite ir palaikykite žemėlapyje apie pusę sekundės atidaryti meniu.",
@@ -17576,6 +17819,11 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "totalValue": {
+              "t": "Iš viso: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "unit description in lists",
               "src": "machine",
@@ -17729,12 +17977,12 @@
           }
         },
         "lv": {
-          "file": "a2b3ca545f78",
+          "file": "2c1692ce7fea",
           "counts": {
             "esri": 40,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -18035,6 +18283,11 @@
               "t": "Izmantojiet augšup un lejup bultiņas, lai pārvietotos caur izvēlni, ievadiet, lai palaistu izcelto rindu, un aizbēgt, lai aizvērtu izvēlni.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kad karte ir atlasīta, nospiediet izvēlnes taustiņu vai Shift+F10, lai atvērtu izvēlni kartes centrā. Vispirms pārvietojiet karti ar bultiņām, lai izvēlētos vietu.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Uz skārienekrāna nospiediet un turiet karti apmēram pussekundi, lai atvērtu izvēlni.",
@@ -18451,6 +18704,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Laukums: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Kopā: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "kvadrātpēdas",
               "src": "machine",
@@ -18604,14 +18867,14 @@
           }
         },
         "no": {
-          "file": "e0515acdcbae",
+          "file": "915b36600b7f",
           "counts": {
             "esri": 39,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 173,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -18910,6 +19173,11 @@
               "t": "Bruk opp- og nedpilene til å bevege seg gjennom menyen, Skriv inn for å kjøre den uthevede raden, og unngå å lukke menyen.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Når kartet er valgt, trykker du på menytasten eller Skift+F10 for å åpne menyen midt på kartet. Flytt kartet med piltastene først for å velge stedet.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "På en berøringsskjerm, trykk og hold på kartet i ca. et halvt sekund for å åpne menyen.",
@@ -19322,9 +19590,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "Omkrets: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Areal: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Totalt: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "ft",
@@ -19484,12 +19762,12 @@
           }
         },
         "nl": {
-          "file": "4ac0aa51a66e",
+          "file": "5b72e94629e4",
           "counts": {
             "esri": 37,
             "esri-check": 4,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 174,
             "stale": 0,
@@ -19790,6 +20068,11 @@
               "t": "Gebruik de pijlen op en neer om door het menu te bewegen, Enter om de gemarkeerde rij uit te voeren, en Escape om het menu te sluiten.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Als de kaart geselecteerd is, opent de menutoets of Shift+F10 het menu in het midden van de kaart. Verschuif de kaart eerst met de pijltoetsen om de plek te kiezen.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Op een touch screen, druk en houd op de kaart voor ongeveer een halve seconde om het menu te openen.",
@@ -20206,6 +20489,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Oppervlakte: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Totaal: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "sq ft",
               "src": "machine",
@@ -20369,12 +20662,12 @@
           }
         },
         "pl": {
-          "file": "84caed16feca",
+          "file": "0c8b63524b32",
           "counts": {
             "esri": 40,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -20675,6 +20968,11 @@
               "t": "Użyj strzałek w górę i w dół, aby przejść przez menu, Enter, aby uruchomić zaznaczony wiersz, i Escape, aby zamknąć menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Gdy mapa jest zaznaczona, naciśnij klawisz menu lub Shift+F10, aby otworzyć menu na środku mapy. Najpierw przesuń mapę strzałkami, aby wybrać miejsce.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na ekranie dotykowym naciśnij i przytrzymaj mapę przez około pół sekundy, aby otworzyć menu.",
@@ -21091,6 +21389,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Powierzchnia: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Razem: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "m2",
               "src": "machine",
@@ -21244,16 +21552,16 @@
           }
         },
         "pt-br": {
-          "file": "f22839cc1319",
+          "file": "7b26d7691555",
           "counts": {
-            "esri": 43,
+            "esri": 44,
             "esri-check": 0,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
             "machine": 172,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -21550,6 +21858,11 @@
               "t": "Use as setas para cima e para baixo para mover através do menu, Entre para executar a linha destacada, e Escape para fechar o menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Com o mapa selecionado, pressione a tecla de menu ou Shift+F10 para abrir o menu no centro do mapa. Antes, mova o mapa com as setas para escolher o local.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Em uma tela sensível ao toque, pressione e segure o mapa por cerca de meio segundo para abrir o menu.",
@@ -22119,16 +22432,16 @@
           }
         },
         "pt-pt": {
-          "file": "3ec1cf0c32ec",
+          "file": "7aec318a99e3",
           "counts": {
-            "esri": 41,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 1,
             "existing": 0,
             "machine": 173,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -22425,6 +22738,11 @@
               "t": "Use as setas para cima e para baixo para mover através do menu, Digite para executar a linha destacada e Escape para fechar o menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Com o mapa selecionado, prima a tecla de menu ou Shift+F10 para abrir o menu no centro do mapa. Antes, desloque o mapa com as setas para escolher o local.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Em uma tela sensível ao toque, pressione e segure no mapa por cerca de meio segundo para abrir o menu.",
@@ -22999,16 +23317,16 @@
           }
         },
         "ro": {
-          "file": "178488d52c5f",
+          "file": "a9e57a074537",
           "counts": {
             "esri": 40,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 2,
             "existing": 0,
             "machine": 172,
             "stale": 0,
-            "missing": 0
+            "missing": 1
           },
           "entries": {
             "_widgetLabel": {
@@ -23305,6 +23623,11 @@
               "t": "Utilizați săgețile în sus și în jos pentru a muta prin meniu, Introduceți pentru a rula rândul subliniat, și Escape pentru a închide meniul.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Când harta este selectată, apăsați tasta Meniu sau Shift+F10 pentru a deschide meniul în centrul hărții. Mai întâi mutați harta cu săgețile pentru a alege locul.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Pe un ecran tactil, apăsați și țineți apăsat pe hartă pentru aproximativ o jumătate de secundă pentru a deschide meniul.",
@@ -23721,6 +24044,11 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Suprafață: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
             "unitSqFt": {
               "t": "ft pătrat",
               "src": "machine",
@@ -23874,12 +24202,12 @@
           }
         },
         "ru": {
-          "file": "767f464608af",
+          "file": "a6ad11bde3ad",
           "counts": {
             "esri": 39,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 173,
             "stale": 0,
@@ -24180,6 +24508,11 @@
               "t": "Используйте стрелки вверх и вниз, чтобы перемещаться по меню, введите, чтобы запустить выделенную строку, и побег, чтобы закрыть меню.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Когда карта выбрана, нажмите клавишу меню или Shift+F10, чтобы открыть меню в центре карты. Сначала сдвиньте карту стрелками, чтобы выбрать место.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "На сенсорном экране нажмите и удерживайте на карте примерно полсекунды, чтобы открыть меню.",
@@ -24596,6 +24929,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Площадь: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Итого: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "sq ft",
               "src": "machine",
@@ -24754,12 +25097,12 @@
           }
         },
         "sk": {
-          "file": "48c8b36d2155",
+          "file": "94477f23b357",
           "counts": {
             "esri": 38,
             "esri-check": 4,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 173,
             "stale": 0,
@@ -25060,6 +25403,11 @@
               "t": "Pomocou šípok hore a dole pre pohyb cez menu, Zadajte spustiť zvýraznený riadok, a uniknúť zavrieť menu.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Keď je mapa vybraná, stlačte kláves Menu alebo Shift+F10 a ponuka sa otvorí v strede mapy. Miesto najprv zvoľte posunutím mapy šípkami.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na dotykovej obrazovke stlačte a podržte na mape približne pol sekundy a otvorte menu.",
@@ -25476,6 +25824,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Plocha: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Spolu: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "sq ft",
               "src": "machine",
@@ -25634,14 +25992,14 @@
           }
         },
         "sl": {
-          "file": "96bf3d02f2e4",
+          "file": "84a0f1a20927",
           "counts": {
-            "esri": 40,
+            "esri": 41,
             "esri-check": 3,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -25940,6 +26298,11 @@
               "t": "Uporabite puščice gor in dol za premikanje po meniju, Vnesite za zagon označene vrstice in Pobegnite, da zaprete meni.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Ko je zemljevid izbran, pritisnite tipko Meni ali Shift+F10, da odprete meni na sredini zemljevida. Najprej premaknite zemljevid s puščicami, da izberete mesto.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na zaslonu na dotik pritisnite in držite zemljevid približno pol sekunde, da odprete meni.",
@@ -26352,9 +26715,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "Obseg: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "Skupaj: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq ft",
@@ -26509,14 +26877,14 @@
           }
         },
         "sr": {
-          "file": "e11eaca94029",
+          "file": "ef2c6e52bd92",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -26815,6 +27183,11 @@
               "t": "Koristi strelice gore-dole da se krećeš kroz meni, Unesi da pokreneš označeni red, i Pobegni da zatvoriš meni.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Kada je mapa izabrana, pritisnite taster Meni ili Shift+F10 da otvorite meni u sredini mape. Prvo pomerite mapu strelicama da izaberete mesto.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Na ekranu za dodir, pritisnite i držite na mapi oko pola sekunde da otvorite meni.",
@@ -27227,9 +27600,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimetar: {value} {unit}",
-              "src": "machine",
+              "t": "Obim: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "Površina: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Ukupno: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "Sq ft",
@@ -27384,14 +27767,14 @@
           }
         },
         "sv": {
-          "file": "3cd1b9987781",
+          "file": "42992c4140b2",
           "counts": {
-            "esri": 41,
+            "esri": 42,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -27690,6 +28073,11 @@
               "t": "Använd upp och ner pilarna för att flytta genom menyn, Ange för att köra den markerade raden och Flykt för att stänga menyn.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "När kartan är markerad öppnar menytangenten eller Skift+F10 menyn mitt på kartan. Flytta först kartan med piltangenterna för att välja plats.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "På en pekskärm, tryck och håll på kartan i ungefär en halv sekund för att öppna menyn.",
@@ -28102,9 +28490,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "Omkrets: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "Totalt: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq ft",
@@ -28259,14 +28652,14 @@
           }
         },
         "th": {
-          "file": "0b34fe018d7d",
+          "file": "fae9047079c3",
           "counts": {
-            "esri": 41,
+            "esri": 42,
             "esri-check": 2,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -28565,6 +28958,11 @@
               "t": "ใช้ลูกศรทั้งขึ้นและลง เพื่อเคลื่อนผ่านเมนู ให้ป้อนค่าความเน้นของแถว แล้วหนีเพื่อปิดเมนู",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "เมื่อเลือกแผนที่แล้ว กดปุ่มเมนูหรือ Shift+F10 เพื่อเปิดเมนูที่กึ่งกลางแผนที่ เลื่อนแผนที่ด้วยปุ่มลูกศรก่อนเพื่อเลือกตำแหน่ง",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "ในหน้าจอสัมผัส กดและถือบนแผนที่ประมาณครึ่งวินาทีเพื่อเปิดเมนู",
@@ -28977,9 +29375,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "พื้นที่พื้นที่: {value} {unit}",
-              "src": "machine",
+              "t": "เส้นรอบรูป: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "รวม: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "ตาราง",
@@ -29134,14 +29537,14 @@
           }
         },
         "tr": {
-          "file": "6bc4de4151ed",
+          "file": "654ed7be4888",
           "counts": {
-            "esri": 39,
+            "esri": 40,
             "esri-check": 4,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -29440,6 +29843,11 @@
               "t": "menü aracılığıyla hareket etmek için yukarı ve aşağı okları kullanın, vurgu sırayı çalıştırmak için girin ve menüyü kapatmak için Kaçış.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Harita seçiliyken menüyü haritanın ortasında açmak için Menü tuşuna veya Shift+F10 tuşlarına basın. Yeri seçmek için önce haritayı ok tuşlarıyla kaydırın.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Bir dokunmatik ekranda, basın ve menüyü açmak için yaklaşık yarım saniye boyunca haritada tutun.",
@@ -29852,9 +30260,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Perimeter: {value} {unit}",
-              "src": "machine",
+              "t": "Çevre: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "Toplam: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "ft",
@@ -30009,14 +30422,14 @@
           }
         },
         "zh-cn": {
-          "file": "6f2b32f05a4b",
+          "file": "7d7c6b637df0",
           "counts": {
-            "esri": 42,
+            "esri": 43,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -30315,6 +30728,11 @@
               "t": "使用上下箭头通过菜单移动,Enter运行突出显示的行,以及Escape关闭菜单.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "选中地图后，按菜单键或 Shift+F10 可在地图中心打开菜单。请先用方向键移动地图来选择位置。",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "在触摸屏上,按下并按住地图约半秒即可打开菜单.",
@@ -30727,9 +31145,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "周边 : {value} {unit}",
-              "src": "machine",
+              "t": "周长：{value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "总计：{value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "坐标",
@@ -30884,12 +31307,12 @@
           }
         },
         "uk": {
-          "file": "d047c8f91aa1",
+          "file": "5bc588be43c7",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
             "machine": 172,
             "stale": 0,
@@ -31190,6 +31613,11 @@
               "t": "Використовуйте стрілки вгору і вниз, щоб перейти через меню, введіть, щоб запустити виділений ряд і втечу, щоб закрити меню.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Коли карту вибрано, натисніть клавішу меню або Shift+F10, щоб відкрити меню в центрі карти. Спершу посуньте карту стрілками, щоб вибрати місце.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "На сенсорному екрані натисніть і утримуйте на карті близько половини другого, щоб відкрити меню.",
@@ -31606,6 +32034,16 @@
               "src": "machine",
               "h": "36e8ede0d5d7"
             },
+            "areaValue": {
+              "t": "Площа: {value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "Разом: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
+            },
             "unitSqFt": {
               "t": "кв.м.",
               "src": "machine",
@@ -31759,14 +32197,14 @@
           }
         },
         "vi": {
-          "file": "a5ad621ded29",
+          "file": "5b4a118bfa78",
           "counts": {
-            "esri": 41,
+            "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 3,
             "existing": 0,
-            "machine": 173,
+            "machine": 172,
             "stale": 0,
             "missing": 0
           },
@@ -32065,6 +32503,11 @@
               "t": "Sử dụng các mũi tên lên và xuống để di chuyển qua trình đơn, Enter để chạy hàng tô sáng, và trốn thoát để đóng trình đơn.",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "Khi bản đồ đang được chọn, nhấn phím Menu hoặc Shift+F10 để mở menu ở giữa bản đồ. Trước tiên hãy di chuyển bản đồ bằng các phím mũi tên để chọn vị trí.",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "Trên màn hình cảm ứng, hãy ấn vào bản đồ trong khoảng nửa giây để mở thực đơn.",
@@ -32477,9 +32920,14 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "Vòng tròn: {value} {unit}",
-              "src": "machine",
+              "t": "Chu vi: {value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "totalValue": {
+              "t": "Tổng: {value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "ft vuông",
@@ -32639,14 +33087,14 @@
           }
         },
         "zh-hk": {
-          "file": "95349189ec6f",
+          "file": "4eb2f87e9ea7",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -32945,6 +33393,11 @@
               "t": "使用上下箭頭在選單中移動, Enter 來執行突顯列, Escape 來關閉選單 。",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "選取地圖後，按選單鍵或 Shift+F10 即可在地圖中央開啟選單。請先用方向鍵移動地圖以選擇位置。",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "在觸摸屏上 按住地圖半秒鐘",
@@ -33357,9 +33810,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "周圍 : {value} {unit}",
-              "src": "machine",
+              "t": "周長：{value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "面積：{value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "總計：{value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq 英尺",
@@ -33514,14 +33977,14 @@
           }
         },
         "zh-tw": {
-          "file": "95349189ec6f",
+          "file": "4eb2f87e9ea7",
           "counts": {
             "esri": 42,
             "esri-check": 1,
             "community": 0,
-            "manual": 0,
+            "manual": 4,
             "existing": 0,
-            "machine": 172,
+            "machine": 171,
             "stale": 0,
             "missing": 0
           },
@@ -33820,6 +34283,11 @@
               "t": "使用上下箭頭在選單中移動, Enter 來執行突顯列, Escape 來關閉選單 。",
               "src": "machine",
               "h": "0441f4a07a28"
+            },
+            "helpKeys4": {
+              "t": "選取地圖後，按選單鍵或 Shift+F10 即可在地圖中央開啟選單。請先用方向鍵移動地圖以選擇位置。",
+              "src": "manual",
+              "h": "14de9d3e89f9"
             },
             "helpKeys3": {
               "t": "在觸摸屏上 按住地圖半秒鐘",
@@ -34232,9 +34700,19 @@
               "h": "1a7c8a67e886"
             },
             "perimeterValue": {
-              "t": "周圍 : {value} {unit}",
-              "src": "machine",
+              "t": "周長：{value} {unit}",
+              "src": "manual",
               "h": "36e8ede0d5d7"
+            },
+            "areaValue": {
+              "t": "面積：{value}",
+              "src": "manual",
+              "h": "b1121675c624"
+            },
+            "totalValue": {
+              "t": "總計：{value}",
+              "src": "manual",
+              "h": "2cad47a737e1"
             },
             "unitSqFt": {
               "t": "sq 英尺",

@@ -1,5 +1,5 @@
 import { React, Immutable } from 'jimu-core';
-import { JimuMapViewComponent, JimuMapView } from 'jimu-arcgis';
+import { JimuMapViewComponent, JimuMapView, loadArcGISJSAPIModules } from 'jimu-arcgis';
 import { MapWidgetSelector, SettingSection, SettingRow } from 'jimu-ui/advanced/setting-components';
 import { SymbolSelector, JimuSymbolType } from 'jimu-ui/advanced/map';
 import { PlusOutlined } from 'jimu-icons/outlined/editor/plus';
@@ -662,19 +662,12 @@ const Setting = (props: SettingProps) => {
         }));
 
         try {
-            let serviceUrl = url.trim();
-            if (!serviceUrl.includes('?')) {
-                serviceUrl += '?f=json';
-            } else if (!serviceUrl.includes('f=json')) {
-                serviceUrl += '&f=json';
-            }
-
-            const response = await fetch(serviceUrl);
-            if (!response.ok) {
-                throw new Error(`HTTP ${response.status}: ${response.statusText}`);
-            }
-
-            const data = await response.json();
+            const serviceUrl = url.trim();
+            // esriRequest, not fetch: it adds the signed-in user's token for a
+            // secured service, in a header or form body, never in the address.
+            const [esriRequest] = await loadArcGISJSAPIModules(['esri/request']);
+            const response: any = await esriRequest(serviceUrl, { query: { f: 'json' }, responseType: 'json' });
+            const data = response?.data || {};
 
             if (data.error) {
                 throw new Error(data.error.message || 'Service returned an error');
@@ -1300,7 +1293,7 @@ const Setting = (props: SettingProps) => {
 
     // Build the layer tree from a live MapView. Mirrors the walk in widget.tsx
     // exactly so the selection keys line up at runtime.
-    const buildLayerTree = React.useCallback((view: __esri.MapView): { tree: LayerTreeNode[]; leafKeys: string[] } => {
+    const buildLayerTree = React.useCallback((view: any): { tree: LayerTreeNode[]; leafKeys: string[] } => {
         const leafKeys: string[] = [];
 
         const buildNode = (lyr: any, depth: number): LayerTreeNode | null => {
@@ -1394,7 +1387,7 @@ const Setting = (props: SettingProps) => {
             setLayerTreeReady(false);
             return;
         }
-        const view = jmv.view as __esri.MapView;
+        const view = jmv.view as any;
         view.when(() => {
             try {
                 const { tree, leafKeys } = buildLayerTree(view);

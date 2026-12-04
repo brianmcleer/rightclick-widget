@@ -2,7 +2,7 @@
   "name": "rightclick",
   "label": "Right Click",
   "type": "widget",
-  "version": "2.4.2",
+  "version": "2.4.3",
   "exbVersion": "1.22.0",
   "author": "Brian McLeer, City of Grand Junction",
   "description": "Adds custom right-click functionality to map widgets",

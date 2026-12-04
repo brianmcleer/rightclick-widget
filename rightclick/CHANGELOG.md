@@ -2,6 +2,26 @@
 
 Newest first. `manifest.json` and `package.json` are bumped together.
 
+## 2.4.3 (2026-12-04)
+
+Esri check (WIDGETHANDOFF Section 22) against Esri's developer guidance for the Maps SDK for JavaScript, authentication and accessibility. Experience Builder 1.22 ships `@arcgis/core` 5.2.0. See `docs/esri-guidance.md`.
+
+- Fixed: layers added in the widget settings were requested with plain `fetch`, so a secured service failed for a signed-in user. Field lookups (runtime and settings) and What's Here queries on those layers now use `esri/request`, which adds the signed-in user's token in a header or form body, never in the address.
+- Fixed: What's Here searches could not be cancelled. A new What's Here, a new right click, or a layer toggled during the live refresh now cancels the search still running, and closing the widget cancels whatever is left. A cancelled search is never reported as an error or as "nothing here".
+- Changed: the map popup opens through the map component (`openPopup` on `jimuMapView.mapComponent`), and its open state is read from the component's popup element when the app uses it. `view.openPopup()` and `view.popup` are deprecated in Maps SDK 5.2 and are used only when there is no map component.
+- Changed: the Measure Distance and Measure Area panels sit in the map component's top-right slot, and each measurement component is linked to the map through `referenceElement`. `view.ui` (deprecated since 5.1) and the component's `view` are used only when there is no map component.
+- Changed: projection uses the 5.2 operator names (`projectLoad`, `projectIsLoaded`, `projectExecute`), and length and area use the geometry operators with their 5.2 names (`geodeticLengthExecute` and so on). `geometryEngine` (deprecated since 4.32) was tried first; it is now only a fallback for a build without the operators. The old operator names are still used on releases before 5.2.
+- Changed: What's Here names each feature in Esri's order: popup title, then the first column of the layer's attribute table template, then a field its labels use, then `displayField`, before the old guesses (NAME, ADDRESS and so on). The object id fallback reads the layer's own `objectIdField`.
+- Fixed: Zoom to, zoom in, zoom out and center now carry a cancel signal. A second map move cancels the one still running, and a cancelled or interrupted move is no longer reported as an unhandled error.
+- Fixed: the What's Here "order by" setting is checked before it reaches a query. Only plain field names, each with an optional ASC or DESC, are sent; anything else leaves the results unsorted.
+- Accessibility: with the map selected, the Menu key or Shift+F10 opens the menu at the center of the map, with focus in the menu. Before, the menu could only be opened with a right click or a long press. The help guide says so in every language.
+- Accessibility: zoom in, zoom out, center and Zoom to no longer animate when the system asks for reduced motion, and the What's Here row hover fade stops too.
+- Language: the "Area:" and "Total:" labels drawn on the map, and the unit names in distance labels, now come from the translation files, and numbers in distance labels follow the app locale. All 39 languages carry the new labels and the keyboard help line (hand translations, kept by exb-i18n-kit as manual), and the "Perimeter:" label was corrected where the machine translation was wrong (Finnish, Vietnamese, Thai, Hebrew, Croatian and others).
+- Build: TypeScript 6 reported the side-effect import of `arcgis-map-components` (TS2882); `src/vendor-shims.d.ts` now declares it. The widget's own code no longer uses the deprecated global `__esri` types (`src/runtime/lib/esriTypes.ts`).
+- Tests: `tests/esriGuidance.test.cjs` (30 tests) covers the map component helpers, the label order, the order-by check, the keyboard keys, the translations and the rules above. 96 tests in all.
+- Seen working in Developer Edition 1.22 (Transportation Map External): the What's Here popup opens through the map component, the Measure Area panel sits in the map's top-right slot linked by `referenceElement` with the orange fill, a second Zoom to cancels the first with no console errors, and Shift+F10 opens the menu with focus in it.
+- `package-lock.json` version brought in line with `manifest.json` and `package.json`. README requirements now name Experience Builder 1.22.
+
 ## 2.4.2 (2026-12-02)
 
 - Fixed: Measure Area filled the measured shape with solid black. Hiding Esri's built-in area label cleared the symbol on a polygon graphic, and a polygon with no symbol is drawn with the SDK default black fill. The label graphic is now hidden instead, so the normal see-through orange fill shows.
