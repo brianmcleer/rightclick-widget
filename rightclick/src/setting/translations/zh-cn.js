@@ -145,7 +145,7 @@ System.register([], function (e) {
         cross: "交叉",
         diamond: "菱形",
         triangle: "三角形",
-        pin: "钉",
+        pin: "固定",
         chooseTheShapeStyleForYour: "选择标记符号的形状样式",
         markerSize: "标记大小",
         textSize: "文本大小",

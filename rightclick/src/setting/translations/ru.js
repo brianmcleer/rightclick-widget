@@ -145,7 +145,7 @@ System.register([], function (e) {
         cross: "Перекрестье",
         diamond: "Ромб",
         triangle: "Треугольник",
-        pin: "Булавка",
+        pin: "Закрепить",
         chooseTheShapeStyleForYour: "Выберите стиль формы для символа маркера",
         markerSize: "Размер маркера",
         textSize: "Размер текста",

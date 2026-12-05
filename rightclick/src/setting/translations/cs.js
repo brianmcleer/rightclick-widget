@@ -145,7 +145,7 @@ System.register([], function (e) {
         cross: "Kříží",
         diamond: "Kosočtverec",
         triangle: "Trojúhelník",
-        pin: "Špendlík",
+        pin: "Připnout",
         chooseTheShapeStyleForYour: "Vyberte tvar pro váš symbol značky",
         markerSize: "Velikost značky",
         textSize: "Velikost textu",

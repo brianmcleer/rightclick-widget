@@ -145,7 +145,7 @@ System.register([], function (e) {
         cross: "Silang",
         diamond: "Berlian",
         triangle: "Segitiga",
-        pin: "Pin",
+        pin: "Sematkan",
         chooseTheShapeStyleForYour: "Pilih gaya bentuk untuk simbol penanda Anda",
         markerSize: "Ukuran Penanda",
         textSize: "Ukuran teks",
