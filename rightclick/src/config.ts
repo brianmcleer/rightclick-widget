@@ -134,6 +134,15 @@ export interface IMConfig {
     //                         that expands to Lat/Lon, DMS, map native, UTM,
     //                         custom WKID (if configured), and GeoJSON, each
     //                         copied on click.
+    // Data actions: list the Experience Builder data actions that accept the
+    // feature under the pointer (View in table, Export, another widget's own
+    // action) at the end of the menu. Off unless enabled is exactly true.
+    //   enabled:  false.
+    //   maxRows:  6. Most rows shown (1 to 20).
+    dataActions?: {
+        enabled?: boolean;
+        maxRows?: number;
+    };
     menuSettings?: {
         showAddress?: boolean;
         showHotkeys?: boolean;

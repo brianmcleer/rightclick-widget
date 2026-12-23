@@ -13,6 +13,8 @@
 // ── jimu-core members the master shim does not list ─────────────────────────
 declare module 'jimu-core' {
     export const MutableStoreManager: any
+    export const DataActionManager: any
+    export const DataLevel: any
 }
 
 // ── ArcGIS Maps SDK modules imported with `import * as X` ───────────────────

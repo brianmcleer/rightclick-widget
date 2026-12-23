@@ -51,6 +51,7 @@ Maps SDK 5.2.0 type definitions. "In an app" means it was seen working in Develo
 
 ## Not checked here
 
+- Data actions in the menu (2.5.0, off by default) were written against the Experience Builder 1.22 type definitions and checked by tests, not in a running app. They add no Maps SDK calls of their own: the feature lookup is the existing cancellable point query, started from `createQuery()`.
 - Reduced motion and the cancelling of a What's Here search were checked in the source and by tests, not in a running app.
 - When an app does not turn on Esri's popup component (`popupComponentEnabled`), the only way to know the classic popup is open is its `visible` flag, which Maps SDK 5.2 marks deprecated along with `view.popup`. Right Click reads it only in that case; Esri makes the popup component the default at SDK 6.0.
 - Internal error texts that are never shown ("Query failed for layer ...", "... is not registered") are still English.

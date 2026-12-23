@@ -47,6 +47,10 @@ export default {
   // Custom action feedback
   customActionBadUrl: 'The link for this action is not a valid web address.',
   customActionSelected: 'Selected the feature in {layer}.',
+  dataActionDone: '{label}: done.',
+  dataActionFailed: '{label} could not be completed.',
+  helpMenuDataActions: 'Rows at the bottom of the menu: things other tools in this app can do with the map feature you right clicked, such as showing it in a table. The small text under each row names the feature.',
+  helpTroubleDataActions: 'No rows at the bottom of the menu: nothing in this app has an action for that feature, or no feature was found. Turn the layer on, zoom in until it draws, and right click on the feature again.',
   customActionSelectFailed: 'Could not select that feature. Its layer is not connected to a data source in this app.',
 
   // Coordinates and address

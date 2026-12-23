@@ -43,6 +43,12 @@ and Mailing Labels with the clicked location.
   opened at the right-click point. Supports three container layouts: a
   plain Widget Controller, a plain Accordion, or an Accordion nested
   inside a Widget Controller
+- **Data actions** (off by default): with the setting on, a right click on a
+  map feature lists what the other widgets in the app can do with it, such
+  as View in table, Export or a custom widget's own action. The rows come
+  from Experience Builder's data action framework, so there is nothing to
+  configure per widget. Choose which actions are offered on the widget's
+  Action tab in the builder
 - **Custom actions**: add your own rows in settings. A row shows on every
   right click, or only when the user right clicks on a feature from a layer
   you name (by title or URL; nested group layers and map service sublayers

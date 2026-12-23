@@ -2,6 +2,19 @@
 
 Newest first. `manifest.json` and `package.json` are bumped together.
 
+## 2.5.0 (2026-12-23)
+
+- New (off by default): data actions in the menu. Turn on **Show data actions for the feature under the pointer** under Data actions in the settings, and a right click on a map feature lists what the other widgets in the app can do with it (View in table, Export, a custom widget's own action) at the end of the menu. The rows come from Experience Builder's own data action framework, so a widget added to the app later shows up with no Right Click configuration. The small text under each row names the layer and the feature.
+- Which actions are offered is chosen on the widget's Action tab in the builder, under Data action, the same place as for Esri's widgets. `manifest.json` now carries `canConsumeDataAction` so that list appears.
+- A data action that opens its own dialog (Export options, for example) shows it and closes it the way Esri's widgets do.
+- Setting: **Most rows to show** (1 to 20, default 6).
+- With the setting on, each right click looks for a feature in every layer that is on, not only the layers named by feature rows. The lookup is the same cancellable query the feature rows use, and a second right click cancels the first.
+- Help guide: a line in the menu section and a troubleshooting line, shown only when the setting is on.
+- Tests: 8 more (`tests/dataActions.test.cjs`) for the off-by-default setting, the row list, the action strings, the wiring and the help text.
+- Apps already built are unchanged until the setting is turned on.
+- Translations: the new text is English until the next `exb-i18n sync`.
+- Seen in a running app (EB 1.22, Chrome): right-clicking a feature listed 8 data actions, and View in table opened the record in the Table widget.
+
 ## 2.4.3 (2026-12-04)
 
 Esri check (WIDGETHANDOFF Section 22) against Esri's developer guidance for the Maps SDK for JavaScript, authentication and accessibility. Experience Builder 1.22 ships `@arcgis/core` 5.2.0. See `docs/esri-guidance.md`.

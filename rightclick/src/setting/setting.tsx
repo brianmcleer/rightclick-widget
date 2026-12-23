@@ -859,6 +859,21 @@ const Setting = (props: SettingProps) => {
         });
     };
 
+    // Data actions setting. Stored only once the author touches it, so apps
+    // saved before it existed carry no dataActions key and stay off.
+    const updateDataActions = (property: 'enabled' | 'maxRows', value: any) => {
+        props.onSettingChange({
+            id: (props as any).id,
+            config: Immutable({
+                ...config,
+                dataActions: {
+                    ...(config.dataActions || {}),
+                    [property]: value
+                }
+            })
+        });
+    };
+
     const updateMenuSetting = (property: keyof typeof menuSettings, value: any) => {
         props.onSettingChange({
             id: (props as any).id,
@@ -4549,6 +4564,41 @@ const Setting = (props: SettingProps) => {
                         {t('addsAMoreCoordinateFormatsEntry')}
                     </div>
                 </SettingRow>
+            </SettingSection>
+
+            <SettingSection title={t('dataActionsTitle')}>
+                <SettingRow>
+                    <div style={styles.sectionDescription}>
+                        {t('dataActionsDescription')}
+                    </div>
+                </SettingRow>
+                <SettingRow label={t('dataActionsEnabled')}>
+                    <Switch
+                        checked={config.dataActions?.enabled === true}
+                        aria-label={t('dataActionsEnabled')}
+                        onChange={(e) => updateDataActions('enabled', e.target.checked)}
+                    />
+                </SettingRow>
+                {config.dataActions?.enabled === true && (
+                    <SettingRow flow="wrap" label={t('dataActionsMaxRows')}>
+                        <NumericInput
+                            size="sm"
+                            min={1}
+                            max={20}
+                            precision={0}
+                            aria-label={t('dataActionsMaxRows')}
+                            value={Number(config.dataActions?.maxRows) > 0 ? Number(config.dataActions?.maxRows) : 6}
+                            onChange={(v) => updateDataActions('maxRows', Math.min(20, Math.max(1, Math.round(Number(v) || 6))))}
+                        />
+                    </SettingRow>
+                )}
+                {config.dataActions?.enabled === true && (
+                    <SettingRow>
+                        <div style={{ ...styles.sectionDescription, fontSize: '11px', fontStyle: 'italic' }}>
+                            {t('dataActionsNote')}
+                        </div>
+                    </SettingRow>
+                )}
             </SettingSection>
 
             <SettingSection title={t('mobileLongPress')}>

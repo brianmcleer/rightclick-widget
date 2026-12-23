@@ -1,7 +1,7 @@
 ﻿/* eslint-disable eslint-comments/no-unlimited-disable */
 /* eslint-disable */
 /** @jsx jsx */
-import { React, ReactDOM, jsx, css, AllWidgetProps, ReactRedux, MutableStoreManager, getAppStore, appActions } from 'jimu-core';
+import { React, ReactDOM, jsx, css, AllWidgetProps, ReactRedux, MutableStoreManager, getAppStore, appActions, DataActionManager, DataLevel } from 'jimu-core';
 import { JimuMapViewComponent, JimuMapView, loadArcGISJSAPIModules } from 'jimu-arcgis';
 import { CalciteIcon } from 'calcite-components';
 import { useTokens } from './theme';
@@ -13,6 +13,7 @@ import { TextInputDialog, MailingLabelsBufferDialog } from './components/Dialogs
 import { buildHelpSections, HelpFeatures } from './helpSections';
 import { collectQueryableLayers, buildPointQuery, layerSetSignature, makeSelectionFilter, itemsOf, QueryableLayerEntry, safeOrderBy } from './lib/layerWalk';
 import { labelFieldCandidates, attributeValue } from './lib/featureLabel';
+import { dataActionsEnabled, dataActionMaxRows, buildDataActionRows, parseDataActionIndex, DataActionRow } from './lib/dataActions';
 import { mapComponentOf, openMapPopup, isMapPopupOpen, addToMapCorner, prefersReducedMotion, isAbortError, isContextMenuKey } from './lib/mapComponent';
 import type { EsriPoint, EsriMapView, EsriGeometry, EsriPolyline, EsriSpatialReference, EsriGraphic, EsriWatchHandle } from './lib/esriTypes';
 import defaultMessages from './translations/default';
@@ -238,6 +239,9 @@ interface State {
         // undefined = not requested (no feature-scoped action enabled),
         // null = query in flight, array = resolved (possibly empty).
         hitFeatures?: HitFeature[] | null;
+        // Data action rows for the first feature under the pointer (Data
+        // actions setting). undefined = setting off or nothing to offer.
+        dataActions?: { rows: Array<{ action: string; label: string }>; more: number; hint: string };
     };
     showingContextMenu: boolean;
     isMeasuring: boolean;
@@ -787,6 +791,14 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // anything still running when the widget closes.
     const whatsHereAbortRef = React.useRef<AbortController | null>(null);
     const hitAbortRef = React.useRef<AbortController | null>(null);
+    // Data actions setting (off unless turned on in the settings panel).
+    const dataActionsOn = dataActionsEnabled(props.config?.dataActions as any);
+    // The DataAction objects and data set behind the rows on the open menu.
+    const dataActionRowsRef = React.useRef<{ rows: Array<DataActionRow<any>>; dataSets: any[] } | null>(null);
+    // resolveDataActions is declared after the hit lookup that calls it.
+    const resolveDataActionsRef = React.useRef<((feature: HitFeature, stillCurrent: () => boolean) => void) | null>(null);
+    // Dialog content returned by a data action that needs one (null when none is open).
+    const [dataActionElement, setDataActionElement] = React.useState<React.ReactElement | null>(null);
     const zoomAbortRef = React.useRef<AbortController | null>(null);
     // One map move at a time: a new one cancels the move still running.
     const nextZoomSignal = React.useCallback((): AbortSignal => {
@@ -4860,7 +4872,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     const resolveHitFeatures = React.useCallback(async (mapPoint: EsriPoint, stillCurrent: () => boolean, signal?: AbortSignal) => {
         const found: HitFeature[] = [];
         try {
-            const layers = collectLayersForCustomActions().filter(e =>
+            const layers = collectLayersForCustomActions().filter(e => dataActionsOn ||
                 featureScopedActions.some(a => customActionMatchesLayer(a, e.titlePath, e.layerUrl)));
             if (layers.length) {
                 const settled = await Promise.allSettled(layers.map(e => queryLayerEntryAtPoint(e, mapPoint, signal).then(res => ({ res, titlePath: e.titlePath }))));
@@ -4902,7 +4914,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         setState(prev => prev.contextMenu.visible
             ? { ...prev, contextMenu: { ...prev.contextMenu, hitFeatures: found } }
             : prev);
-    }, [collectLayersForCustomActions, featureScopedActions, queryLayerEntryAtPoint]);
+        if (dataActionsOn && found.length) resolveDataActionsRef.current?.(found[0], stillCurrent);
+    }, [collectLayersForCustomActions, featureScopedActions, queryLayerEntryAtPoint, dataActionsOn]);
 
     // Features under the pointer that the action's layer match accepts, one
     // per layer found (every layer that is on). The menu scrolls when long.
@@ -4957,37 +4970,104 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
     // Select the feature in the Experience Builder data source that backs its
     // map layer, so Table / List / Chart widgets on that data source follow.
-    const selectFeatureInDataSource = React.useCallback(async (feature: HitFeature): Promise<boolean> => {
+    // The Experience Builder data source and record behind a feature found on
+    // the map. Shared by the 'select' custom action and the data action rows.
+    const recordForFeature = React.useCallback(async (feature: HitFeature): Promise<{ ds: any; record: any; id: string } | null> => {
         const jmv: any = jimuMapViewRef.current;
-        if (!jmv || !feature?.mapLayer) return false;
+        if (!jmv || !feature?.mapLayer) return null;
         const views: any = jmv.jimuLayerViews || {};
         let jlv: any = null;
         for (const id of Object.keys(views)) {
             const v = views[id];
             if (v?.layer === feature.mapLayer) { jlv = v; break; }
         }
-        if (!jlv) return false;
+        if (!jlv) return null;
         let ds: any = null;
         try { ds = typeof jlv.getLayerDataSource === 'function' ? jlv.getLayerDataSource() : null; } catch { ds = null; }
         if (!ds && typeof jlv.createLayerDataSource === 'function') {
             try { ds = await jlv.createLayerDataSource(); } catch { ds = null; }
         }
-        if (!ds || typeof ds.selectRecordsByIds !== 'function') return false;
+        if (!ds) return null;
         const idField: string = ds.getIdField?.() || feature.mapLayer?.objectIdField || 'OBJECTID';
         const idKey = Object.keys(feature.attributes).find(k => k.toLowerCase() === String(idField).toLowerCase());
         const id = idKey ? feature.attributes[idKey] : feature.objectId;
-        if (id == null) return false;
+        if (id == null) return null;
         let record: any = null;
         try {
             if (typeof ds.buildRecord === 'function') {
                 record = ds.buildRecord(new Graphic({ attributes: feature.attributes, geometry: feature.geometry || undefined }));
             }
         } catch { record = null; }
+        return { ds, record, id: String(id) };
+    }, []);
+
+    const selectFeatureInDataSource = React.useCallback(async (feature: HitFeature): Promise<boolean> => {
+        const found = await recordForFeature(feature);
+        if (!found || typeof found.ds.selectRecordsByIds !== 'function') return false;
         try {
-            await ds.selectRecordsByIds([String(id)], record ? [record] : undefined);
+            await found.ds.selectRecordsByIds([found.id], found.record ? [found.record] : undefined);
             return true;
         } catch { return false; }
-    }, []);
+    }, [recordForFeature]);
+
+    // Data actions (Data actions setting): ask the framework which actions
+    // accept the feature and put them on the open menu. The DataAction objects
+    // and the data set stay in a ref; the menu state only holds their labels.
+    const resolveDataActions = React.useCallback(async (feature: HitFeature, stillCurrent: () => boolean) => {
+        dataActionRowsRef.current = null;
+        try {
+            const found = await recordForFeature(feature);
+            if (!found || !found.record || !stillCurrent()) return;
+            const dataSets = [{
+                dataSource: found.ds,
+                records: [found.record],
+                name: typeof found.ds.getLabel === 'function' ? found.ds.getLabel() : feature.layerTitle,
+                type: 'selected' as 'selected' | 'loaded' | 'current'
+            }];
+            const groups = await DataActionManager.getInstance().getSupportedActions(props.id, dataSets as any, DataLevel.Records);
+            if (!stillCurrent()) return;
+            const built = buildDataActionRows(groups as any, props.id, dataActionMaxRows(props.config?.dataActions as any));
+            if (!built.rows.length) return;
+            dataActionRowsRef.current = { rows: built.rows as any, dataSets };
+            const hint = feature.objectId != null ? `${feature.layerTitle} (ID ${feature.objectId})` : feature.layerTitle;
+            setState(prev => prev.contextMenu.visible
+                ? { ...prev, contextMenu: { ...prev.contextMenu, dataActions: { rows: built.rows.map(r => ({ action: r.action, label: r.label })), more: built.more, hint } } }
+                : prev);
+        } catch (err) {
+            beaconRef.current?.error(err, 'data-actions');
+        }
+    }, [recordForFeature, props.id, props.config?.dataActions]);
+    resolveDataActionsRef.current = resolveDataActions;
+
+    // Run the data action behind a menu row. An action that needs a dialog
+    // returns its content; it is shown until closed or confirmed, the way the
+    // framework's own action lists do it.
+    const runDataAction = React.useCallback(async (index: number) => {
+        const held = dataActionRowsRef.current;
+        const row = held?.rows[index];
+        if (!held || !row) return;
+        beaconRef.current?.action('data-action', String(row.dataAction?.name || ''));
+        try {
+            const result: any = await DataActionManager.getInstance().executeDataAction(row.dataAction as any, held.dataSets as any, DataLevel.Records, props.id);
+            if (result !== null && typeof result !== 'boolean' && React.isValidElement(result)) {
+                const el: any = result;
+                setDataActionElement(React.cloneElement(el, {
+                    onClose: () => { setDataActionElement(null); },
+                    onConfirm: (...args: any[]) => {
+                        if (!el.props.keepOpenAfterConfirm) setDataActionElement(null);
+                        return typeof el.props.onConfirm === 'function' ? el.props.onConfirm(...args) : undefined;
+                    }
+                } as any));
+            } else if (result === false) {
+                announce(t('dataActionFailed', { label: row.label }));
+            } else {
+                announce(t('dataActionDone', { label: row.label }));
+            }
+        } catch (err) {
+            beaconRef.current?.error(err, 'data-action');
+            announce(t('dataActionFailed', { label: row.label }));
+        }
+    }, [props.id, announce, t]);
 
     // Open a target widget and hand it the point plus the matched feature.
     const launchCustomWidget = React.useCallback((a: CustomActionConfig, feature: HitFeature | null) => {
@@ -5082,6 +5162,14 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             const a = enabledCustomActions.find(x => x.id === id);
             if (a) runCustomAction(a, featureIndex);
             hideContextMenu();
+            return;
+        }
+
+        // Data action rows (Data actions setting).
+        const dataActionIndex = parseDataActionIndex(action);
+        if (dataActionIndex >= 0) {
+            hideContextMenu();
+            void runDataAction(dataActionIndex);
             return;
         }
 
@@ -5318,7 +5406,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         }
 
         hideContextMenu();
-    }, [state.contextMenu, hideContextMenu, copyCoordinates, plotCoordinate, plotSimpleMarker, showTextInputDialog, clearCoordinateMarkers, clearSimpleMarkers, clearTextGraphics, clearAllGraphics, undoLastGraphic, openGoogleMaps, copyWithPrompt, announce, openStreetView, openPictometryView, startMeasurement, startAreaMeasurement, projectToSpatialReference, queryFeatureLayer, collectQueryableLayersFromMap, queryLayerEntryAtPoint, openWhatsHerePopup, showMailingLabelsBufferDialog, openContainerAndTarget, props.config, getFieldDisplayName, enabledCustomActions, runCustomAction, runWhatsHereQuery]);
+    }, [state.contextMenu, hideContextMenu, copyCoordinates, plotCoordinate, plotSimpleMarker, showTextInputDialog, clearCoordinateMarkers, clearSimpleMarkers, clearTextGraphics, clearAllGraphics, undoLastGraphic, openGoogleMaps, copyWithPrompt, announce, openStreetView, openPictometryView, startMeasurement, startAreaMeasurement, projectToSpatialReference, queryFeatureLayer, collectQueryableLayersFromMap, queryLayerEntryAtPoint, openWhatsHerePopup, showMailingLabelsBufferDialog, openContainerAndTarget, props.config, getFieldDisplayName, enabledCustomActions, runCustomAction, runWhatsHereQuery, runDataAction]);
 
     // Long-press (mobile) refs. Mobile touch devices have no right-click,
     // so the user presses and holds on the map to open the same context
@@ -5418,7 +5506,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 copyFormatsExpanded: false,
                 coordAlternates: wantFormats ? buildSyncAlternates(initialLatLon.lat, initialLatLon.lon) : undefined,
                 importedCoords: importedSystems.length ? null : undefined,
-                hitFeatures: featureScopedActions.length ? null : undefined
+                hitFeatures: (featureScopedActions.length || dataActionsOn) ? null : undefined,
+                dataActions: undefined
             }
         }));
 
@@ -5431,7 +5520,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         // Features under the pointer, for feature-scoped custom actions. Those
         // rows sit at the end of the menu, so appearing late never renumbers
         // the rows above them.
-        if (featureScopedActions.length) {
+        dataActionRowsRef.current = null;
+        if (featureScopedActions.length || dataActionsOn) {
             // A new right click cancels the feature lookup of the last one.
             if (hitAbortRef.current) hitAbortRef.current.abort();
             const hitController = new AbortController();
@@ -5892,8 +5982,16 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             items.splice(at + 1, 0, row);
         }
 
+        // Data action rows come last, in their own group, so their late
+        // arrival never renumbers the rows above them.
+        if (dataActionsOn && cm.dataActions) {
+            for (const r of cm.dataActions.rows) {
+                items.push({ action: r.action, icon: 'apps', text: r.label, enabled: true, group: 'data', hint: cm.dataActions.hint || undefined });
+            }
+        }
+
         return items;
-    }, [props.config?.enabledActions, props.config?.menuSettings, props.config?.pictometryUrl, props.config?.propertyReportSettings?.targetWidgetId, props.config?.propertyReportSettings?.menuLabel, props.config?.mailingLabelsSettings?.targetWidgetId, props.config?.mailingLabelsSettings?.menuLabel, state.contextMenu, state.coordinateMarkers.length, state.simpleMarkers.length, state.textGraphics.length, enabledCustomActions, featuresForCustomAction, importedSystems]);
+    }, [props.config?.enabledActions, props.config?.menuSettings, props.config?.pictometryUrl, props.config?.propertyReportSettings?.targetWidgetId, props.config?.propertyReportSettings?.menuLabel, props.config?.mailingLabelsSettings?.targetWidgetId, props.config?.mailingLabelsSettings?.menuLabel, state.contextMenu, state.coordinateMarkers.length, state.simpleMarkers.length, state.textGraphics.length, enabledCustomActions, featuresForCustomAction, importedSystems, dataActionsOn]);
 
 
     const menuItems = getMenuItems();
@@ -5932,7 +6030,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             })(),
             importedSystems: importedSystems.map(importedSystemLabel),
             customAlways: enabledCustomActions.filter(a => a.scope !== 'feature').map(a => a.label),
-            customFeature: enabledCustomActions.filter(a => a.scope === 'feature').map(a => a.label)
+            customFeature: enabledCustomActions.filter(a => a.scope === 'feature').map(a => a.label),
+            dataActions: dataActionsOn
         };
     })();
 
@@ -6277,6 +6376,9 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
 
             {/* Accessible context menu (portaled to document.body) */}
             {renderContextMenu()}
+
+            {/* Dialog of a data action that asked for one (Data actions setting) */}
+            {dataActionElement}
 
             {/* Help guide (shared pattern, handoff Section 10) */}
             <HelpPopup

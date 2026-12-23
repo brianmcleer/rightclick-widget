@@ -35,6 +35,8 @@ export interface HelpFeatures {
   customAlways: string[]
   /** Labels of custom rows that show only when a matching map feature is under the pointer. */
   customFeature: string[]
+  /** The Data actions setting is on: rows from other widgets appear for the feature under the pointer. */
+  dataActions: boolean
 }
 
 type T = (id: string, values?: Record<string, string>) => string
@@ -74,7 +76,8 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
     ...(f.propertyReport ? [t('helpMenuPropertyReport', { label: f.propertyReportLabel })] : []),
     ...(f.mailingLabels ? [t('helpMenuMailingLabels', { label: f.mailingLabelsLabel })] : []),
     ...(f.customAlways.length ? [t('helpMenuCustomAlways', { labels: listOf(f.customAlways) })] : []),
-    ...(f.customFeature.length ? [t('helpMenuCustomFeature', { labels: listOf(f.customFeature) })] : [])
+    ...(f.customFeature.length ? [t('helpMenuCustomFeature', { labels: listOf(f.customFeature) })] : []),
+    ...when(f.dataActions, 'helpMenuDataActions')
   ]
 
   return [
@@ -133,6 +136,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
         t('helpTroubleNoMenu'),
         ...when(f.whatsHere, 'helpTroubleWhatsHereMissing'),
         ...when(f.customFeature.length > 0, 'helpTroubleCustomFeature'),
+        ...when(f.dataActions, 'helpTroubleDataActions'),
         ...when(f.address, 'helpTroubleAddress'),
         ...when(f.copyCoordinates && f.importedSystems.length > 0, 'helpTroubleImported'),
         ...when(f.copyCoordinates, 'helpTroubleCopy'),
