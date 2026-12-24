@@ -32,6 +32,20 @@ Maps SDK 5.2.0 type definitions. "In an app" means it was seen working in Develo
 | Local coordinate systems | A bare `{x, y}` is made a real `Point` with its spatial reference before projecting. Imported coordinate systems (WKT) are projected the same way. | Checked; tests in `tests/wkt.test.cjs` |
 | Import types from modules, not the deprecated `__esri` types | The widget's code uses its own type names (`src/runtime/lib/esriTypes.ts`). The `__esri` block left at the top of `widget.tsx` only supports the shared editor shim. | Checked; test |
 
+## Ground elevation (2.6.0)
+
+Checked on 24 December 2026 against the same guidance.
+
+| Esri's guidance | What Right Click does | How it was checked |
+| --- | --- | --- |
+| Use the SDK's own layer, not hand-built REST calls | The height comes from `ElevationLayer.queryElevation`. No REST `identify` or `getSamples`, and no `ImageryLayer`. `ElevationLayer` is current in Maps SDK 5.2. | Types; test in `tests/elevation.test.cjs` |
+| Pass an `AbortSignal`, cancel old work before new work, cancel on unmount | Each lookup carries a signal. A new right click cancels the last lookup, and closing the widget cancels the one running. A cancelled lookup shows nothing. | Checked; test |
+| Local coordinate systems: send a real `Point` | The clicked spot is sent as a `Point` with the map's spatial reference; the layer projects it to the service. | Checked; in an app (the same query, run in Developer Edition 1.22 on a UTM 12N map, returned a height) |
+| No data is not zero | Outside a service's coverage the SDK returns z = 0 and sample info with resolution -1. The lookup asks for the sample info and shows nothing there. | Test; in an app |
+| No `__esri` types, strings from translation files | None used; every new string is in `translations/default.ts`. | Tests |
+| No secrets in code or config | The setting holds a service address only. The widget's code, README and tests carry no organization's address; with none entered, Esri's public world service is used. A secured service is read as the signed-in user by the layer itself. | Test |
+| Accessible names, status announced | The settings switch, address box and units list are named; a bad address is announced as an alert; copying announces "Elevation copied". The header line is a mouse shortcut; the Copy Elevation row is the keyboard path. | Checked |
+
 ## Authentication
 
 | Esri's guidance | What Right Click does |
@@ -51,6 +65,7 @@ Maps SDK 5.2.0 type definitions. "In an app" means it was seen working in Develo
 
 ## Not checked here
 
+- Ground elevation (2.6.0, off by default): the query itself was run in a live app, but the menu line, the Copy Elevation rows and the settings section were not seen in a running app, because the Developer Edition client was not rebuilding during the check. They are covered by tests and tsc.
 - Data actions in the menu (2.5.0, off by default) were written against the Experience Builder 1.22 type definitions and checked by tests, not in a running app. They add no Maps SDK calls of their own: the feature lookup is the existing cancellable point query, started from `createQuery()`.
 - Reduced motion and the cancelling of a What's Here search were checked in the source and by tests, not in a running app.
 - When an app does not turn on Esri's popup component (`popupComponentEnabled`), the only way to know the classic popup is open is its `visible` flag, which Maps SDK 5.2 marks deprecated along with `view.popup`. Right Click reads it only in that case; Esri makes the popup component the default at SDK 6.0.

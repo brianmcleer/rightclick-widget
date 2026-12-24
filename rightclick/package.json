@@ -1,7 +1,7 @@
 {
   "name": "rightclick",
-  "version": "2.5.0",
-  "description": "Adds a configurable right-click context menu to ArcGIS Experience Builder map widgets. Actions include zoom, copy coordinates, plot markers, measure, What's Here, Property Report, and Mailing Labels.",
+  "version": "2.6.0",
+  "description": "Adds a configurable right-click context menu to ArcGIS Experience Builder map widgets. Actions include zoom, copy coordinates, ground elevation, plot markers, measure, What's Here, Property Report, and Mailing Labels.",
   "private": true,
   "license": "Apache-2.0",
   "author": "Brian McLeer",

@@ -4,7 +4,8 @@
 
 A custom widget for ArcGIS Experience Builder that adds a configurable
 right-click context menu to map widgets. Right-click anywhere on the map
-to get zoom, copy coordinates, plot markers, measure, What's Here, and
+to get zoom, copy coordinates, ground elevation, plot markers, measure,
+What's Here, and
 options to launch companion widgets like Property Report and Mailing
 Labels at the clicked location.
 

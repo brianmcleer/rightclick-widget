@@ -43,6 +43,12 @@ and Mailing Labels with the clicked location.
   opened at the right-click point. Supports three container layouts: a
   plain Widget Controller, a plain Accordion, or an Accordion nested
   inside a Widget Controller
+- **Ground elevation** (off by default): with the setting on, the menu
+  shows the height of the ground at the right-clicked spot, with a Copy
+  Elevation row and feet and meters under More coordinate formats. It reads
+  any tiled elevation image service you enter in the settings, or Esri's
+  world elevation service when none is entered. Approximate, not for survey
+  or design work.
 - **Data actions** (off by default): with the setting on, a right click on a
   map feature lists what the other widgets in the app can do with it, such
   as View in table, Export or a custom widget's own action. The rows come

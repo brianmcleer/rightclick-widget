@@ -24,6 +24,7 @@ import { IMConfig, FeatureLayerConfig, PopupOverrideConfig, ArcadeExpressionInfo
 import { hooks as __exbI18nHooks } from 'jimu-core';
 import __exbI18nMessages from './translations/default';
 import { __setIntl, __t, __tc } from './i18n-t'
+import { checkElevationUrl } from '../runtime/lib/elevation'
 
 
 // Define the field interface
@@ -868,6 +869,21 @@ const Setting = (props: SettingProps) => {
                 ...config,
                 dataActions: {
                     ...(config.dataActions || {}),
+                    [property]: value
+                }
+            })
+        });
+    };
+
+    // Elevation setting. Stored only once the author touches it, so apps
+    // saved before it existed carry no elevation key and stay off.
+    const updateElevation = (property: 'enabled' | 'url' | 'units', value: any) => {
+        props.onSettingChange({
+            id: (props as any).id,
+            config: Immutable({
+                ...config,
+                elevation: {
+                    ...(config.elevation || {}),
                     [property]: value
                 }
             })
@@ -4564,6 +4580,68 @@ const Setting = (props: SettingProps) => {
                         {t('addsAMoreCoordinateFormatsEntry')}
                     </div>
                 </SettingRow>
+            </SettingSection>
+
+            <SettingSection title={t('elevationTitle')}>
+                <SettingRow>
+                    <div style={styles.sectionDescription}>
+                        {t('elevationDescription')}
+                    </div>
+                </SettingRow>
+                <SettingRow label={t('elevationEnabled')}>
+                    <Switch
+                        checked={config.elevation?.enabled === true}
+                        aria-label={t('elevationEnabled')}
+                        onChange={(e) => updateElevation('enabled', e.target.checked)}
+                    />
+                </SettingRow>
+                {config.elevation?.enabled === true && (() => {
+                    const check = checkElevationUrl(config.elevation?.url);
+                    const noteId = `${(props as any).id}-elevation-url-note`;
+                    return (
+                        <React.Fragment>
+                            <SettingRow flow="wrap" label={t('elevationUrl')}>
+                                <TextInput
+                                    style={{ width: '100%' }}
+                                    aria-label={t('elevationUrl')}
+                                    aria-describedby={noteId}
+                                    aria-invalid={!check.ok}
+                                    placeholder="https://.../ImageServer"
+                                    value={config.elevation?.url || ''}
+                                    onChange={(e) => updateElevation('url', String(e.target.value || '').trim())}
+                                />
+                            </SettingRow>
+                            <SettingRow>
+                                <div
+                                    id={noteId}
+                                    role={check.ok ? undefined : 'alert'}
+                                    style={{ ...styles.sectionDescription, fontSize: '11px', fontStyle: check.ok ? 'italic' : 'normal', color: check.ok ? undefined : 'var(--sys-color-error-main, #d83020)' }}
+                                >
+                                    {check.ok === false
+                                        ? t(check.reason === 'notHttps' ? 'elevationUrlNotHttps' : 'elevationUrlNotImageService')
+                                        : t(check.world ? 'elevationUrlWorld' : 'elevationUrlOk')}
+                                </div>
+                            </SettingRow>
+                            <SettingRow flow="wrap" label={t('elevationUnits')}>
+                                <Select
+                                    size="sm"
+                                    aria-label={t('elevationUnits')}
+                                    value={config.elevation?.units === 'meters' || config.elevation?.units === 'both' ? config.elevation.units : 'feet'}
+                                    onChange={(e: any) => updateElevation('units', e.target.value)}
+                                >
+                                    <Option value="feet">{t('elevationUnitsFeet')}</Option>
+                                    <Option value="meters">{t('elevationUnitsMeters')}</Option>
+                                    <Option value="both">{t('elevationUnitsBoth')}</Option>
+                                </Select>
+                            </SettingRow>
+                            <SettingRow>
+                                <div style={{ ...styles.sectionDescription, fontSize: '11px', fontStyle: 'italic' }}>
+                                    {t('elevationNote')}
+                                </div>
+                            </SettingRow>
+                        </React.Fragment>
+                    );
+                })()}
             </SettingSection>
 
             <SettingSection title={t('dataActionsTitle')}>

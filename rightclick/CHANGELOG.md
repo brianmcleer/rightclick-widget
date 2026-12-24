@@ -2,6 +2,23 @@
 
 Newest first. `manifest.json` and `package.json` are bumped together.
 
+## 2.6.0 (2026-12-24)
+
+- New (off by default): ground elevation in the menu. Turn on **Show ground elevation** under Elevation in the settings, and a right click shows the height of the ground at that spot at the top of the menu, under the address (for example `Elevation: 4,586.2 ft`). Click it to copy it.
+- A **Copy Elevation** row sits with the coordinate rows, and **More coordinate formats** lists the height in feet and in meters, each copied on click. The copied text is a plain number with its unit (`4586.2 ft`), so it pastes cleanly.
+- Settings: **Elevation service** (a tiled elevation image service, an address ending in `/ImageServer`) and **Units** (feet, meters, or feet and meters). With no service entered, Esri's world elevation service is used and the settings say so. An address that is typed but not valid is reported beside the box, and no elevation is shown until it is fixed; it is never quietly swapped for the world service.
+- The menu opens right away and the height fills in after. The Copy Elevation row is there from the start ("Looking up elevation..."), so its arrival never renumbers the 1 to 9 keys. Where the service has no data, the line and the row are dropped: no zero, no error.
+- The height is read with `ElevationLayer.queryElevation` from the Maps SDK, with a cancel signal: a second right click cancels the first lookup, and closing the widget cancels whatever is running. The clicked point is sent as a real `Point` with its spatial reference, so maps in UTM or state plane work.
+- The height is approximate and not for survey or design work. It is shown to one decimal at most, and the help guide and the settings say so.
+- Help guide: a line in the menu section and a troubleshooting line, shown only when the setting is on.
+- The new keys (`elevation.enabled`, `elevation.url`, `elevation.units`) ride through the XML settings export and import like every other key.
+- Esri check on the new code (`docs/esri-guidance.md`): cancellable, no deprecated modules, no `__esri` types, every string from the translation files, the settings controls named for screen readers.
+- Outside a service's coverage the Maps SDK answers a height of 0, not "no data", and only the sample info (resolution -1) says so. The lookup asks for the sample info and treats that as no height, so `0.0 ft` never shows outside the data.
+- Checked against a live tiled elevation service in Experience Builder 1.22 on a UTM 12N map: a point inside the data returned a height, and points outside it returned no height.
+- Tests: 18 more (`tests/elevation.test.cjs`). 122 in all.
+- Apps already built are unchanged until the setting is turned on.
+- Translations: the new text is English until the next `exb-i18n sync`.
+
 ## 2.5.0 (2026-12-23)
 
 - New (off by default): data actions in the menu. Turn on **Show data actions for the feature under the pointer** under Data actions in the settings, and a right click on a map feature lists what the other widgets in the app can do with it (View in table, Export, a custom widget's own action) at the end of the menu. The rows come from Experience Builder's own data action framework, so a widget added to the app later shows up with no Right Click configuration. The small text under each row names the layer and the feature.

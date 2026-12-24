@@ -13,6 +13,7 @@ import { TextInputDialog, MailingLabelsBufferDialog } from './components/Dialogs
 import { buildHelpSections, HelpFeatures } from './helpSections';
 import { collectQueryableLayers, buildPointQuery, layerSetSignature, makeSelectionFilter, itemsOf, QueryableLayerEntry, safeOrderBy } from './lib/layerWalk';
 import { labelFieldCandidates, attributeValue } from './lib/featureLabel';
+import { elevationEnabled, elevationServiceUrl, elevationUnits, hasHeight, heightFromQueryResult, formatElevation, elevationCopyText, primaryCopyUnit } from './lib/elevation';
 import { dataActionsEnabled, dataActionMaxRows, buildDataActionRows, parseDataActionIndex, DataActionRow } from './lib/dataActions';
 import { mapComponentOf, openMapPopup, isMapPopupOpen, addToMapCorner, prefersReducedMotion, isAbortError, isContextMenuKey } from './lib/mapComponent';
 import type { EsriPoint, EsriMapView, EsriGeometry, EsriPolyline, EsriSpatialReference, EsriGraphic, EsriWatchHandle } from './lib/esriTypes';
@@ -216,6 +217,10 @@ interface State {
         // Reverse-geocoded address for the header. undefined = not requested,
         // null = loading, '' = lookup failed, string = address.
         addressText?: string | null;
+        // Ground elevation at the point, in meters. undefined = setting off,
+        // null = lookup in flight, NaN = no height here (outside the
+        // service's coverage, or the service did not answer), number = height.
+        elevationMeters?: number | null;
         // Pre-computed alternate coordinate strings for the "More formats"
         // submenu. Computed at menu-open time so copying stays synchronous
         // (clipboard access requires an unbroken user-gesture chain).
@@ -791,6 +796,12 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     // anything still running when the widget closes.
     const whatsHereAbortRef = React.useRef<AbortController | null>(null);
     const hitAbortRef = React.useRef<AbortController | null>(null);
+    // Ground elevation (off unless turned on in the settings panel). The
+    // layer is kept between right clicks so its tiles are reused.
+    const elevationAbortRef = React.useRef<AbortController | null>(null);
+    const elevationLayerRef = React.useRef<{ url: string; layer: any } | null>(null);
+    const elevationUrl = elevationServiceUrl(props.config?.elevation as any);
+    const elevationUnitSetting = elevationUnits(props.config?.elevation as any);
     // Data actions setting (off unless turned on in the settings panel).
     const dataActionsOn = dataActionsEnabled(props.config?.dataActions as any);
     // The DataAction objects and data set behind the rows on the open menu.
@@ -810,6 +821,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     React.useEffect(() => () => {
         try { whatsHereAbortRef.current?.abort(); } catch (_) { /* ignore */ }
         try { hitAbortRef.current?.abort(); } catch (_) { /* ignore */ }
+        try { elevationAbortRef.current?.abort(); } catch (_) { /* ignore */ }
         try { zoomAbortRef.current?.abort(); } catch (_) { /* ignore */ }
     }, []);
     const menuRef = React.useRef<HTMLDivElement | null>(null);
@@ -5241,6 +5253,19 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 }
                 break;
             }
+            case 'copy-elevation':
+            case 'copy-elevation-ft':
+            case 'copy-elevation-m': {
+                const unit = action === 'copy-elevation-m' ? 'meters'
+                    : action === 'copy-elevation-ft' ? 'feet'
+                        : primaryCopyUnit(elevationUnitSetting);
+                const value = elevationCopyText(state.contextMenu.elevationMeters, unit, { ft: t('unitFtShort'), m: t('unitMShort') });
+                if (value) {
+                    copyWithPrompt(value);
+                    announce(t('elevationCopiedValue', { value }));
+                }
+                break;
+            }
             case 'copy-formats-toggle':
                 // Expand or collapse the alternate-format submenu. Keep the
                 // menu open; the focused index stays on the toggle row.
@@ -5503,6 +5528,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 coordinateLabel,
                 projectedLatLon: initialLatLon,
                 addressText: wantAddress ? null : undefined,
+                elevationMeters: elevationUrl ? null : undefined,
                 copyFormatsExpanded: false,
                 coordAlternates: wantFormats ? buildSyncAlternates(initialLatLon.lat, initialLatLon.lon) : undefined,
                 importedCoords: importedSystems.length ? null : undefined,
@@ -5551,6 +5577,47 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 setState(prev => ({
                     ...prev,
                     contextMenu: { ...prev.contextMenu, addressText }
+                }));
+            })();
+        }
+
+        // Ground elevation for the menu header (only when the setting is on).
+        // The menu is already open; the height fills in when it arrives. A
+        // new right click cancels the lookup of the last one.
+        if (elevationAbortRef.current) elevationAbortRef.current.abort();
+        elevationAbortRef.current = null;
+        if (elevationUrl) {
+            const controller = new AbortController();
+            elevationAbortRef.current = controller;
+            (async () => {
+                let meters = NaN;
+                try {
+                    if (!elevationLayerRef.current || elevationLayerRef.current.url !== elevationUrl) {
+                        const [ElevationLayer] = await loadArcGISJSAPIModules(['esri/layers/ElevationLayer']);
+                        elevationLayerRef.current = { url: elevationUrl, layer: new ElevationLayer({ url: elevationUrl }) };
+                    }
+                    // A real Point with its spatial reference, so the layer
+                    // can project it from a UTM or state plane map.
+                    const point = new Point({ x: mapPoint.x, y: mapPoint.y, spatialReference: mapPoint.spatialReference || mapView.spatialReference });
+                    const result = await elevationLayerRef.current.layer.queryElevation(point, {
+                        demResolution: 'finest-contiguous',
+                        noDataValue: NaN,
+                        // Outside the service's coverage z is 0 and only the
+                        // sample info says there was no data.
+                        returnSampleInfo: true,
+                        signal: controller.signal
+                    });
+                    meters = heightFromQueryResult(result);
+                } catch (e) {
+                    // Cancelled by a newer right click: say nothing.
+                    if (isAbortError(e)) return;
+                    // No answer or no coverage: no elevation line, no error shown.
+                    meters = NaN;
+                }
+                if (!stillCurrent()) return;
+                setState(prev => ({
+                    ...prev,
+                    contextMenu: { ...prev.contextMenu, elevationMeters: meters }
                 }));
             })();
         }
@@ -5659,7 +5726,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 }));
             }).catch(() => { });
         }
-    }, [projectToLatLon, manualProjectToLatLon, projectToSpatialReference, convertToDMS, props.config?.copySettings, props.config?.menuSettings, props.config?.reverseGeocodeUrl, featureScopedActions, resolveHitFeatures, importedSystems, projectToWkt]);
+    }, [projectToLatLon, manualProjectToLatLon, projectToSpatialReference, convertToDMS, props.config?.copySettings, props.config?.menuSettings, props.config?.reverseGeocodeUrl, featureScopedActions, resolveHitFeatures, importedSystems, projectToWkt, elevationUrl]);
 
     // The map pointer handlers are attached once per view, so they would keep
     // the first openContextMenuAtPoint closure (and its config) forever. Call
@@ -5895,6 +5962,11 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     if (alt.utm) items.push({ action: 'copy-utm', icon: 'grid', text: 'UTM', enabled: true, group: 'coords', sub: true, hint: alt.utm });
                     if (alt.custom) items.push({ action: 'copy-custom', icon: 'coordinate-system', text: __t("customProjection"), enabled: true, group: 'coords', sub: true, hint: alt.custom });
                     importedSystems.forEach(sys => { if (sys.showInMainMenu !== true) importedRow(sys, true); });
+                    if (hasHeight(cm.elevationMeters)) {
+                        const labels = { ft: __t("unitFtShort"), m: __t("unitMShort") };
+                        items.push({ action: 'copy-elevation-ft', icon: 'altitude', text: __t("elevationFeet"), enabled: true, group: 'coords', sub: true, hint: formatElevation(cm.elevationMeters, 'feet', labels, __locale()) });
+                        items.push({ action: 'copy-elevation-m', icon: 'altitude', text: __t("elevationMeters"), enabled: true, group: 'coords', sub: true, hint: formatElevation(cm.elevationMeters, 'meters', labels, __locale()) });
+                    }
                     if (alt.native) items.push({ action: 'copy-native', icon: 'map', text: __t("mapNativeXY"), enabled: true, group: 'coords', sub: true, hint: alt.native });
                     if (alt.geojson) items.push({ action: 'copy-geojson', icon: 'code', text: __t("geoJSONPoint"), enabled: true, group: 'coords', sub: true, hint: alt.geojson });
                 }
@@ -5902,6 +5974,17 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
         }
         if (typeof cm.addressText === 'string' && cm.addressText) {
             items.push({ action: 'copy-address', icon: 'home', text: __t("copyAddress"), enabled: true, group: 'coords', hint: cm.addressText });
+        }
+        // Ground elevation. The row is there from the start ("Looking up
+        // elevation...") so its arrival never renumbers the rows below; it is
+        // dropped only where there is no height (outside the service's area).
+        if (cm.elevationMeters === null || hasHeight(cm.elevationMeters)) {
+            items.push({
+                action: 'copy-elevation', icon: 'altitude', text: __t("copyElevation"), enabled: true, group: 'coords',
+                hint: cm.elevationMeters === null
+                    ? __t("lookingUpElevation")
+                    : formatElevation(cm.elevationMeters, elevationUnitSetting, { ft: __t("unitFtShort"), m: __t("unitMShort") }, __locale())
+            });
         }
 
         // Graphics
@@ -6031,7 +6114,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             importedSystems: importedSystems.map(importedSystemLabel),
             customAlways: enabledCustomActions.filter(a => a.scope !== 'feature').map(a => a.label),
             customFeature: enabledCustomActions.filter(a => a.scope === 'feature').map(a => a.label),
-            dataActions: dataActionsOn
+            dataActions: dataActionsOn,
+            elevation: !!elevationUrl
         };
     })();
 
@@ -6300,6 +6384,17 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                         onMouseDown={(e) => { e.stopPropagation(); e.preventDefault(); }}
                         onClick={(e) => { e.stopPropagation(); e.preventDefault(); handleContextMenuAction('copy-address'); }}
                     >{addrState}</div>
+                )}
+                {cm.elevationMeters === null && (
+                    <div style={{ fontSize: '12px', color: tokens.textSecondary, fontStyle: 'italic', marginTop: '2px' }}>{t('lookingUpElevation')}</div>
+                )}
+                {hasHeight(cm.elevationMeters) && (
+                    <div
+                        style={{ fontSize: '12px', color: tokens.text, marginTop: '2px', cursor: 'copy' }}
+                        title={t('clickToCopyElevation')}
+                        onMouseDown={(e) => { e.stopPropagation(); e.preventDefault(); }}
+                        onClick={(e) => { e.stopPropagation(); e.preventDefault(); handleContextMenuAction('copy-elevation'); }}
+                    >{t('elevationValue', { value: formatElevation(cm.elevationMeters, elevationUnitSetting, { ft: t('unitFtShort'), m: t('unitMShort') }, __locale()) })}</div>
                 )}
                 {cm.coordinateLabel && (
                     <div style={{ fontSize: '11px', color: tokens.textSecondary, marginTop: '2px', fontFamily: MONO_FONT }}>{cm.coordinateLabel}</div>

@@ -143,6 +143,18 @@ export interface IMConfig {
         enabled?: boolean;
         maxRows?: number;
     };
+    // Ground elevation: show the height of the ground at the clicked spot in
+    // the menu header and as a Copy Elevation row. Off unless enabled is
+    // exactly true.
+    //   enabled: false.
+    //   url:     ''. Elevation image service (.../ImageServer). Empty uses
+    //            Esri's world elevation service.
+    //   units:   'feet'. 'feet', 'meters' or 'both'.
+    elevation?: {
+        enabled?: boolean;
+        url?: string;
+        units?: 'feet' | 'meters' | 'both';
+    };
     menuSettings?: {
         showAddress?: boolean;
         showHotkeys?: boolean;

@@ -37,6 +37,8 @@ export interface HelpFeatures {
   customFeature: string[]
   /** The Data actions setting is on: rows from other widgets appear for the feature under the pointer. */
   dataActions: boolean
+  /** The Elevation setting is on and its service address is valid. */
+  elevation: boolean
 }
 
 type T = (id: string, values?: Record<string, string>) => string
@@ -63,6 +65,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
     ...(f.copyCoordinates && f.importedSystems.length ? [t('helpMenuImported', { labels: listOf(f.importedSystems) })] : []),
     ...when(f.copyCoordinates && f.coordinateFormats, 'helpMenuFormats'),
     ...when(f.address, 'helpMenuAddress'),
+    ...when(f.elevation, 'helpMenuElevation'),
     ...when(f.plotMarker, 'helpMenuPlotMarker'),
     ...when(f.plotCoordinates, 'helpMenuPlotCoordinates'),
     ...when(f.addText, 'helpMenuAddText'),
@@ -138,6 +141,7 @@ export function buildHelpSections (t: T, f: HelpFeatures): HelpSection[] {
         ...when(f.customFeature.length > 0, 'helpTroubleCustomFeature'),
         ...when(f.dataActions, 'helpTroubleDataActions'),
         ...when(f.address, 'helpTroubleAddress'),
+        ...when(f.elevation, 'helpTroubleElevation'),
         ...when(f.copyCoordinates && f.importedSystems.length > 0, 'helpTroubleImported'),
         ...when(f.copyCoordinates, 'helpTroubleCopy'),
         ...when(anyExternal, 'helpTroubleExternal'),
