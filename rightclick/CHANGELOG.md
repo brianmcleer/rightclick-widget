@@ -2,6 +2,14 @@
 
 Newest first. `manifest.json` and `package.json` are bumped together.
 
+## 2.6.1 (2026-12-24)
+
+- New: **More elevation formats**, a row under Copy Elevation that opens like More coordinate formats. It lists the height in feet, in meters, in feet and inches, in feet with meters, and together with the coordinates (`39.118900, -108.596497, 4608.2 ft`). Click a row to copy it.
+- Changed: the feet and meters rows that 2.6.0 put under More coordinate formats moved to the new list.
+- The new row is there from the start with Copy Elevation, so it never renumbers the 1 to 9 keys when the height arrives.
+- Tests: 2 more. 124 in all.
+- Translations: the new text is English until the next `exb-i18n sync`.
+
 ## 2.6.0 (2026-12-24)
 
 - New (off by default): ground elevation in the menu. Turn on **Show ground elevation** under Elevation in the settings, and a right click shows the height of the ground at that spot at the top of the menu, under the address (for example `Elevation: 4,586.2 ft`). Click it to copy it.

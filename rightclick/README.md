@@ -45,7 +45,8 @@ and Mailing Labels with the clicked location.
   inside a Widget Controller
 - **Ground elevation** (off by default): with the setting on, the menu
   shows the height of the ground at the right-clicked spot, with a Copy
-  Elevation row and feet and meters under More coordinate formats. It reads
+  Elevation row and a More elevation formats list (feet, meters, feet and
+  inches, and with the coordinates). It reads
   any tiled elevation image service you enter in the settings, or Esri's
   world elevation service when none is entered. Approximate, not for survey
   or design work.

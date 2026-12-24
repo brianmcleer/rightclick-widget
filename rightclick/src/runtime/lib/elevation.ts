@@ -135,3 +135,52 @@ export function heightFromQueryResult (result: any): number {
   if (info && typeof info.demResolution === 'number' && info.demResolution < 0) return NaN
   return z
 }
+
+/** One row of the "More elevation formats" list. */
+export interface ElevationFormat {
+  /** Menu action suffix: 'ft', 'm', 'ftin', 'both' or 'xyz'. */
+  key: 'ft' | 'm' | 'ftin' | 'both' | 'xyz'
+  /** Text shown under the row, in the app's locale. */
+  display: string
+  /** Text that is copied: plain numbers. */
+  copy: string
+}
+
+export interface FormatLabels extends UnitLabels {
+  /** Short label for inches, e.g. "in". */
+  in: string
+}
+
+/** Whole feet and whole inches. 11.6 inches rounds up to the next foot, never "12 in". */
+export function feetAndInches (meters: number): { feet: number, inches: number } {
+  const totalInches = Math.round(metersToFeet(meters) * 12)
+  const sign = totalInches < 0 ? -1 : 1
+  const abs = Math.abs(totalInches)
+  return { feet: sign * Math.floor(abs / 12), inches: abs % 12 }
+}
+
+/**
+ * The elevation in every format the menu offers: feet, meters, feet and
+ * inches, feet with meters, and the copied coordinates with the height added.
+ * `coordinates` is the text Copy Coordinates copies; with none, that row is
+ * left out. Empty when there is no height.
+ */
+export function elevationFormats (meters: any, labels: FormatLabels, locale?: string, coordinates?: string, primary: 'feet' | 'meters' = 'feet'): ElevationFormat[] {
+  if (!hasHeight(meters)) return []
+  const whole = (n: number): string => {
+    try { return n.toLocaleString(locale || undefined, { maximumFractionDigits: 0 }) } catch (e) { return String(n) }
+  }
+  const fi = feetAndInches(meters)
+  const out: ElevationFormat[] = [
+    { key: 'ft', display: formatElevation(meters, 'feet', labels, locale), copy: elevationCopyText(meters, 'feet', labels) },
+    { key: 'm', display: formatElevation(meters, 'meters', labels, locale), copy: elevationCopyText(meters, 'meters', labels) },
+    { key: 'ftin', display: `${whole(fi.feet)} ${labels.ft} ${fi.inches} ${labels.in}`, copy: `${fi.feet} ${labels.ft} ${fi.inches} ${labels.in}` },
+    { key: 'both', display: formatElevation(meters, 'both', labels, locale), copy: `${elevationCopyText(meters, 'feet', labels)} (${elevationCopyText(meters, 'meters', labels)})` }
+  ]
+  const xy = String(coordinates ?? '').trim()
+  if (xy) {
+    const z = elevationCopyText(meters, primary, labels)
+    out.push({ key: 'xyz', display: `${xy}, ${z}`, copy: `${xy}, ${z}` })
+  }
+  return out
+}

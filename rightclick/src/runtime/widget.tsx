@@ -13,7 +13,7 @@ import { TextInputDialog, MailingLabelsBufferDialog } from './components/Dialogs
 import { buildHelpSections, HelpFeatures } from './helpSections';
 import { collectQueryableLayers, buildPointQuery, layerSetSignature, makeSelectionFilter, itemsOf, QueryableLayerEntry, safeOrderBy } from './lib/layerWalk';
 import { labelFieldCandidates, attributeValue } from './lib/featureLabel';
-import { elevationEnabled, elevationServiceUrl, elevationUnits, hasHeight, heightFromQueryResult, formatElevation, elevationCopyText, primaryCopyUnit } from './lib/elevation';
+import { elevationEnabled, elevationServiceUrl, elevationUnits, hasHeight, heightFromQueryResult, formatElevation, elevationCopyText, primaryCopyUnit, elevationFormats } from './lib/elevation';
 import { dataActionsEnabled, dataActionMaxRows, buildDataActionRows, parseDataActionIndex, DataActionRow } from './lib/dataActions';
 import { mapComponentOf, openMapPopup, isMapPopupOpen, addToMapCorner, prefersReducedMotion, isAbortError, isContextMenuKey } from './lib/mapComponent';
 import type { EsriPoint, EsriMapView, EsriGeometry, EsriPolyline, EsriSpatialReference, EsriGraphic, EsriWatchHandle } from './lib/esriTypes';
@@ -233,6 +233,8 @@ interface State {
             geojson?: string;
         };
         copyFormatsExpanded?: boolean;
+        // The "More elevation formats" list is open.
+        elevationFormatsExpanded?: boolean;
         // Coordinates in each imported coordinate system (copySettings.
         // importedSystems), keyed by system id. undefined = none configured,
         // null = projection in flight (rows show "Calculating..." so their
@@ -5253,13 +5255,24 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 }
                 break;
             }
+            case 'elevation-formats-toggle':
+                // Expand or collapse the elevation formats. Keep the menu open.
+                setState(prev => ({
+                    ...prev,
+                    contextMenu: { ...prev.contextMenu, elevationFormatsExpanded: !prev.contextMenu.elevationFormatsExpanded }
+                }));
+                return;
             case 'copy-elevation':
             case 'copy-elevation-ft':
-            case 'copy-elevation-m': {
-                const unit = action === 'copy-elevation-m' ? 'meters'
-                    : action === 'copy-elevation-ft' ? 'feet'
-                        : primaryCopyUnit(elevationUnitSetting);
-                const value = elevationCopyText(state.contextMenu.elevationMeters, unit, { ft: t('unitFtShort'), m: t('unitMShort') });
+            case 'copy-elevation-m':
+            case 'copy-elevation-ftin':
+            case 'copy-elevation-both':
+            case 'copy-elevation-xyz': {
+                const cmNow = state.contextMenu;
+                const key = action === 'copy-elevation' ? '' : action.replace('copy-elevation-', '');
+                const value = key
+                    ? (elevationFormats(cmNow.elevationMeters, { ft: t('unitFtShort'), m: t('unitMShort'), in: t('unitInShort') }, __locale(), cmNow.coordinateLabel, primaryCopyUnit(elevationUnitSetting)).find(f => f.key === key)?.copy || '')
+                    : elevationCopyText(cmNow.elevationMeters, primaryCopyUnit(elevationUnitSetting), { ft: t('unitFtShort'), m: t('unitMShort') });
                 if (value) {
                     copyWithPrompt(value);
                     announce(t('elevationCopiedValue', { value }));
@@ -5530,6 +5543,7 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                 addressText: wantAddress ? null : undefined,
                 elevationMeters: elevationUrl ? null : undefined,
                 copyFormatsExpanded: false,
+                elevationFormatsExpanded: false,
                 coordAlternates: wantFormats ? buildSyncAlternates(initialLatLon.lat, initialLatLon.lon) : undefined,
                 importedCoords: importedSystems.length ? null : undefined,
                 hitFeatures: (featureScopedActions.length || dataActionsOn) ? null : undefined,
@@ -5962,11 +5976,6 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     if (alt.utm) items.push({ action: 'copy-utm', icon: 'grid', text: 'UTM', enabled: true, group: 'coords', sub: true, hint: alt.utm });
                     if (alt.custom) items.push({ action: 'copy-custom', icon: 'coordinate-system', text: __t("customProjection"), enabled: true, group: 'coords', sub: true, hint: alt.custom });
                     importedSystems.forEach(sys => { if (sys.showInMainMenu !== true) importedRow(sys, true); });
-                    if (hasHeight(cm.elevationMeters)) {
-                        const labels = { ft: __t("unitFtShort"), m: __t("unitMShort") };
-                        items.push({ action: 'copy-elevation-ft', icon: 'altitude', text: __t("elevationFeet"), enabled: true, group: 'coords', sub: true, hint: formatElevation(cm.elevationMeters, 'feet', labels, __locale()) });
-                        items.push({ action: 'copy-elevation-m', icon: 'altitude', text: __t("elevationMeters"), enabled: true, group: 'coords', sub: true, hint: formatElevation(cm.elevationMeters, 'meters', labels, __locale()) });
-                    }
                     if (alt.native) items.push({ action: 'copy-native', icon: 'map', text: __t("mapNativeXY"), enabled: true, group: 'coords', sub: true, hint: alt.native });
                     if (alt.geojson) items.push({ action: 'copy-geojson', icon: 'code', text: __t("geoJSONPoint"), enabled: true, group: 'coords', sub: true, hint: alt.geojson });
                 }
@@ -5985,6 +5994,18 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
                     ? __t("lookingUpElevation")
                     : formatElevation(cm.elevationMeters, elevationUnitSetting, { ft: __t("unitFtShort"), m: __t("unitMShort") }, __locale())
             });
+            // More elevation formats: works like More coordinate formats. The
+            // toggle is there with the row above, so it never arrives late.
+            const elevExpanded = !!cm.elevationFormatsExpanded;
+            items.push({ action: 'elevation-formats-toggle', icon: elevExpanded ? 'chevron-down' : 'chevron-right', text: elevExpanded ? __t("fewerFormats") : __t("moreElevationFormats"), enabled: true, group: 'coords' });
+            if (elevExpanded) {
+                const names: { [k: string]: string } = {
+                    ft: __t("elevationFeet"), m: __t("elevationMeters"), ftin: __t("elevationFeetInches"),
+                    both: __t("elevationFeetAndMeters"), xyz: __t("elevationWithCoordinates")
+                };
+                elevationFormats(cm.elevationMeters, { ft: __t("unitFtShort"), m: __t("unitMShort"), in: __t("unitInShort") }, __locale(), cm.coordinateLabel, primaryCopyUnit(elevationUnitSetting))
+                    .forEach(f => items.push({ action: `copy-elevation-${f.key}`, icon: f.key === 'xyz' ? 'pin-tear' : 'altitude', text: names[f.key], enabled: true, group: 'coords', sub: true, hint: f.display }));
+            }
         }
 
         // Graphics

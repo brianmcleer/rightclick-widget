@@ -116,7 +116,8 @@ test('no service address is written in the widget code', () => {
 })
 
 test('the menu has the copy rows and the header line', () => {
-  for (const a of ["'copy-elevation'", "'copy-elevation-ft'", "'copy-elevation-m'"]) assert.ok(widget.includes(a), a)
+  for (const a of ["'copy-elevation'", "'copy-elevation-ft'", "'copy-elevation-m'", "'copy-elevation-ftin'", "'copy-elevation-both'", "'copy-elevation-xyz'", "'elevation-formats-toggle'"]) assert.ok(widget.includes(a), a)
+  assert.match(widget, /moreElevationFormats/)
   assert.match(widget, /t\('elevationValue'/)
   assert.match(widget, /lookingUpElevation/)
 })
@@ -151,4 +152,23 @@ test('no em dashes in the new text', () => {
   for (const [k, v] of Object.entries({ ...rt, ...st })) {
     if (/elevation|unitFtShort|unitMShort/i.test(k)) assert.doesNotMatch(String(v), /\u2014/, k)
   }
+})
+
+test('feet and inches: whole numbers, and never 12 inches', () => {
+  assert.deepEqual(el.feetAndInches(0), { feet: 0, inches: 0 })
+  assert.deepEqual(el.feetAndInches(1404.58), { feet: 4608, inches: 2 })
+  // 0.3046 m is 11.99 in: rounds to 1 ft 0 in, not 0 ft 12 in
+  assert.deepEqual(el.feetAndInches(0.3046), { feet: 1, inches: 0 })
+})
+
+test('more elevation formats: feet, meters, feet and inches, both, and with the coordinates', () => {
+  const LF = { ft: 'ft', m: 'm', in: 'in' }
+  const f = el.elevationFormats(1404.58, LF, 'en-US', '39.118900, -108.596497', 'feet')
+  assert.deepEqual(f.map(x => x.key), ['ft', 'm', 'ftin', 'both', 'xyz'])
+  assert.deepEqual(f.map(x => x.display), ['4,608.2 ft', '1,404.6 m', '4,608 ft 2 in', '4,608.2 ft (1,404.6 m)', '39.118900, -108.596497, 4608.2 ft'])
+  assert.deepEqual(f.map(x => x.copy), ['4608.2 ft', '1404.6 m', '4608 ft 2 in', '4608.2 ft (1404.6 m)', '39.118900, -108.596497, 4608.2 ft'])
+  // meters as the app's unit; no coordinates means no coordinates row
+  assert.equal(el.elevationFormats(1404.58, LF, 'en-US', '1, 2', 'meters')[4].copy, '1, 2, 1404.6 m')
+  assert.deepEqual(el.elevationFormats(1404.58, LF, 'en-US', '').map(x => x.key), ['ft', 'm', 'ftin', 'both'])
+  assert.deepEqual(el.elevationFormats(NaN, LF, 'en-US', '1, 2'), [])
 })

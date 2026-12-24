@@ -307,7 +307,7 @@ System.register([], function (e) {
         showNumberHotkeys19: "番号ホットキーを表示 (1-9)",
         offerAdditionalCoordinateFormats: "追加の座標形式を提供",
         elevationTitle: "標高",
-        elevationDescription: "Show the height of the ground at the right-clicked spot at the top of the menu, with a Copy Elevation row. More coordinate formats lists it in feet and in meters.",
+        elevationDescription: "Show the height of the ground at the right-clicked spot at the top of the menu, with a Copy Elevation row. More elevation formats lists it in feet, meters, feet and inches, and together with the coordinates.",
         elevationEnabled: "Show ground elevation",
         elevationUrl: "Elevation service",
         elevationUrlWorld: "No service entered, so the Esri world elevation service is used. Enter your own elevation image service (an address ending in /ImageServer) for local data.",
