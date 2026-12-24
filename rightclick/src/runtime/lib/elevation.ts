@@ -17,6 +17,26 @@ export interface ElevationConfig {
   url?: string
   /** How the height is shown. Default feet. */
   units?: ElevationUnits
+  /**
+   * Which rows "More elevation formats" offers: any of 'ft', 'm', 'ftin',
+   * 'both', 'xyz'. Missing means all of them; an empty list hides the row.
+   */
+  formats?: string[]
+}
+
+/** Every format, in menu order. */
+export const ELEVATION_FORMAT_KEYS = ['ft', 'm', 'ftin', 'both', 'xyz'] as const
+export type ElevationFormatKey = typeof ELEVATION_FORMAT_KEYS[number]
+
+/**
+ * The formats the menu offers, in menu order. No list saved means all of
+ * them, so apps saved before the setting existed are unchanged. Unknown names
+ * are ignored.
+ */
+export function elevationFormatKeys (cfg: ElevationConfig | null | undefined): ElevationFormatKey[] {
+  const saved = cfg?.formats
+  if (!Array.isArray(saved) && !(saved && typeof (saved as any).indexOf === 'function')) return [...ELEVATION_FORMAT_KEYS]
+  return ELEVATION_FORMAT_KEYS.filter(k => (saved as any).indexOf(k) >= 0)
 }
 
 export type ElevationUnits = 'feet' | 'meters' | 'both'

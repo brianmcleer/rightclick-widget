@@ -154,6 +154,9 @@ export interface IMConfig {
         enabled?: boolean;
         url?: string;
         units?: 'feet' | 'meters' | 'both';
+        //   formats: rows offered under More elevation formats: any of
+        //            'ft', 'm', 'ftin', 'both', 'xyz'. Missing = all.
+        formats?: string[];
     };
     menuSettings?: {
         showAddress?: boolean;

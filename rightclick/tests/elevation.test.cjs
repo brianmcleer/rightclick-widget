@@ -172,3 +172,14 @@ test('more elevation formats: feet, meters, feet and inches, both, and with the 
   assert.deepEqual(el.elevationFormats(1404.58, LF, 'en-US', '').map(x => x.key), ['ft', 'm', 'ftin', 'both'])
   assert.deepEqual(el.elevationFormats(NaN, LF, 'en-US', '1, 2'), [])
 })
+
+test('which formats are offered: all by default, the saved list in menu order, none hides the row', () => {
+  const all = ['ft', 'm', 'ftin', 'both', 'xyz']
+  assert.deepEqual(el.elevationFormatKeys(undefined), all)
+  assert.deepEqual(el.elevationFormatKeys({ enabled: true }), all)
+  assert.deepEqual(el.elevationFormatKeys({ formats: ['xyz', 'm'] }), ['m', 'xyz'])
+  assert.deepEqual(el.elevationFormatKeys({ formats: ['m', 'miles'] }), ['m'])
+  assert.deepEqual(el.elevationFormatKeys({ formats: [] }), [])
+  assert.match(widget, /elevationFormatSetting\.length > 0\) items\.push\(\{ action: 'elevation-formats-toggle'/)
+  assert.match(setting, /updateElevation\('formats', next\)/)
+})

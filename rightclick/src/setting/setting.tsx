@@ -24,7 +24,7 @@ import { IMConfig, FeatureLayerConfig, PopupOverrideConfig, ArcadeExpressionInfo
 import { hooks as __exbI18nHooks } from 'jimu-core';
 import __exbI18nMessages from './translations/default';
 import { __setIntl, __t, __tc } from './i18n-t'
-import { checkElevationUrl } from '../runtime/lib/elevation'
+import { checkElevationUrl, elevationFormatKeys, ELEVATION_FORMAT_KEYS } from '../runtime/lib/elevation'
 
 
 // Define the field interface
@@ -877,7 +877,7 @@ const Setting = (props: SettingProps) => {
 
     // Elevation setting. Stored only once the author touches it, so apps
     // saved before it existed carry no elevation key and stay off.
-    const updateElevation = (property: 'enabled' | 'url' | 'units', value: any) => {
+    const updateElevation = (property: 'enabled' | 'url' | 'units' | 'formats', value: any) => {
         props.onSettingChange({
             id: (props as any).id,
             config: Immutable({
@@ -4633,6 +4633,34 @@ const Setting = (props: SettingProps) => {
                                     <Option value="meters">{t('elevationUnitsMeters')}</Option>
                                     <Option value="both">{t('elevationUnitsBoth')}</Option>
                                 </Select>
+                            </SettingRow>
+                            <SettingRow flow="wrap" label={t('elevationFormats')}>
+                                <div role="group" aria-label={t('elevationFormats')} style={{ display: 'flex', flexDirection: 'column', gap: '6px', width: '100%' }}>
+                                    {ELEVATION_FORMAT_KEYS.map(k => {
+                                        const on = elevationFormatKeys(config.elevation as any);
+                                        const names: { [key: string]: string } = {
+                                            ft: t('elevationUnitsFeet'), m: t('elevationUnitsMeters'), ftin: t('elevationFormatFeetInches'),
+                                            both: t('elevationUnitsBoth'), xyz: t('elevationFormatWithCoordinates')
+                                        };
+                                        return (
+                                            <label key={k} style={{ display: 'flex', alignItems: 'center', gap: '8px', margin: 0, cursor: 'pointer' }}>
+                                                <Checkbox
+                                                    checked={on.indexOf(k) >= 0}
+                                                    onChange={(e) => {
+                                                        const next = ELEVATION_FORMAT_KEYS.filter(x => (x === k ? e.target.checked : on.indexOf(x) >= 0));
+                                                        updateElevation('formats', next);
+                                                    }}
+                                                />
+                                                <span>{names[k]}</span>
+                                            </label>
+                                        );
+                                    })}
+                                </div>
+                            </SettingRow>
+                            <SettingRow>
+                                <div style={{ ...styles.sectionDescription, fontSize: '11px', fontStyle: 'italic' }}>
+                                    {t('elevationFormatsNote')}
+                                </div>
                             </SettingRow>
                             <SettingRow>
                                 <div style={{ ...styles.sectionDescription, fontSize: '11px', fontStyle: 'italic' }}>

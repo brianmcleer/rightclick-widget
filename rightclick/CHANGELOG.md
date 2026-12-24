@@ -2,6 +2,13 @@
 
 Newest first. `manifest.json` and `package.json` are bumped together.
 
+## 2.6.2 (2026-12-24)
+
+- New setting under Elevation: **More elevation formats**, a tick list of the rows that list offers (feet, meters, feet and inches, feet and meters, coordinates and elevation). All are on unless you untick them; untick them all and the More elevation formats row is left out. Saved as `elevation.formats`.
+- Apps saved before this setting keep all five rows.
+- Tests: 1 more. 125 in all.
+- Translations: the new text is English until the next `exb-i18n sync`.
+
 ## 2.6.1 (2026-12-24)
 
 - New: **More elevation formats**, a row under Copy Elevation that opens like More coordinate formats. It lists the height in feet, in meters, in feet and inches, in feet with meters, and together with the coordinates (`39.118900, -108.596497, 4608.2 ft`). Click a row to copy it.

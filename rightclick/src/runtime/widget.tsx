@@ -13,7 +13,7 @@ import { TextInputDialog, MailingLabelsBufferDialog } from './components/Dialogs
 import { buildHelpSections, HelpFeatures } from './helpSections';
 import { collectQueryableLayers, buildPointQuery, layerSetSignature, makeSelectionFilter, itemsOf, QueryableLayerEntry, safeOrderBy } from './lib/layerWalk';
 import { labelFieldCandidates, attributeValue } from './lib/featureLabel';
-import { elevationEnabled, elevationServiceUrl, elevationUnits, hasHeight, heightFromQueryResult, formatElevation, elevationCopyText, primaryCopyUnit, elevationFormats } from './lib/elevation';
+import { elevationEnabled, elevationServiceUrl, elevationUnits, hasHeight, heightFromQueryResult, formatElevation, elevationCopyText, primaryCopyUnit, elevationFormats, elevationFormatKeys } from './lib/elevation';
 import { dataActionsEnabled, dataActionMaxRows, buildDataActionRows, parseDataActionIndex, DataActionRow } from './lib/dataActions';
 import { mapComponentOf, openMapPopup, isMapPopupOpen, addToMapCorner, prefersReducedMotion, isAbortError, isContextMenuKey } from './lib/mapComponent';
 import type { EsriPoint, EsriMapView, EsriGeometry, EsriPolyline, EsriSpatialReference, EsriGraphic, EsriWatchHandle } from './lib/esriTypes';
@@ -804,6 +804,8 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
     const elevationLayerRef = React.useRef<{ url: string; layer: any } | null>(null);
     const elevationUrl = elevationServiceUrl(props.config?.elevation as any);
     const elevationUnitSetting = elevationUnits(props.config?.elevation as any);
+    // Which rows More elevation formats offers (all unless the settings narrow it).
+    const elevationFormatSetting = elevationFormatKeys(props.config?.elevation as any);
     // Data actions setting (off unless turned on in the settings panel).
     const dataActionsOn = dataActionsEnabled(props.config?.dataActions as any);
     // The DataAction objects and data set behind the rows on the open menu.
@@ -5996,14 +5998,15 @@ const Widget = (props: AllWidgetProps<IMConfig>) => {
             });
             // More elevation formats: works like More coordinate formats. The
             // toggle is there with the row above, so it never arrives late.
-            const elevExpanded = !!cm.elevationFormatsExpanded;
-            items.push({ action: 'elevation-formats-toggle', icon: elevExpanded ? 'chevron-down' : 'chevron-right', text: elevExpanded ? __t("fewerFormats") : __t("moreElevationFormats"), enabled: true, group: 'coords' });
+            const elevExpanded = !!cm.elevationFormatsExpanded && elevationFormatSetting.length > 0;
+            if (elevationFormatSetting.length > 0) items.push({ action: 'elevation-formats-toggle', icon: elevExpanded ? 'chevron-down' : 'chevron-right', text: elevExpanded ? __t("fewerFormats") : __t("moreElevationFormats"), enabled: true, group: 'coords' });
             if (elevExpanded) {
                 const names: { [k: string]: string } = {
                     ft: __t("elevationFeet"), m: __t("elevationMeters"), ftin: __t("elevationFeetInches"),
                     both: __t("elevationFeetAndMeters"), xyz: __t("elevationWithCoordinates")
                 };
                 elevationFormats(cm.elevationMeters, { ft: __t("unitFtShort"), m: __t("unitMShort"), in: __t("unitInShort") }, __locale(), cm.coordinateLabel, primaryCopyUnit(elevationUnitSetting))
+                    .filter(f => elevationFormatSetting.indexOf(f.key) >= 0)
                     .forEach(f => items.push({ action: `copy-elevation-${f.key}`, icon: f.key === 'xyz' ? 'pin-tear' : 'altitude', text: names[f.key], enabled: true, group: 'coords', sub: true, hint: f.display }));
             }
         }
